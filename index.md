@@ -33,79 +33,91 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g on" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Monday, November 30, 2026 · Last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Wednesday, December 2, 2026 · Last 48 hours</p></header>
 
 <div class="lede" markdown="1">
 
-This briefing provides a strategic synthesis of geopolitical, infrastructure, and consumer resilience developments from November 29 to December 1, 2026.
+This briefing provides a high-level synthesis of geopolitical and infrastructure developments from the last 24–48 hours, characterized by escalating maritime threats in the Persian Gulf, a widening legal and political rift between the U.S. and the semiconductor industry, and significant shifts in the Russia-China-North Korea axis.
+
+---
 
 </div>
 
 <section class="card" markdown="1">
 
 ### 1. Subsea Cables, Space Timing & Digital Chokepoints
-The race for digital sovereignty and the weaponization of satellite internet are accelerating. Southeast Asia and South America are aggressively expanding physical connectivity, while the "Starlink dilemma" continues to complicate grey-zone conflicts.
-*   **[2026-11-30] SE Asia Connectivity:** Viettel and Singtel have commenced construction on the 2,500km VTS subsea cable, a critical link for regional data redundancy. [Source](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGRpQTFWVVZUTmljOVpsalBvUlJ2bzZ1amhZMW1aQUFsSTBoTkE4Wm1RNWoyVGdZMHZDWkxUWFNZbEpBZWw0YVExWDBIQjR3aC1SeEp0VFp6eG9UNGp0eXVnQzAzM2h6Ym5jTHNwc1hSblFURUtFVmx6NnRSYVF5cXFkTmRHQnNQcXdDTXhBSTdrQTNMU2FGbHpJT2dlUERwUktHZDRUUVg?oc=5)
-*   **[2026-11-30] Brazil Infrastructure:** The AFD and IDB have secured financing for a major Brazilian subsea cable, aiming to reduce digital dependency on Northern Hemisphere hubs. [Source](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNzc4ZTlsd3oxVlRBMmRWQWpWcExfNEY4cVV2QWVHTUprR3NXVWZYQ2RjN1ZvUjhSMFJ3eXJJU2hHQnVJLU1iTnlTaTJGSzhPNTZ6d0ZrQ1ZhQktIOXJleXBFaURxSHZzY0EtR0RseTJDem8yd01QMjdFLVNJcWtJa3NuTlpuZjV4ZkRN?oc=5)
-*   **[2026-11-30] Starlink Denial:** SpaceX has officially denied reports that Iran utilized Starlink for military operations against U.S. forces, while Tehran labels seized terminals as "spoils of war." [Source](https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html) | [Source](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnFsX3MzWEtVQ0VvMFBlRkxoU3F2ZHJETkRERzloM1pKemYzd2htcXlVdTRVeFpGNEo4QzNfblJNaVRBMkZXYnpxY1pLZHUxLWc2SlJZTzVTaUJDa0ZaaDRKYl9GTV9uLUEtRFVDQ0hnUE1yV1pHSUZ5dFU3WlpTRGVUdVhpd3luT2RoUjRQUDVTU3JNSzBvbThVdlhrbVVLajdLRUdubk5VenVHd3lwLWZ5d2I3YzFaQUN0WXEtMFF0T3ZqaDloUW1XdzNWdkl4eEtBWDBB?oc=5)
+The race for digital sovereignty has accelerated with a flurry of new subsea infrastructure projects in Southeast Asia and Northern Europe, while the UK targets Russia’s space-based military support.
+
+*   **[2026-12-02] Northern European Connectivity:** GlobalConnect has brought a new subsea cable ashore to strengthen the Sweden–Finland corridor, enhancing redundancy for the Nordic digital grid. [Source](https://news.google.com/rss/articles/CBMixgJBVV95cUxQaS1na2YwMXkxUDZOZ1ZlaUNYbWt4a0NXZmk2b0Q4dkNnbVBhcF9vemJlaF95Y1FOTmFOQmJZYjNLdlRjRklFYmdPcDY5ajRLMWFadnRCNnV0bEpjcWFmR2tsRFRUR09sZlpkRjlYUTNHek90S2dNUzVNbTVKRkhrNHZaTkQxbEc3S2t0QVdDRktTTWlXVVZPZm1EdGRRREg5ME9QdmxmX3VxQURQdGRHZVFMcWR6eXZUTGlzcEU3Tm1HbVpKckptaW5wUURKVk9lb1VKXzIxUDJOMjJ4SXZyd2lzX0RiZzhrUHJFU0lrOER3NDNkSHdWRzdnd0pGOEZ3bERXckN3akJ0M0dLSkVaU3hqa2t0Zi1MRDEtdGxESmNlQVZnMDlRQ1hwNmNRRWhfQUlmNmw3bTJubS01UGNiU05YOTIzQQ?oc=5)
+*   **[2026-12-01] ASEAN Digital Expansion:** Vietnam, Thailand, and Singapore have greenlit several major subsea links, including the 2,500km VTS cable and a $480 million Thai investment to reduce reliance on mainland Chinese digital hubs. [Source](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOSjRveGZCNFp5d3BLNUcteTg3NmpxVTNlRzNIUFZWbVRhTXZocUV0dWZRV3VNT1Q0OUI5bUgxSDl6LWtiTk5YbVdzWlZ0NkgtRjFxOVRwWGxPN3k3MV9EcGZfMHFOOEdaMDNuOVl2bko1aTlWRUNkcHBlX1VMaVhWbXVzdTR6bXg3SVU1dlRhZUpZZWYwSWE4V3ZmazZ1Y1Q5Vm5LOTVMYWZONW9aVHQ0cXpRZjJIZUtpbjMxS0xDZmt0bERhUERxNnJDbVhwQkxPZWRLM2VnUG9zLTJnTXgwYU1Od9IB6AFBVV95cUxPVWY0MmNFbmU0bHhsQ0ZLbXI5LWhyNkkzc0p5cUdnUXV1bkpXWi1CdzJiWEZPV2JzaHFWVS1CX3lIYVhWNG9uWU1HUFBFRmYybUFkUWx6a0VzSTNQdkhGb3FwWFVHYWN5UlQ0dEVOV3pVZmQ4cmNXaV9RakRqVXBZQjVkR3Nuek9FNjgxNHlpNjdLalFmM0VnWnBqb0xNMk1rX3hUWTZwQXRNWnRjQUJwTnV6dGxHOUp1NUpWN3U4NVYyWWVHRXZrWWlBT1J2SHh2QmhPR1p1aFJRYUxFWjF6N3JVdGROeGg0?oc=5) | [Source](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOGRpQTFWVVZUTmljOVpsalBvUlJ2bzZ1amhZMW1aQUFsSTBoTkE4Wm1RNWoyVGdZMHZDWkxUWFNZbEpBZWw0YVExWDBIQjR3aC1SeEp0VFp6eG9UNGp0eXVnQzAzM2h6Ym5jTHNwc1hSblFURUtFVmx6NnRSYVF5cXFkTmRHQnNQcXdDTXhBSTdrQTNMU2FGbHpJT2dlUERwUktHZDRUUVg?oc=5)
+*   **[2026-12-02] Space Sanctions:** The UK has imposed new sanctions targeting the Russian space sector to disrupt Moscow's satellite navigation and intelligence capabilities used in the Ukraine conflict. [Source](https://www.reuters.com/world/europe/uk-targets-russias-space-ambitions-with-new-round-sanctions-2026-12-02/)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 2. Maritime War-Risk Insurance, Shipping & Red Sea / Hormuz
-A dual-front maritime crisis is unfolding. The Strait of Hormuz is being actively mined, and Houthi threats have expanded to cover all Saudi Red Sea ports, fundamentally altering global tanker risk assessments.
-*   **[2026-11-30] Hormuz Mining:** A third tanker has struck a naval mine in the Strait of Hormuz. U.S. forces successfully intercepted and destroyed an Iranian sea drone attempting further mine-laying operations. [Source](https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html) | [Source](https://gcaptain.com/u-s-strike-reveals-iran-is-still-trying-to-mine-strait-of-hormuz/)
-*   **[2026-12-01] Red Sea Escalation:** Houthis claimed a direct hit on a Saudi gas facility. The group has issued warnings to Jeddah and all Saudi Red Sea ports, leading to a plunge in port calls. [Source](https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack?traffic_source=rss) | [Source](https://news.google.com/rss/articles/CBMilAJBVV95cUxQN3BiUHY5UTZWQ3pvaFhFODBJeGlxWTB5YXdzNEFEcmRfTks5SjBPUlR3Tzg2MVRKT2EwUFZMLUcyZy1CXzd4eWRMN3A4SjNEbjBjNTdoUHVJM2NEVkFhb29OVWZtY0RZNGI1OXg2WkhpZnFhYWMzbWxVbU9PN3V2cmxGRkdDd0V6XzJrU1BtRTAyR2F4bmM2QTd1cWpXVUpIazJoSGw5M25oWDRTUkRQM0xDUzg4WV9RNmZiZl94TGxDS19sd2pjVmdXX25GUXd0UWoxdmRQTG4xc1M3VF9nc0R6Z0hSc3F1QUd2R1p1aUVENmVodzA4d1U3NnZTQ1Frb2VQRHQxdUpRMHd0MWdqM1FpaWI?oc=5)
-*   **[2026-11-30] Fleet Expansion:** Despite the risks, Capital Tankers has ordered 14 newbuilds in a $1.6B deal, signaling long-term bullishness on energy transport despite immediate chokepoint volatility. [Source](https://splash247.com/capital-tankers-snaps-up-14-newbuilds-in-1-6bn-deal/)
+A critical escalation in the Strait of Hormuz has placed global energy transit at its highest risk level in years, while the EU expands its maritime "shadow fleet" crackdown to the Indian Ocean.
+
+*   **[2026-12-01] Hormuz Mining Crisis:** Iran claims three tankers exploded near the Strait of Hormuz; this follows U.S. CENTCOM reports of destroying an Iranian sea drone attempting to lay mines in the world's most vital energy chokepoint. [Source](https://news.google.com/rss/articles/CBMifkFVX3lxTFAzNE9WRGhYeWJERXBDWDZxMF80dzFmVVRNU2FUdHY4TjZvNmdaeGRSU2VIUVJlellhUjdUaHlIcUZGdURmUmw0UW43ckgxQ0NYUjFHcG0xTGx1dGZJWXI5YncyRUZ0WjJkUHBpV196d004NXpQSXh2VGtwVzBLdw?oc=5) | [Source](https://news.google.com/rss/articles/CBMilAFBVV95cUxQaVBCNTFGUnFBSERrZjdjd3ZJSU11QW90SW5XbjBfSTlUZlkwemFYay1QVk53aktOUWNFRllaa1liV2FCTEpQTG1OUTFVUTEtTWJvY3h5Rlk2NFhEU05FSnZzNVhYOHAzSWE0YUhKQmZkMmloVUdScTktN3BNTmJTdjZwdmlPTDF5MW5iVDZRdk9UQUE0?oc=5)
+*   **[2026-12-01] Red Sea Airfield Obliterated:** Strategic hangars on a key island in the Bab al-Mandeb strait have been destroyed, likely disrupting Houthi drone and missile launch capabilities. [Source](https://www.twz.com/news-features/hangars-on-key-bab-al-mandeb-strait-island-airfield-obliterated)
+*   **[2026-12-01] Shadow Fleet Crackdown:** The EU has performed its first tanker boarding in the Indian Ocean, signalling a global expansion of the effort to seize and inspect the "shadow fleet" of tankers used to bypass Russian oil sanctions. [Source](https://gcaptain.com/eu-takes-russian-shadow-fleet-crackdown-to-indian-ocean-with-first-tanker-boarding/)
+*   **[2026-12-01] War Risk Costs:** Marine insurance premiums for Red Sea and Hormuz transit are surging as shipping firms reassess the viability of Saudi export routes under direct threat. [Source](https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 3. Semiconductors, Critical Minerals & U.S.–China Tech Conflict
-The "Nvidia Scandal" dominates the tech-security landscape as advanced Blackwell servers were discovered in Shanghai, triggering a Congressional inquiry into export control evasion.
-*   **[2026-11-30] Nvidia Under Fire:** CEO Jensen Huang faces House hearings regarding the diversion of advanced AI chips to China. The administration has issued a fresh warning to all U.S. companies regarding heightened "China risks." [Source](https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss) | [Source](https://www.pbs.org/newshour/politics/trump-administration-issues-new-warning-to-u-s-companies-about-risks-in-china)
-*   **[2026-11-30] Cobalt Supply Shock:** The Democratic Republic of Congo—the world's largest producer—has suspended cobalt exports, threatening the global EV battery and electronics supply chain. [Source](https://news.google.com/rss/articles/CBMikwFBVV95cUxPZlFvdUIyZ3lOZEVKUXotYURwUFhWanFyNnZfVk9mYkZ6ZVdYZzNIcXZwTV9SUUt1UEdubkp5Uk11ZWFKeDNHUFgtOWxWOWhBS1dFdHBuNG5MRTBzRHBRN2pKeHFwS0RFNV8yNXR5VGVjZ2lxQ2lobmNMRGo1cHdhNndFLWNaY01iQWZHdkdFaVdGWHc?oc=5)
-*   **[2026-11-29] Rare Earth Restrictions:** Thailand is banning the export of chemicals vital to Myanmar's rare earth mining, further squeezing the raw materials available for high-tech manufacturing. [Source](https://news.google.com/rss/articles/CBMiekFVX3lxTE1VTzJGRU9Eb0QzX0FFdlNhSUdrZHNlRUkycWJKdkFhZ1AwMW1uRXoxRkMzT2RydWREZHpYZUVsd29RZmpnMktPTVNhbkdCLUhhWGRIT3BkYWg5S3J1ZldsZHZCM0hqcWw3M3hXNk1ldWgxaHp0ZTFTZ0x3?oc=5)
+The "Nvidia Scandal" has reached a tipping point, moving from political hearings to criminal subpoenas, while the U.S. imposes a "kill switch" on tool maintenance for Chinese fabs.
+
+*   **[2026-12-02] Nvidia Under Subpoena:** The U.S. Department of Justice has subpoenaed Nvidia as part of a criminal investigation into the smuggling of advanced AI chips to China. This coincides with a 12-hour Congressional testimony where CEO Jensen Huang was accused of "willful blindness." [Source](https://www.reuters.com/technology/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-source-says-2026-12-02/) | [Source](https://www.bbc.co.uk/news/articles/ckjrej1x8zdno)
+*   **[2026-12-02] The MATCH Act:** New U.S. legislation effectively blocks companies like ASML and Lam Research from repairing or providing software updates for semiconductor equipment already inside China, threatening to "brick" entire fabrication lines. [Source](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPLUdmQnl3QS01UndnTjZKMTBGeFNqLXpsQVlaOVFzbExjaGd4SXhFeWYtRUh0Z2QzSTROWW45aVVHWGxVZWF4czdnRTdvNkdiY2Q3Y0dHaEVnR1FHUXV6d1o3TTFDelplZjdMd3ZwZUpGVzV2LW5EdlZaYm1rRlpvSlNSNWNJMVdW?oc=5)
+*   **[2026-11-30] Cobalt Suspension:** The Democratic Republic of Congo—the world’s largest producer—has suspended exports of cobalt. This creates an immediate supply-chain shock for rechargeable batteries and EV manufacturers globally. [Source](https://apnews.com/article/congo-cobalt-export-suspension-707663f7380928236785863c0139f408)
+*   **[2026-12-02] Domestic Shift:** Tencent, Alibaba, and ByteDance have reportedly begun shifting their AI development budgets away from Nvidia toward domestic Chinese chipsets in anticipation of further U.S. curbs. [Source](https://www.reuters.com/technology/exclusive-tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 4. Electrical Grid Transformers, Fertilizer & Industrial Supply Chains
-Energy and agriculture infrastructure are seeing massive capital shifts as nations prepare for a more protectionist and high-tariff trade environment.
-*   **[2026-11-30] Fertilizer Consolidation:** Mosaic closed a $600M production facility sale, while Nutrien announced targets to boost potash output by 9% by 2029 to ensure fertilizer security. [Source](https://news.google.com/rss/articles/CBMiogFBVV95cUxQeldXVk1oeFIyN29ZYkdHVFFqTW5QOWxfdl9sMXNReG8zenpsMExJVUNLVEwyR2pjYkpRVE92YWtrS3pyTVRCMGZRRks3emJ6YW8yWm1EYkZsT0VwakxTdzZGSk5VR19XYnhtW?oc=5) | [Source](https://www.bloomberg.com/news/articles/2026-11-30/nutrien-targets-9-boost-in-potash-fertilizer-output-by-2029)
-*   **[2026-12-01] Pipeline Revival:** Canada states that the revival of the Keystone XL pipeline rests entirely with the U.S. administration, signaling a potential shift in North American energy logistics. [Source](https://www.bloomberg.com/news/articles/2026-12-01/trump-s-keystone-xl-oil-pipeline-revival-dream-is-up-to-the-us-canada-says)
-*   **[2026-11-30] Industrial Shortages:** Industry groups warn that proposed tariffs will deepen the existing shortage of Printed Circuit Boards (PCBs), a foundational component for all modern industrial machinery. [Source](https://news.google.com/rss/articles/CBMijwFBVV95cUxQQTlMTjdlU245SzRYZTRCY0plZjlPQk9tQV9QSEM5YVlUeVdYbGJwcFEyVFR0bjNUY3A2VEl5czBkYmZ0X1J6X0NyN1JJWkZ6UVhlelFSWUhxenpoZ2M4RUlXdVBOYkFVMER1RjJ6N0Nvd0hhMmg5cjRFdFpTQWRqTHQ4bGZnZ0NNaGFja2N0cw?oc=5)
+Energy costs for agriculture are under pressure due to the Hormuz crisis, while the U.S. streamlines its own industrial permitting process to counter Chinese dominance.
+
+*   **[2026-12-01] Fertilizer at Risk:** The escalation in the Strait of Hormuz is directly impacting the costs of fertilizer and fuel, threatening the margins of global farmers and risking a second-order food price spike. [Source](https://news.google.com/rss/articles/CBMitgFBVV95cUxNd21tWlNFSkQ4aC13LXZUOGFENVllMU1INVN3V24tbzQ5YWNBb3UxLW5hSkdCOFRCcktuRlJtM29CUUYtTGhjQ2xmbW90RWhleEtmblhRcjAzRlVmMHBFRUt2M0tFeU9mZUF4Z1ZwLVltck9Rd1dMVGlSS1lYMlV0RG40eDZCQ3RPZ1dJNVprb0I5QVRqQmZiNWlMZ0I0elZKTENWbmctSk94aWpuRENSc2MtSFhjdw?oc=5)
+*   **[2026-12-02] Permitting Reform:** The U.S. House has passed a landmark permitting bill intended to accelerate the build-out of electrical grids and mining operations, a move seen as essential for "de-risking" from China. [Source](https://www.theguardian.com/us-news/live/2026/dec/01/nvidia-jensen-huang-donald-trump-house-committees-china-spying-chips-democrats-senate-leader-latest-news-updates)
+*   **[2026-12-02] Shortages to Persist:** Industry analysts warn that the global shortage of AI supply-chain components will last at least two more years, favoring manufacturers with diversified footprints. [Source](https://news.google.com/rss/articles/CBMidkFVX3lxTE9UcUJESUowaXhRYWRvNDBMUEZrbzFGOUpyNXRpbzBjQ25EX3I2N1B1dVpDS21TY0FLVU05Z0NIQ1lTUHV2VEl3NjMtX181NldyX0Vvd1ZJNS1vVm1QbEFaN2xRNE5FYllIOXdiQnYzZHZWLWhuZlE?oc=5)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 5. Active Wars, Peace Negotiations & U.S. Policy Shifts
-Traditional alliances are being tested as the U.S. prepares for a change in administration. Gaza stabilization plans are being briefed to Trump, while the war in Ukraine spills into NATO territory.
-*   **[2026-12-01] Ukraine/Poland:** Russian missiles hit Poland following the conclusion of a major postwar force drill, escalating NATO-Russia tensions. [Source](https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/)
-*   **[2026-11-30] Gaza Peace Plan:** "Board of Peace" officials (including Kosovo, Albania, and Morocco) have briefed Donald Trump on a Gaza stabilization force, as Israel approves the deployment of foreign peacekeepers. [Source](https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss) | [Source](https://news.google.com/rss/articles/CBMinAFBVV95cUxQS2dCdkh3Z1QtX3Z1VmE0dWdncFR2U2x5elNrSzNDaE5Cel94U2lSNXc5QVVldFozVmJJaXVMV3BBS0lYM21QNG5CcUp1c2NJLTBqNXNFb3UxRmxXcTZzWnVoa1paZjBrTi1FNFZla3JQTGxCaW1NSWhvRGJkbDVEazIzd2JfQmdqSnA3Mmw1RTU0MlREdERHLTktWXY?oc=5)
-*   **[2026-11-30] China-North Korea Axis:** Kim Jong Un is visiting Xi Jinping in Beijing, a move widely interpreted as setting the stage for future negotiations with the incoming Trump administration. [Source](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
-*   **[2026-11-29] Saudi Defense:** Pakistan is sending troops to Saudi Arabia to bolster defenses following the increase in Houthi kinetic attacks on Saudi infrastructure. [Source](https://www.npr.org/2026/11/29/nx-s1-6057111/pakistan-to-send-troops-to-saudi-arabia-to-bolster-defenses-following-houthi-attacks)
+High-level diplomacy between Xi and Kim signals a "fortress Asia" strategy, while the Israel-Lebanon ceasefire is tested by allegations of war crimes.
+
+*   **[2026-12-01] Xi-Kim Summit:** Kim Jong Un’s historic state visit to Beijing signals a deepening of the China-North Korea-Russia trilateral axis, with Xi positioning China as the primary mediator against Western influence. [Source](https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin)
+*   **[2026-12-01] West Bank Volatility:** Israeli extremists have set fire to West Bank churches and monasteries, sparking fears of a "religious war" and prompting the IDF to launch operations against illegal settlement outposts to prevent further escalation. [Source](https://www.bbc.co.uk/news/articles/cmn907005893o) | [Source](https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements)
+*   **[2026-12-01] War Crime Allegations:** The UN has stated it believes both Israel and Hezbollah may have committed war crimes during the recent Lebanon conflict, specifically citing strikes on medical facilities during the ceasefire. [Source](https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon)
+*   **[2026-12-01] Israeli Government Transition:** Opposition leader Gadi Eisenkot is nearing a coalition deal to form a new government, signaling a potential shift in Israeli policy and leadership. [Source](https://apnews.com/article/israel-government-eisenkot-trump-e740928236785863c0139f408)
+*   **[2026-12-01] Houthi-Saudi Escalation:** A Houthi missile strike across the Saudi border has killed 60 Yemeni soldiers, marking a major breakdown in the regional "cold peace." [Source](https://www.france24.com/en/middle-east/20261201-houthi-strike-kills-60-yemeni-soldiers-across-saudi-border)
 
 </section>
 
 <section class="card" markdown="1">
 
-### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness/Survival Trends
-For the average consumer, resilience is no longer optional. Energy rationing and food logistics disruptions are becoming state policy in several regions.
-*   **[2026-11-30] Energy Rationing:** Tehran has implemented daily power cuts due to energy shortages, while Russia is forced to import fuel as domestic shortages worsen. [Source](https://news.google.com/rss/articles/CBMirgFBVV95cUxPbDgwWk5vNzh2WFBPb3hTTjdsTkZkd3ZuYVctSjNzUXpfQmpYM3hsVGYybGFMZGMwbjltNGdiOUY1X2hBd2pvbnUzV0k3aEUtQkl3QkNoV0RVZHNxdGtyOU8wVThtUUZ4Q0NOd0N3UmgyVnlHNDFiTjM1MU9xbVhyS1owVTJTMC04TFdwdDRJSEZaQUJRMDBPTkgzWm9RSDRvYlAtNTlkTHF5Q2Vmb2c?oc=5) | [Source](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUHZDcG8tOVVXRk9aTi1EazEwNkJONmRuQTh5UnlQdnczbXFrc1BsZUY4N0ZLNTM4RWFjNldpSmxFTWhidmQ3MHgwX2lqZGpwaVI3UF9zRUFZQ01yVmc5MFNuWmZyQnJ4MlREUkJpM1l6QVdfTmpENVpPekpVeC1lZVpOZDdWaHRTT2ZBUllaWU91Mi1lc05tYlhaRi11ZENCdlE?oc=5)
-*   **[2026-11-30] Border Closures:** Estonia has shut its border with Russia over sabotage concerns, leaving families divided and disrupting local trade. [Source](https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss)
-*   **[2026-11-30] Crypto Liquidity Crunch:** The Trump-backed "World Liberty" crypto token has plummeted, leaving lenders with almost nothing as investor losses hit $1.8 billion. [Source](https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html)
-*   **[2026-11-30] Health Crisis:** The Ebola death toll in the DR Congo has topped 6,000 in its worst outbreak on record, complicating the aforementioned cobalt mining operations. [Source](https://news.google.com/rss/articles/CBMimwFBVV95cUxQT2ZyMVR4RmNwaFBoaDFUSmdvaFNFTUdmMFFQWGpDcVR6bTd2RTdXNnJwNHF1RWdQcnRjdzUycGQ5MERmTjBKUlNickdwUTdjSHFiLUdnajNlaWx5Z25TMnJRdExwWGcwRkFJM292UUZmbUViS2NVMEFGSl9zYVdtRm1VU29NVWdkX2JYaUx0RDU0N25zZUdFSWNxVQ?oc=5)
+### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness Trends
+Environmental crises and pollution seasons are transitioning from temporary events to permanent drags on household health and resilience.
+
+*   **[2026-12-01] India’s Pollution Crisis:** The annual "pollution season" has reached public health emergency levels in Delhi, forcing school closures and raising concerns about long-term respiratory survival trends in the region. [Source](https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi)
+*   **[2026-12-02] Hidden Asbestos Crisis:** Russian strikes on older Ukrainian residential buildings have sparked fears of a hidden health crisis, as asbestos dust—common in Soviet-era construction—is released into the air during daytime attacks. [Source](https://www.bbc.co.uk/news/articles/cmedqgwegjzqo)
+*   **[2026-12-02] Agriculture Droughts:** Both the U.S. and Ukraine are reporting worsening drought conditions, with Ukrainian farmers struggling to sell harvests and the U.S. industry facing long-term aquifer depletion. [Source](https://www.dw.com/en/ukraines-farmers-struggle-to-sell-harvest-amid-war-drought/a-70923053) | [Source](https://abcnews.go.com/US/us-agriculture-industry-risk-drought-conditions-worsen/story?id=11630250)
+*   **[2026-12-01] Water Desalination Trend:** St. Kitts has been forced to turn to desalination after the total depletion of its primary aquifer, a trend mirrored in the West Bank where landfill closures are fueling a mounting groundwater environmental crisis. [Source](https://news.google.com/rss/articles/CBMimwFBVV95cUxOT1ItczJGZ0JtUE5ueWZmX2RHZEY3SmlwbEFjRV95M1VDMDFmbDFCZlpFdUhMQ0x2NmNzTGo0VEVZaF8waDF1UWtoek90T2dl?oc=5) | [Source](https://www.aljazeera.com/news/2026/12/2/israeli-landfill-closure-fuels-environmental-crisis-in-occupied-west-bank)
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past global briefings</summary>
 
+- [2026-12-02](archive/2026-12-02.html)
 - [2026-11-30](archive/2026-11-30.html)
 - [2026-11-29](archive/2026-11-29.html)
 - [2026-11-28](archive/2026-11-28.html)

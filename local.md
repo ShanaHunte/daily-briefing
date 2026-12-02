@@ -37,13 +37,13 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l on" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Raleigh &amp; NC Household Costs</h1><p class="date">Monday, November 30, 2026 · Updated Mon Nov 30, 2026 8:15 PM ET · news from the last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Raleigh &amp; NC Household Costs</h1><p class="date">Wednesday, December 2, 2026 · Updated Wed Dec 2, 2026 5:17 AM ET · news from the last 48 hours</p></header>
 
 <section class="card" markdown="1">
 
 ### Local alerts and emergency notices
 
-Checked Mon Nov 30, 2026 8:10 PM ET.
+Checked Wed Dec 2, 2026 5:13 AM ET.
 
 - No active National Weather Service alerts for Wake or Durham County right now.
 
@@ -55,18 +55,18 @@ Checked Mon Nov 30, 2026 8:10 PM ET.
 
 ### Local news highlights
 
-* **Gas tax deadline**, The North Carolina gas tax is set to return this Tuesday as state lawmakers are not expected to vote on an extension of the current relief measure. 2026-11-30. [WRAL](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS3BwYnhlRXlHR0Q3ZlI4SGE3cXVHYTBiYTA2eHdQXzg2UHJDMUF2NG5FX1pXSVFiTzEzWnZIaDdkMHBuWjJLVVlFSGE2VlRSQ0N3LUU3UXdOOGQwRTF0YURhRzl6bGFPTm5BbGpyaVBfZ3lZcS1ZVkEya3BGS2ZGbzNTaFB6cmxBM0Z6cXhYQS1UTnRrdVdnUnAtTGVoYjZYbW5KWW02a2ZBc3EwTVgyQ1h5aFRkTDZYYXRySUJTbU5TY3VkTWhQdDcyOHlFamgzRlJCZFRXT3U?oc=5)
-* **Battery disposal ban**, A new state law banning lithium-ion batteries from being thrown in the trash goes into effect on December 1. 2026-11-30. [WRAL](https://news.google.com/rss/articles/CBMifkFVX3lxTFBmOXZrUEM3SDNHVUx6aU8zTXE5eWtDVHZ5azVMSmdXdE4zVy1OTTRLZFBaRE1jSk13MVk5WmJRbHk5QkFKOU9OeEtqNHFZbXlGUGRqdGo5OEQwLUtyRGNydjJWSE5HeFpveHhweUhPX1lJS1VFaXB5eVFlOHhvZw?oc=5)
-* **Water conservation**, Durham officials are urging residents to reduce water usage as multiple water main breaks occur during an ongoing drought. 2026-11-30. [CBS17.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxPbDZVbUpnUUQtTjJqYXV2MEp2ellmZ1ZmTWlWalRsaV9CaUtxWkNaM2E5enE1ZmJaZ3VaUG1UTm9rQ1ZWQmFVT2ZJWmNyN2I3ZnlhaHpCNGRBRGtvZU8ydWFWUXBWWHN2NHhscmRGYWEzNFpDRExneDlMQV9BOUNIRjVkSGNwQ0c5bGV0enl6XzN0WFE?oc=5)
-* **E-bike regulations**, A new North Carolina law establishes a three-class system for electric bikes and requires helmets for certain riders. 2026-11-30. [ABC11 News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1Zkb1Ftc2VoLWN1bkQ2dWJPM3I3UlRUdFY5aTFzY2JLWWZ0VmF6aDlrNC1BTVRSZC1mNzdmZElYRlM2UTkxTURLSlF4bzNpeGxjSy0xODVfczZpaEhuVlROMGdMcTFjd1pjLWpsQm8wSTEzS1J3QmhzNzlnTmdwaDIxU0RHMmtuYkZSY2hOSjIxQVdUZ2pMRjY3R2FLT3hkZDRONWVfdW9Eal9hWFRxdVl30gG3AUFVX3lxTE5lVWlmTTNVU0tiYWV0aU1IQTJPVkY4Zzd3QlZWLW5FQ21mOEpERDlQaFEwM1BRMnBhSjdpcThWVk5nTXY5dGYxQnI5SWV0MEkxR2NIQjRyWUY2bFh6WkJUcUlHTVNkbktiVnlhbzNkQ21zNlVhN0h4X0E3Qjd0WUh6MC1ESU90NHUxQUJZeEdsMTY2M1pGUHpLay1mQzJyWXkzMmF0Nm9wLTFKdjRfSXRhd1A0cTZaMA?oc=5)
-* **Shipping deadlines**, Households are encouraged to review shipping deadlines and tips today to ensure holiday packages arrive by Christmas. 2026-11-30. [ABC11 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbE85MEdySmpFU1QtUnJOcFpiQjUxZlR3Zk9Za0NBMHhsaHJIajExTVh3ZUpyU2tQSUxmVHJ5UFR1MVpDR2pyQ3ZORDNpN18yUTE4OE56SHFPeHYtY181MDZLZy00Y25kMkJCdU83U2ZHN29uMUhXWVNidy1XZ3hpeER6T0VHbllkT2hfb003ZnhyZ1A0cEg0QmIwR0FxRW03d2wyamRYSngtdw?oc=5)
-* **Shooting arrest**, Durham police have arrested a juvenile in connection with a fatal shooting that occurred on Allgood Street. 2026-11-30. [CBS17.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNZm9hb3ZNRGIzR1BBbFlLeldDNy1EaExXSDE0c0lTZDRobW9wcG5TVjk5Ri16NmJVRHEzSGQwcjViYUd2Q3lKMW9KY3RkT21GcEIxWWRna0tLckdCOHkycmpKdHE3MF9ubE5yLUx5ZFBodmJLclBCcFV2N2FkUnFRZkVNLWVxZEM1eDB3SXl6YnRwTWY3ZU5Mck1ZUTdvNDRxU0NWQkJyQTF1V0M2b0pfNDdCeEpKcFQ3TEpvSHliQllmUUVOMm9FVVB30gHPAUFVX3lxTE5vRmRDM3FJLXhGc1FTeFlxZ3dOQm1xNDI5T0lrM2Fkb3BwLXpOTzdtTDJhTm8wYjVsdGZUMVJrN1NlMVZqNTZyZ0J2V3dfenU0RzlDQm5DUVIwS052NWpTaDZMcXdoSlNMTGJIM2d4S1F4RVRRb2JTeXlzRGUwMlR6bTdjRTRXdGtscXlvVkc3UzNxQUU1MGtodmdjeW4xaG55NkJlNk4wdlA5ZVBsYnBWQ3ZjV185UnN1d29OTDU4ZGpMOV9PRmI1dTVJSm9lcw?oc=5)
-* **Garner family trial**, Jury selection is underway for the trial of Jordan Porter, who is charged in a 2023 crash that killed three family members. 2026-11-30. [ABC11 News](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbXZVYnZVMkN4em1aVTNxWlZvYXk0ZW1aYzZvdlBpbXRnem40TmdrU3RSTEpRRFh3VzRpdTNyWkhjQWpWSHlobUM3TlVMNW40MnlDWmthZkstblV3V01QTHJSUkFMQTUxb19WRzM0SjNyTzhOMkRrdjV5MWdJSE5xbS02NFZxUWNMNUNsMGdkRjF5dkNRN2hZeWhlNC1aM2x2clBrY3EtZE1ZOGJ6aEozNDF6X1JST2tCYm1WRkx1aXFob2ZrX3pCT19kUmZFc3JlMG1ZRjNDN3J4VmtlanhqYdIB5gFBVV95cUxPbHRCVUdWNHhvcTFWOHhVQjMyU1RfU1RodHdSWDhuTUE1Q09ZdlRoWkpiN3g3cEFtRWZGVmEteDAxQlprdHc2TTJER19PWGQtTEluWUxhWXNqUkhqajlJbnVwWERUYzBVNU01X3p3MVpRYVRoU2NNR1RDX3hnbmhPXy1haHRTRlQ1UkNxTUFOcTlFby1oNF9NY3hIUzZEVWRFa0RxSnNDRDBzMW9rWWV5NXVYZzRqX2ZFd0lxa21ZMXgwQ3ZBaG5WWFMxS3lsaU9ZQURXM2tlY2pDRERrUDBWdlFYZ1lfQQ?oc=5)
-* **Proposed hospital**, Duke Health has proposed building a new hospital in the fast-growing Research Triangle Park area of Durham. 2026-11-30. [WRAL](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmw5ZTJFaUxJNTR3MzF1QjRxa0pVOC11bG0wVnBqUzY0dUNDLUstRjh6RlgyMG1TVWxBeUNJSVhsTWFZeTZmcHhPM3c4dlJrR282aVdsb3Y4aGlZUzFMZ0x2YlZKSUw4UG5sM0dCSHMzMjJGSjRoZ09tSWJZbDdmUUItWQ?oc=5)
-* **Knightdale structure fire**, Firefighters have brought a house fire in Knightdale under control. 2026-11-30. [WRAL](https://news.google.com/rss/articles/CBMiigFBVV95cUxNNUduWXRWZWpWNTBQTG1fLUtPdGhLdWhaUXo2aGhQWUF0dkNkY0ZnRTgySEU2MHNsRXZ0VkstNXI3ZDc5Z1ZuQVhhb2c0U24yZ0EwQ0dkZFRXbk9FVEllSEx2UVMwSFRUMm5ZVnQxS0Jia19LTWhZc3FMa3N5T2hCS3lJUTVwTzBZS2c?oc=5)
-* **Affordable housing**, A new housing initiative has launched in Raleigh’s Idlewild neighborhood to address local shortages. 2026-11-30. [CBS17.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNaklxWnJQS1AxVmM3blJxQV8tOW45QU1RUWtmY25uLTRuR0lXSDRLNk14bWJkTUQ0MGZhejN4bVRQRTZoQkY4OUw0Q054YzlTRVVoVmdxbHFrdlE0VXRNYk5faVRLWVRDWXE4c0huNG5DS3dlMFpaNXBkYjlfVWVIRTJkU2w4UjNoTUN2aUI0QUJMbFFLRWhwLVd5ZndzazE2SmxFUlFRNjVWUFhsSVBTTlVmYXVkSS1kMFJXZ05aeE5qWndXWVl30gHMAUFVX3lxTE83c2tVSzlpWlZ4Ui1MVGl6MkJiYTg1OFViSUE5YllHTE9uRUE3SmtrM1M1dUF5eGpaeWg3bEdidmhLdnIzTjRuSUU2S21USE1mZHFXaDM5amhsdGhaZjN5cVFEX2xhTlVCcmJ0MlBHM1RXX3dBMXhvdVFKYXZkenRaTzF4ODBZNlA1NlR3STZzcEFqSWlTLVIzRkRqOVBvVHptWVR0ZU1maUYyY0ZSQmRiMXRwQWRiclNZUl9PRVJ6d1E4QnFEUzFVRVlEOA?oc=5)
-* **Fatal Durham crash**, A motorcyclist has died at the hospital following a collision on Holloway Street in Durham. 2026-11-30. [WRAL](https://news.google.com/rss/articles/CBMiowFBVV95cUxNb1l5Yzg5TGVBSzVQRW9iTlpvdDZUaXJuLUtQRldQX3VPUnd4SHJ4dmM3OXRVLW1CZVVYWW5xUzBLT3JzRm1rT1NGb3Q3eDNKN1FoTExETG9ZbDZuRThwY3dkRE1aNzQwMUUwZ2RlaHg4NG1nbEhjbnFRcXJKc1ltM04tM1BDSXp3Q0QxaTIyLUZJQmkweDdOb0pHWVVScjJNRm9r?oc=5)
-* **RDU travel alert**, Post-Thanksgiving travelers are keeping Raleigh-Durham International Airport busy as the holiday weekend concludes. 2026-11-30. [WRAL](https://news.google.com/rss/articles/CBMigAFBVV95cUxQdGNXaXdjUWVfWktRT0xoTmE3RW8yWHpYRFJRNUpOazlJQnVzV3FlV2N2ZVV5MmdmZTNkTnh0Z0dtUVl0M0JBYkhPZEM0ZnpOTDdBcFpDV2Z6UWh5d2Vma3l0a0h6dVF3RzloN29TZ1JmblZzUllpTXM1c0pTTFZMbA?oc=5)
+* **Durham market arrest**, The owner of a Durham produce market has been charged with rape and multiple other felonies, 2026-12-02, [WRAL](https://news.google.com/rss/articles/CBMitwFBVV95cUxQNzRTSzFPa2htM1ZneE5Rb0VwcGZaWkxqaVZXZWMwTExZeURuM2J3Vi1LdW9zY09tS1p2Ukd0LXNWRWhwanctREcwRzJjRHpZQVRHZHpKalY5Z1U1aW9iUVpQcnRLSXJUTXRBa1NPeXZvVVMwQnJZQ2VxM3M1OHpDQVpCODhMaTZfNEhUT3VZU3ZoQ1NuQlVkSnNOQkRiRTBMS0JaQW42ZTlMT2hKaGdHeUJYaEwySDA?oc=5)
+* **Clinic hours reduced**, Wake County has cut service hours at public health clinics through the spring due to a shortage of nursing staff, 2026-12-01, [ABC11 News](https://news.google.com/rss/articles/CBMilAFBVV95cUxNNjJSZTk2cjFnUlRjTzduMEcxV0txdmloY1U1aDJTVWRaamZCZ0dWRmxfVHRMZW0xaHJqRkNON2dSZEZ5UEdWTDhpdG03WTZtREh1OVJXbW51ZXRzSnNkRzdLa3J5V0JYa05xdFoxbFhkQ3VJTjVHcXdJVHp2N2N0aW16WFNDYzVnNkFieXI2LUVDbzA40gGaAUFVX3lxTFBnaGg2YTVteml1RDR1aXFQWUQ1a2ZscUNYUlZBMWhxNVNEdEtlYmtWN21udEtrYkg1VXJFZk4yX0hLdVZESkxnUUMtSnA2Q1pFYURoTF9Gek55VGhHSVFNZFVqNmhtZkVvQ0xnVVVSQzJLV2EtS0g1RERYek1JZ05tSnFZVUVZVWZTRTYxWXdGQlFSNl9nOXE5Mmc?oc=5)
+* **Nightclub shut down**, A court order has permanently closed a Raleigh nightclub following a history of frequent crime at the location, 2026-12-01, [WRAL](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWGxvSFZUbFktbHFZQ2wybWxaN2RLTXFCaG11V3NlMmRxczB6T1JYMVNlUkxUN0djMkt0V1J1aVh2UlM3VE5tU1pTQVNDU3hIVURYWmdYTlNKYlZCc1hOdUVkSnh6b0ppZndtemhyeUZvVW9LN1Yyb0ttMTRXeVAyWkZPNXUwRUFiaktXUlRXVQ?oc=5)
+* **Temple threats arrest**, A man was charged with ethnic intimidation after allegedly making threats against a Hindu temple and a restaurant owner in Cary, 2026-12-01, [ABC11 News](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZWFaWi1TNE5vWHU4RVRJU08xSTdGY0ptbm51SWdITHFlVXc2TFhFQXRDY2w2UFhtM0U5LV94Y0FVUDlyMWM4b2VMd1JjOEZZWDMwWnhtRkJnV2xaUFJsbmlqbVFFZWNzc3hqSjRQM05JWDNBeVpCeVkzd21xZ01iRXA3Q3plTlg4bWZ0dnJiWFF5VDdSU0JWaDR4bDNRMlJrZWR1RmVYUTc2bFh4eEZGdC1XWWdLMzNLZl9qVmwwcmp5d0llN2gyS0pfbFAwTkZT0gHWAUFVX3lxTFB1d0ZtQmQtYmttNDF6US1KYngzUHZNS0NZRjFsdjVGd1gzS3V3cUpDYk04dUNKTVpJdGpwZkE1Vlk3QXFOeUpfcVhodFBmaXN6ZGdPcHB0RU10TXZFRXp0allSdzFaSHBzTGF0MXE1MzZfREYzU2dLNmY5dzByWHpWc0k2RDk4djFtVEo4RkhSdkxidmh2RTFSaVhiN2lRbkJjeHljc2dZVEFNYURsTDBSeXdCVGYzSVZ3RmpOcFZZV0ZJM3BDLXI2RDlQc3V4WjQxbDV1M0E?oc=5)
+* **School board changes**, Wake County officials swore in two new members to the school board on Tuesday, 2026-12-01, [WRAL](https://news.google.com/rss/articles/CBMiigFBVV95cUxPaUhfTmV0b3M0Sl9CMFE0X0dsV1VhMWltYUdqUHE3TkdPLTREcTZjSWZFLTF5QnZnV1FYekdpTUwydEVhNXhPUFZBMFNpamw5NVBTM1lnSlZ6MXFSY2IyM0h5TG11dXFVYm04NXJXeVlBVkh0T2RHTE5fbjdJNV9GcldydUFPQWFNSVE?oc=5)
+* **Knightdale house fire**, A fire destroyed a home in Knightdale and killed family pets, displacing two residents, 2026-12-01, [WRAL](https://news.google.com/rss/articles/CBMikgFBVV95cUxNNnczeXZRQmRYek9TcElab29ON2pMVE5uMTBEdmVIeUkwUGI0b0ktelQ0RGRySXVoMW1ScWdPdTRLQmJlN0JrQkNCbDdOb3U3QTZKWHE3WkdHQjc1NjBnM1ZKQWxxTjlYTXItOXkybW1LNjM0WFV0Q0ZOUHZUWmtFNUd6cUQ3cUJPVTc4aXVhcVhTUQ?oc=5)
+* **Battery disposal ban**, A new state law prohibiting the disposal of lithium-ion batteries in the trash took effect on December 1, 2026-11-30, [WRAL](https://news.google.com/rss/articles/CBMifkFVX3lxTFBmOXZrUEM3SDNHVUx6aU8zTXE5eWtDVHZ5azVMSmdXdE4zVy1OTTRLZFBaRE1jSk13MVk5WmJRbHk5QkFKOU9OeEtqNHFZbXlGUGRqdGo5OEQwLUtyRGNydjJWSE5HeFpveHhweUhPX1lJS1VFaXB5eVFlOHhvZw?oc=5)
+* **New E-bike laws**, New state regulations starting December 1 require helmets for some riders and establish a three-class system for electric bikes, 2026-11-30, [ABC11 News](https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1Zkb1Ftc2VoLWN1bkQ2dWJPM3I3UlRUdFY5aTFzY2JLWWZ0VmF6aDlrNC1BTVRSZC1mNzdmZElYRlM2UTkxTURLSlF4bzNpeGxjSy0xODVfczZpaEhuVlROMGdMcTFjd1pjLWpsQm8wSTEzS1J3QmhzNzlnTmdwaDIxU0RHMmtuYkZSY2hOSjIxQVdUZ2pMRjY3R2FLT3hkZDRONWVfdW9Eal9hWFRxdVl30gG3AUFVX3lxTE5lVWlmTTNVU0tiYWV0aU1IQTJPVkY4Zzd3QlZWLW5FQ21mOEpERDlQaFEwM1BRMnBhSjdpcThWVk5nTXY5dGYxQnI5SWV0MEkxR2NIQjRyWUY2bFh6WkJUcUlHTVNkbktiVnlhbzNkQ21zNlVhN0h4X0E3Qjd0WUh6MC1ESU90NHUxQUJZeEdsMTY2M1pGUHpKay1mQzJyWXkzMmF0Nm9wLTFKdjRfSXRhd1A0cTZaMA?oc=5)
+* **Gas tax impact**, Drivers in North Carolina are awaiting the impact of the state's 41-cent gas tax on pump prices, 2026-11-30, [WRAL](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS3BwYnhlRXlHR0Q3ZlI4SGE3cXVHYTBiYTA2eHdQXzg2UHJDMUF2NG5FX1pXSVFiTzEzWnZIaDdkMHBuWjJLVVlFSGE2VlRSQ0N3LUU3UXdOOGQwRTF0YURhRzl6bGFPTm5BbGpyaVBfZ3lZcS1ZVkEya3BGS2ZGbzNTaFB6cmxBM0Z6cXhYQS1UTnRrdVdnUnAtTGVoYjZYbW5KWW02a2ZBc3EwTVgyQ1h5aFRkTDZYYXRySUJTbU5TY3VkTWhQdDcyOHlFamgzRlJCZFRXT3U?oc=5)
+* **Water main breaks**, Durham residents are facing frustrations as multiple water main breaks occur during ongoing drought conditions, 2026-11-30, [WRAL](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZGZfZVVtMkRwNlRfMjlNVkVJMUFvc1hWc29rejdmREpFWHhSZl8zSkJJRmhVbHFyVVAtbUhGZU5IWVF5cldTdG5oQVdMYWdGRlNwanZFNlgzMEZfWEZFXzBrakg1RmFVa0lOQS1LTWg5Zk5QWmQ5MWpNQXpzQzhsUU94WkhvUTd5OU9LVUlaaFdHbWczV3FUaUVaeHEweG5rUW9VNGluTnZ5clRlTlVDaHZB?oc=5)
+* **School employee arrest**, An Apex school employee was charged for allegedly encouraging students to fight and failing to stop an assault, 2026-11-30, [CBS17.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3pMdjE0RGg5Mk44b3pPekEyRE92eGRaQUoyQ19VOGtOZ3hUdzZMYlE0VFZwNU9TZWJFY3RLSkpYb3NCQzlhSDNKR1pFTG9lazhEUy1EQ3hTM3h0cmw5NVZJa0Z4cEF5YkpWVlpNTmFHR2d6SW1jNDlxeGNyVWlJeGhhTlpBTENxNGN4bFNOYUJWekY4d3NDVkdraVhNZGEyamN1VHR0WWFROVAwMFVIV08zakhHQzlPVWMwRFhaTDdieHl3TDR4Unpn0gHPAUFVX3lxTE42a0s5Z3dfVDVIYVFCM0RjSmZESzNIZnBiRHNxb29zZTFJQmhKYnFjYkMwdVBaT2QySWptczJORmh0dEp1U0ZEM1RIV0tWZFdkMlZsdW80czFtc0VjaWlxOGJMcVgtVkF4b19LR0JjQzVjMVA4Yk05VC1aX2ZjUzZaVkJMb1VXZzB2elFQX1V4cVFZQ1R3RUxfM014cktvZzZBU3liaXpROHk5dDJQaUM1TGIzb0VLTU5UdjNqMEJNVXItSHFZcGJaZUZwOHpJcw?oc=5)
+* **New hospital proposal**, Duke has proposed building a new hospital in the fast-growing Research Triangle Park area of Durham, 2026-11-30, [WRAL](https://news.google.com/rss/articles/CBMigwFBVV95cUxPcmw5ZTJFaUxJNTR3MzF1QjRxa0pVOC11bG0wVnBqUzY0dUNDLUstRjh6RlgyMG1TVWxBeUNJSVhsTWFZeTZmcHhPM3c4dlJrR282aVdsb3Y4aGlZUzFMZ0x2YlZKSUw4UG5sM0dCSHMzMjJGSjRoZ09tSWJZbDdmUUItWQ?oc=5)
 
 </section>
 
@@ -74,7 +74,7 @@ Checked Mon Nov 30, 2026 8:10 PM ET.
 
 ### Housing market: typical home values
 
-Checked Mon Nov 30, 2026 8:11 PM ET.
+Checked Wed Dec 2, 2026 5:13 AM ET.
 
 | Area | Typical home value | vs. 1 year ago |
 | --- | ---: | ---: |
@@ -144,7 +144,7 @@ This section could not be retrieved this run (RuntimeError). It will retry on th
 
 ### Groceries: average prices and this week's best staples
 
-Checked Mon Nov 30, 2026 8:13 PM ET.
+Checked Wed Dec 2, 2026 5:15 AM ET.
 
 **Average prices (national, monthly).** The Bureau of Labor Statistics does not publish Raleigh or Durham prices for these items, so this is the U.S. city average, updated once a month.
 
@@ -184,64 +184,59 @@ This section could not be retrieved this run (RuntimeError). It will retry on th
 
 ### Cost of living watch: utilities, benefits, financial aid
 
-As a public policy and household cost analyst, I have reviewed the latest developments for North Carolina and Wake County. The most significant financial impacts this week involve a sharp return of fuel taxes and an upcoming spike in residential electricity costs.
-
-Here are your actionable updates for the week of November 30, 2026:
+This analysis provides actionable updates for North Carolina residents based on news from late November and December 1, 2026.
 
 </section>
 
 <section class="card" markdown="1">
 
-### 1. NC Electric Rates, Duke Energy & Utility Bill Relief
-Residential energy costs are set to rise significantly. While tech companies negotiate "clean energy" options, typical households are bearing the brunt of infrastructure and fuel cost adjustments.
-
-*   **Duke Energy Rate Hikes:** North Carolina regulators have approved a series of rate increases. Starting **January 1, 2027**, typical monthly home bills will increase by approximately **$9.62**. Households are warned of a cumulative 9.5% rate hike, with a secondary increase already scheduled for 2028. [Source](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOb1A5Q2RCZF81QTJVRnRtbDc3aDlRbnkyclFqaUpPaEJOUTdnNXBUX01hZTVQeXNhN2dBSHRoYTdQOWdqbk9Xdjh1WWZYSHJ1VmVZQjM1TVpIbTJsbEZvV0RTY0NxTzBqX092Z1llMFlydFdhR0R0b25rZ2NqT0xNTEh2ck56NjVtT2hn?oc=5) | [Source](https://news.google.com/rss/articles/CBMigwFBVV95cUxNekMzWEo1cEFzTGJXOHgyY3FJc1RmcGNoOG1CRktfc2RMcl9GQnhlbFJsTTg1d21BMVpzMG1zeUlGUnlja0ZxZmlkVzdsU3pDMzBHWm1mRTFMQjZBbTB5MFQzY1oybTAwSVY4QWl0bmtMX1lTVThjUk9kVWllOGp6bFIxRQ?oc=5)
-*   **LIEAP Winter Heating Assistance:** The Low Income Energy Assistance Program (LIEAP) begins accepting applications on **December 1, 2026**.
-    *   **Priority Group:** Residents aged 60+ or those receiving disability services through DAAS can apply starting tomorrow.
-    *   **General Public:** Applications open January 1, 2027.
-    *   **Action:** Contact the Wake County Human Services department to apply for these one-time direct vendor payments to help cover heating bills. [Source](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUkxYUlhRamVONTQ2QnhPRFBFRVNaZ1FuOExmR182LVVXa3o4bVR5M2FWMVpGVURncGdsQURWMmt6eExsMElnTjZmQkI3eFMxX2VuREktMkkwUnpRN0k5ZzlnWXh3cTFrOGllMEk0ZEJHTXZMbWUzV1Q4dnBaNkpyd1ViQ3MxRE5nVlBDb2N2NE9FS0lrbVFnVG9NUUpLTDdESndiQWxDeGJIa2YwOTBuTVRZNHpGb0FQNDBqdjlPM1o2RHJzbkpVMXh2NzAwd2M5NzRnWldB?oc=5) | [Source](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPMUpRLWhSb1hYMEdYMFpRRVBEaGdjb2pHaldUaDEyRG8xajJFc1Rua2lJRnJGM3Q3Nl9pb2g0WmFLbDVYQzZXZTdKVExRY0FMNFc4TEVBSXpaX3hoamJmWFdaWm9uYTlrU1JnZWQzMlUtNzlyTkgzLVYzMHhVRFBaRXIxMlUtR3FFVmRKSXppN1V5V2RpSFlWb2xfSWhheHBDaUtzcWRNY0F5WURfV0QtS2RGT0FDaGNtS1dRbmJBVG1oN0VpT09KOHA1QUtUTGhCZlpVSlhuZEJUbXM?oc=5)
-
-</section>
-
-<section class="card" markdown="1">
-
-### 2. Unincorporated Wake County: Wells, Trash & Taxes
-*   **Budgeting for 2027:** With the Duke Energy rate hike approved for January, unincorporated residents—who often rely on electric pumps for well water—should anticipate a corresponding increase in their monthly water-delivery costs.
-*   **Current Status:** No specific new PFAS or property tax legislation was reported in the last 48 hours for Wake County; however, residents are encouraged to monitor LIEAP eligibility if utility costs impact their ability to meet January tax deadlines.
+### 1. NC Electric Rates, Duke Energy & Utility Relief
+**Actionable Savings & Deadlines:**
+*   **LIEAP Applications Open (Dec. 1):** The Low Income Energy Assistance Program (LIEAP) began accepting applications on **December 1, 2026**, for households with a person aged 60 or older, or those receiving disability benefits through the NC Division of Aging and Adult Services. This is a one-time annual vendor payment to help with heating costs. 
+    *   **Deadline:** General public applications open **January 1, 2027**. 
+    *   **Steps:** Contact the Wake County Human Services department or apply online via the ePass portal. [Source (WXII)](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMl9TSjN2RVIyZGdUMlVzeW5nUnZWd3JXc1p4ZXJWVVZMNm0wWEVsWC1laUc0VFlfbmNJZlpTeGVJdXIwdHBURzRxWk9CYnBRUURFVkE2ZFdVOEQ2WWw1RzMzM1l2blVRZm12WGFBa251TzJZSkZ3VDBzeGFZc0xFWVpCRnkxTUJhYW1BcWRJTDZvM0ZNZ2lB?oc=5) | [Source (WataugaOnline)](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUkxYUlhRamVONTQ2QnhPRFBFRVNaZ1FuOExmR182LVVXa3o4bVR5M2FWMVpGVURncGdsQURWMmt6eExsMElnTjZmQkI3eFMxX2VuREktMkkwUnpRN0k5ZzlnWXh3cTFrOGllMEk0ZEJHTXZMbWUzV1Q4dnBaNkpyd1ViQ3MxRE5nVlBDb2N2NE9FS0lrbVFnVG9NUUpLTDdESndiQWxDeGJIa2YwOTBuTVRZNHpGb0FQNDBqdjlPM1o2RHJzbkpVMXh2NzAwd2M5NzRnWldB?oc=5)
+*   **9% Rate Increase & Nuclear Strategy:** Duke Energy has secured a **9% rate increase**, impacting residential monthly bills. To mitigate even higher future costs, Duke has filed to extend the life of the Brunswick Nuclear Plant into the 2050s, asserting that maintaining existing reactors is more cost-effective for ratepayers than constructing new generation facilities. [Source (Simply Wall St)](https://news.google.com/rss/articles/CBMixwFBVV95cUxPOUM5S3JOLTVGMlZpSGxOdVFkeGdoNmFLektPcGFaRGJKRWticUtPM2ltUEFNdU0ybkVfM2toVTlxdXlra2RwcUpYUzlOR1I5VkhFejdidk95SnRUWFg3dTczMnlJTG4yb3p6aXg0MHVLRnIzOWlWVFpCNlB3akx3UDNxY0tqcG1YSjJsd0JSZE9qSGMxYVE4RnlHRzdwR2FJQUthQzdtTjE0RWxNX0ZVOUtmdjdzMmJPQ25jT3ExMEhaaWdmczNj0gHMAUFVX3lxTE1pbkVxVTdBTlJBTVFhcnpaNVZUYjFvODlZeUhIcS1SNWRPbkxXSnd4U2NfQXV2QnRYOXNvWTdPcjdaT0Y3R3pxYkRSZTNFdmZuT1NsekJaYzdjbnBNb0NvY0NWTjZsMmpzeW1aeDJDQzZqTXdSX0d3SzJiMmY2elBZM3h0MzNWZzNIU1MxQTk5OFBNREt5Z2pybHJzZ2h4amh1eGt4cjRJSXM5bTJTdlhBYTVVVHBSenJqZUdnX_7LyCFj_Qg77i_5G?oc=5) | [Source (Energy News Beat)](https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSjRhLWtma2dsbEgtSXJUTnc0ZlVlRFJNSXd6dTZVaUNWX3lLVG5LaDhoSjhCNVNmZXhaMDlNWkdwZ2tUSVlYWFFmbjExQW1IbmVRTFU3NElILXF6bEk2a2hrRGxDRG1Sc1I5UGNXNVhibnctS043cXUteVVKeFk3b2VPendmWkljTnR3NVlSUXZHbG80Q0RZZlNtOHIyQkFEVnZXWmpLZkQ2aC1iLUI1S1BVclhsZ3pjdG43cjQxajA3TGNjQTZzT3pjZHFZYTliY1hIaFdrSEN2eDV5Vnl0MGRyT0pGcTVQME12eEdGRTMtQ2t5VkE?oc=5)
+*   **Holiday Food Assistance:** Duke Energy has donated **$200,000** to North Carolina food banks. Households struggling to balance utility bills and grocery costs should contact Feeding the Carolinas to access these augmented holiday resources. [Source (Duke Energy)](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNM0t5VUdWUFplZF9YY2NQbTVpVDFkQzlsbXVDdHdXbllaN0VLS2pXMkRod1Vkanp1QzVUU2IzTW1sWk1ydm0zX2xCQkpQZG1OQ0lrdXBMaFdDcnJrYVZJQUJYYjRjUGoxRk1yQk5oaXZ0T2ZJakZBNUFrLTVsWVo4SnMyY2tNS2JyeUpaWnpQOXdWLTVha1AwRU9UVHZZLW9yYzlmdjl2SU9hbEItcFVPNlJNTVRsYjVIQ0dEdFM5LXJoeExXNmt2RkFCN1FnX3pYYmt5b2gxVQ?oc=5)
 
 </section>
 
 <section class="card" markdown="1">
 
-### 3. Raleigh Fuel Prices, NC Gas Tax & Commuting Costs
-Commuters in the Triangle will see an immediate jump in prices at the pump this week.
+### 2. Unincorporated Wake County: Property Taxes & Services
+*   **Property Tax Relief Discussions:** While recent local headlines focus on legislative shifts in other states (such as Wyoming's new relief bill), North Carolina policy analysts are monitoring the **NC General Assembly** for similar property tax "circuit breaker" proposals for seniors in 2027. 
+    *   **Action:** Wake County residents should currently verify eligibility for the existing **Elderly or Disabled Homestead Exclusion**, which can reduce assessed value by up to 50%. [Source (Gillette News Record - Contextual)](https://news.google.com/rss/articles/CBMimwFBVV95cUxOWERBQ1Uyd3F2N3NDMXVMRjZxdHVhQVlnckF1MDg5Q2ZEU0hFd1JNcTRtNk5TVlZoelBzUlVjS3hJTV9hWU1TTkU5WUphUkE1UGxWMVdGRE5nNDR3UmRmb1BiN0dfSEVZMTc4SjMzUld6SnhzMjR4aTlzdjNqS0ItVXZCb3RCMUh0d2gwSXhvZ2dqUndoNEpUeC1DMA?oc=5)
 
-*   **Gas Tax Reinstatement:** The temporary suspension of the North Carolina gas tax ends on **Tuesday, December 1, 2026**.
-*   **Financial Impact:** The 41-cent-per-gallon tax will return, adding roughly **$6.15 to the cost of filling a 15-gallon tank**.
-*   **Immediate Action:** Raleigh drivers should fill their tanks today or Monday to avoid the Tuesday morning price surge. [Source](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNODBjNWZmWDVKRDBTbXd1VjNQblhhSXl6NW1iam5Na1B5MTVkU0hNSHFJajdiZ1ZrWGluQUlKVnJGTjQ5UV91cnJaLWd3S1FfUGk5SFQzUWZ6dkZvOHk3WnFSWXRaZDIyZy0yeGdCQkc4elI0Y28xRFMzeFFuX1FCXy1lX183SlNfa0pjTjFnVlZTVHpVM2M5YUM5TklQMzkxOW5lSW1NZ1BZaTNtbklLdDA0bUxDTENOSTktRUpGU005Mk11UkVrMTA3U2VCejlxeGhmOTVhNXVFcHFuRGtMWUlza2VuN290UGtYLXdmRUFmZXBmTXliag?oc=5)
-*   **Regional Note:** Georgia is also ending its gas tax suspension tonight, which may affect those commuting south of the border. [Source](https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUZCQ2xDaFpmY3hsV1dQSEtmekRlRnBjRXdVS01BVGo3WFVhLWhYQzh6elFBb0JGSlBiN1ltOElOb3NKbHJULWcxYU9Ya0NqdzRVWWJfazFrZDd3QXc3eGVHVm1qR2lOZ3FHUTl5THltZS1OaGRzOGkxZmUzVmxxYw?oc=5)
+</section>
+
+<section class="card" markdown="1">
+
+### 3. Raleigh Fuel Prices & Triangle Commuting Costs
+*   **Regional Gas Tax Impact:** Georgia has ended its gas tax suspension as of **December 1, 2026**. Raleigh residents commuting south via I-85 or I-95 should expect to pay significantly more at the pump once crossing the state line.
+    *   **Action:** Fill up in South Carolina or North Carolina before entering Georgia to avoid the reinstated excise taxes. [Source (AOL)](https://news.google.com/rss/articles/CBMigAFBVV95cUxPLUZCQ2xDaFpmY3hsV1dQSEtmekRlRnBjRXdVS01BVGo3WFVhLWhYQzh6elFBb0JGSlBiN1ltOElOb3NKbHJULWcxYU9Ya0NqdzRVWWJfazFrZDd3QXc3eGVHVm1qR2lOZ3FHUTl5THltZS1OaGRzOGkxZmUzVmxxYw?oc=5)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 4. NC Medicaid & State Healthcare Benefit Updates
-*   **Energy and Health Link:** Public policy experts note that the opening of LIEAP (Dec 1) is a critical health intervention for Medicaid-eligible households. Maintaining heat is considered a social determinant of health.
-*   **Status:** There are no new legislative changes to Healthy Blue or Medicaid coverage reported in the last 48 hours, but households qualifying for Medicaid are highly likely to qualify for the heating assistance mentioned in Section 1.
+*   **Status Alert:** No major changes to NC Medicaid (Healthy Blue) eligibility were reported in the last 48 hours; however, the open enrollment for **2027 Marketplace plans** continues. 
+    *   **Analyst Note:** With the LIEAP application window opening (see Section 1), individuals eligible for energy assistance are frequently also eligible for expanded Medicaid. Residents should use the ePass portal to check dual-eligibility.
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 5. College Financial Aid & Wake County Youth Programs
-*   **FAFSA Income-Loss Appeals:** While no new state-wide updates were issued this weekend, the upcoming Duke Energy rate increases and the return of the gas tax serve as valid "changed financial circumstances" indicators for students filing FAFSA appeals for the Spring 2027 semester.
-*   **Action:** Students at NC State or Wake Tech who experience household financial strain due to these rising costs should contact their financial aid office to discuss professional judgment reviews.
+*   **School Safety & Youth Oversight:** A significant incident was reported in **Apex**, where a school employee was accused of encouraging student conflict. 
+    *   **Action for Parents:** Wake County Public School System (WCPSS) urges parents to utilize the **"Say Something" Anonymous Reporting System** to flag inappropriate staff conduct or safety threats.
+    *   **Deadline:** If your household income has changed since the last FAFSA filing due to a job loss in 2026, you should submit an **Income-Loss Appeal** to your college’s financial aid office before the Spring 2027 semester begins in January. [Source (CBS17)](https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3pMdjE0RGg5Mk44b3pPekEyRE92eGRaQUoyQ19VOGtOZ3hUdzZMYlE0VFZwNU9TZWJFY3RLSkpYb3NCQzlhSDNKR1pFTG9lazhEUy1EQ3hTM3h0cmw5NVZJa0Z4cEF5YkpWVlpNTmFHR2d6SW1jNDlxeGNyVWlJeGhhTlpBTENxNGN4bFNOYUJWekY4d3NDVkdraVhNZGEyamN1VHR0WWFROVAwMFVIV08zakhHQzlPVWMwRFhaTDdieHl3TDR4Unpn0gHPAUFVX3lxTE42a0s5Z3dfVDVIYVFCM0RjSmZESzNIZnBiRHNxb29zZTFJQmhKYnFjYkMwdVBaT2QySWptczJORmh0dEp1U0ZEM1RIV0tWZFdkMlZsdW80czFtc0VjaWlxOGJMcVgtVkF4b19LR0JjQzVjMVA4Yk05VC1aX2ZjUzZaVkJMb1VXZzB2elFQX1V4cVFZQ1R3RUxfM014cktvZzZBU3liaXpROHk5dDJQaUM1TGIzb0VLTU5UdjNqMEJNVXItSHFZcGJaZUZwOHpJcw?oc=5)
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past local briefings</summary>
 
+- [2026-12-02](archive-local/2026-12-02.html)
 - [2026-11-30](archive-local/2026-11-30.html)
 - [2026-11-29](archive-local/2026-11-29.html)
 - [2026-11-28](archive-local/2026-11-28.html)
