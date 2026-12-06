@@ -33,75 +33,81 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g on" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Saturday, December 5, 2026 · Last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Sunday, December 6, 2026 · Last 48 hours</p></header>
 
 <div class="lede" markdown="1">
 
-This briefing synthesizes critical developments from the last 48 hours, highlighting a period of intense volatility in semiconductor supply chains, escalating maritime risks in the Middle East, and significant shifts in U.S. energy and personnel policy.
+This briefing synthesizes critical developments from the last 48 hours (dated December 4–6, 2026), focusing on the intersection of geopolitical volatility, infrastructure security, and supply chain resilience.
+
+---
 
 </div>
 
 <section class="card" markdown="1">
 
 ### 1. Subsea Cables, Space Timing & Digital Chokepoints
-*   **MI6 Issues AI Warning:** The chief of MI6 has warned of "catastrophic risks" associated with AI and Russia’s use of "cognitive warfare" to disrupt digital information flows and public trust. [Source](https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning) [Source](https://www.reuters.com/world/uk/uk-mi6-spy-chief-warns-ai-peril-says-conflict-with-russia-not-inexorable-2026-12-05/)
-*   **Infrastructure for Data Centers:** Texas regulators have approved a $500 million gas plant specifically to power a new Meta data center, highlighting the massive energy requirements of digital hubs. [Source](https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/)
-*   **French Guiana Connectivity:** Following a new European cable landing, French Guiana is moving to establish its own data centers to boost regional digital resilience. [Source](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTEJqQW9Odks1a1UtUDdaTmVYR1RfQno5bEZnRmxQRmYzeF9mM3BsQ0hpSEhDWFRYRGtQbXpQVTNnOTBGUTlJVDFuUHdISkdMaklvQnVYQTlmZW5xNk1CVnNBVWhyXzBQUmFDTE5jaVY4SmkxZmtFWGR1Tlpsb1BONUw2cEJ6TFFZZ0VFTHl0MGpCay1zUURwdnNVZS1IRS1YbmhTT3l2M0hSeVJsdmc?oc=5)
+The competition between terrestrial subsea infrastructure and satellite constellations has intensified, while national digital gateways continue to expand despite regional conflict.
+*   **Starlink vs. Subsea:** Elon Musk claims that Starlink V4 satellites will eventually outperform undersea cables for global data transmission, a move prompted by interest from financial leaders like Jamie Dimon to test satellite latency for high-frequency trading. [Source](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYzNxRVpRc2pJcjYxdm5qQ2o5NGVOQ2NrRGdUXzUwcUtXeHo2T0J5a0x3cjdGSk84aGk3T2pfdDk5WWw4eE1odU4xREFDRUpCNU9SaDJBMXBMaVd1YzRiMjhWNllaUlVDT3B6QzV0ZXpBaWRWTVZBY1NBU0RtV01HNjBMNlAzZkUzaDNWUkVYS2trdDBaTmR1aTZEcy1SeDdWYmFhT1c3ZTA1cUNIV3lFNUkxb24wZHVkMTQtbm90bHEyVUFOUk5oQjFLT1FTbzV2SDV6VmVlMU1fLVBCMm9XOGNPVzhxM3l1WmVaZ1BMS2hFUjdj?oc=5) [2026-12-06]
+*   **Egyptian Connectivity:** Telecom Egypt has successfully completed two new landings for the Sharm El Sheikh-Ras Ghareb subsea system, reinforcing the Red Sea’s role as a critical digital transit corridor despite maritime kinetic risks. [Source](https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTzMxZl9rM09LUjhmTmhOcEltU1IzVjBXYmdrdTUxZnNPS1A4bW5CVzE5aVJ2NEIxVTlrNE1jbTZmWElQSjUxOGV6dDlMSjMxMWgza2ZxeklYbGh4alViajNSSEVJdjBFYi1COTBxS3VvQWgzcVM0alhNakxnU2o2bG92eWV4cFd3WGpBMFBBWko5MjJNa1FiaTBVZ0hlSmVIU3JoMVdlS25DMVNHM3RJUmVMakxNdzdLRUtOZVpXRVZ2QlBMUFJtcGtoUTJQSVplVU5DX0V5UWlQSzVwaGpnbHdFVy1hczZKaGU3eDlpM3BvUG04Qy1n?oc=5) [2026-12-06]
+*   **Nvidia Cyber-Security Concerns:** The CIA has reportedly flagged national security concerns regarding Nvidia, adding a digital security dimension to the ongoing financial and regulatory crisis surrounding the company. [Source](https://www.bloomberg.com/news/videos/2026-12-06/cia-says-it-flagged-nvidia-security-concerns-video) [2026-12-06]
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 2. Maritime War-Risk Insurance, Shipping & Red Sea / Hormuz
-*   **Escalation in Hormuz:** A U.S. F-16 was downed in the Strait of Hormuz; the pilot was rescued by a drone boat. While Iran initially claimed a shoot-down, they later cited "friendly fire" or denied involvement as the U.S. continues to destroy Iranian mine-laying drones in the channel. [Source](https://apnews.com/article/f16-pilot-rescue-hormuz-iran-drone-boat-2026-12-05) [Source](https://gcaptain.com/u-s-destroys-second-iranian-mine-laying-drone-as-hormuz-threat-persists/)
-*   **Economic Toll of Blockades:** Qatar’s Energy Minister reports the Hormuz disruption has cost the nation "billions and billions of dollars," delaying the massive North Field expansion. [Source](https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html) [Source](https://www.reuters.com/business/energy/hormuz-disruption-delay-qatars-north-field-expansion-minister-says-2026-12-05/)
-*   **Shadow Fleet Crackdown:** More than 20 nations have agreed to step up physical boardings of Russia’s "shadow fleet" tankers to enforce sanctions and mitigate environmental risks after a seized tanker threatened an oil spill on the UK's Jurassic Coast. [Source](https://gcaptain.com/more-than-20-nations-agree-to-step-up-boardings-of-russias-shadow-fleet/) [Source](https://www.theguardian.com/uk-news/2026/dec/05/seized-russia-tanker-oil-spill-threat-uk-coast-dorset)
-*   **Rising Shipping Costs:** War insurance premiums in the Red Sea have spiked again following a Houthi blockade, further tightening Iran’s grip on global energy routes. [Source](https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5)
+The Strait of Hormuz has entered a state of extreme volatility following a series of kinetic engagements and claims of sabotage that threaten global energy security.
+*   **US F-16 Downed:** A US F-16 fighter jet went down in the Strait of Hormuz; while the pilot was rescued by a drone boat, conflicting reports suggest either Iranian action or friendly fire. [Source](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss) [2026-12-05]
+*   **Tanker Explosions:** Iran claims five oil tankers exploded in the Strait of Hormuz, blaming the vessels themselves, while an Indian tanker was reportedly struck near Fujairah, UAE. [Source](https://houseofsaud.com/) [2026-12-05]
+*   **Insurance & Economic Toll:** Red Sea war insurance premiums are surging following a Houthi blockade. Qatar’s energy minister reports the disruption has cost the nation "billions" and will delay the critical North Field LNG expansion. [Source](https://www.cnbc.com/2026/12/05/hormuz-disruption-cost-qatar-billions-of-dollars-energy-minister.html) [2026-12-05]
+*   **Houthi Strike on Riyadh:** Iran-backed Houthis claimed a drone/missile attack on a skyscraper in the Saudi capital, Riyadh, signaling an expansion of targets beyond maritime lanes. [Source](https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis) [2026-12-06]
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 3. Semiconductors, Critical Minerals & U.S.–China Tech Conflict
-*   **Nvidia Crisis Deepens:** CEO Jensen Huang faces extreme scrutiny after failing to recall key details 250+ times in a closed-door House hearing regarding chip smuggling to China and "Megaspeed." The company has delayed its 10-Q filing, citing "material weaknesses" in financial controls. [Source](https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-told-house lawmakers-he-couldnt-recall-key-details.html) [Source](https://www.reuters.com/business/as-huang-falters-before-lawmakers-nvidia-board-confronts-governance-test-2026-12-05/)
-*   **TSMC's Domestic Expansion:** Despite the Nvidia volatility, TSMC is boosting its Arizona investment by $100 billion, with President-elect Trump signaling strong support for domestic chip production. [Source](https://www.reuters.com/technology/tsmc-says-it-will-boost-us-investment-by-100-billion-2026-12-05/)
-*   **Export Loopholes:** Senators from both parties are demanding an escalation of the conflict with China following admissions that Chinese tech giants provided input on U.S. chip sale guardrails. [Source](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RS01jVG1qMmZpV1c1SkxhVTlrUUNVZVlfRTFyV0pWcG85WnBHM2lfc0NsR1VTMTI5QTFlTnp5SEJBeDdUM0NUZjRORk4tejBuLTNYVEVKNkJJa2diQVl2NlJoMXZfeU94?oc=5)
-*   **Industrial Precursors:** The global Nitric Acid market is projected to see a 4-6% CAGR through 2035, driven specifically by its role in semiconductor manufacturing. [Source](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTVBBakVDbjIyVGNaZVppYk9wVjZSQnY4azNxeFgzWEVLZ0pIM2NNLXlzSUo0SnlzV2ZMTGVBRmI1VC1PQWR5bE9Td3pKelMxb3BpWlJsSGZqRXlYMVBzRVJzVFZOLV9KUW9jeU5Ld1ctMjV2MTY5cWgzRkJOLVF3bWtXNlZjbUNRSElRLVZQUXhwVzlmWlVKd1hEV1BNMXhwVzlmWlVKd1hEV1BNMXhwUmNvSjNmLXJDU3dPVHloNXFickQtU1JpRVh0T3o2QkdPV1U?oc=5)
+The U.S. semiconductor sector is facing a "perfect storm" of regulatory scrutiny, financial instability, and allegations of unauthorized technology transfers to China.
+*   **Nvidia Under Fire:** CEO Jensen Huang faced a "drubbing" in D.C., with lawmakers probing allegations of chip leaks to China. Nvidia has delayed its 10-Q filing, citing "material weaknesses" in financial controls and internal investigations. [Source](https://www.cnbc.com/2026/12/05/nvidia-crisis-deepens-as-material-weaknesses-in-financial-controls-emerge) [2026-12-05]
+*   **TSMC Arizona Expansion:** Amid the Nvidia turmoil, TSMC is proceeding with its Arizona buildout, though it officially denied reports of increasing the investment beyond existing commitments. [Source](https://www.reuters.com/technology/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/) [2026-12-05]
+*   **Industrial Chemicals:** Demand for technical-grade Nitric Acid—essential for semiconductor etching—is projected to grow significantly through 2035, highlighting a niche but critical supply chain dependency. [Source](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTVBBakVDbjIyVGNaZVppYk9wVjZSQnY4azNxeFgzWEVLZ0pIM2NNLXlzSUo0SnlzV2ZMTGVBRmI1VC1PQWR5bE9Td3pKelMxb3BpWlJsSGZqRXlYMVBzRVJzVFZOLV9KUW9jeU5Ld1ctMjV2MTY5cWgzRkJOLVF3bWtXNlZjbUNRSElRLVZQUXhwVzlmWlVKd1hEV1BNMXhwUmNvSjNmLXJDU3dPVHloNXFickQtU1JpRVh0T3o2QkdPV1U?oc=5) [2026-12-05]
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 4. Electrical Grid Transformers, Fertilizer & Industrial Supply Chains
-*   **Permitting Reform:** Trump has signed a law intended to fast-track energy project permitting, promising to unlock $1.5 trillion in investment for data centers and traditional energy infrastructure. [Source](https://apnews.com/article/trump-energy-permitting-bill-1-5-trillion-2026-12-03)
-*   **Fertilizer Markets Threatened:** Surging maritime shipping costs are beginning to disrupt global fertilizer distribution and farm exports, threatening agricultural yields for the next planting season. [Source](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUldGQWJmdC05Z2NoTkp6QU9ibzlXZXo0WnNweTVBYnlOd2JSdjRqbWFfbXVsRVBFXzROZXh3alVIV0M5ODVUU2ZGNmNnWGpGZ2F0dGNIUzJFSHpvM1AwMnFJOE9XSnp1TzVLUC1UVXNhbHRoVFFPWmc2UlFLVHhfd3pRYWo2MXZnQ1RuOW9BY2Z4NG05SFNxN0M4ZFBrZHVhUXdUUw?oc=5)
-*   **Ammonia Supercycle:** Despite logistical hurdles, the global ammonia investment "supercycle" is gaining momentum as nations scramble to secure domestic nitrogen supplies. [Source](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWTBSMklrT1BhNExfU1ZfMUVZWXJNT09RdTVsMXo4djdxS2RrNWpTaFdZdklHeDdIVTQzcW5wbjFYMUlmU3FlcUdPTDJKeEN2bjg1N0ViRUZGVy1JLTNyMmt4TEo3V0JSYzI1Uzg4Rjc1enpzQV8zdy1KNzJsT1dUSGN2d0kzenE4VDJETFZ2eDVjYzJsdGhycEhUbkxqSXBNVElpNkRMSHFkUmJ1MXVtRHdRV1ExQlJTZXBEZXFNY0RmeWZoNWZCNWNFcWxwTUNY?oc=5)
+New U.S. legislation aims to de-bottleneck energy projects, even as global shipping costs begin to strain agricultural inputs.
+*   **Energy Permitting Reform:** President Trump signed the "BAAJA" law to accelerate energy project permitting, specifically targeting the power needs of AI data centers and industrial hubs. [Source](https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html) [2026-12-05]
+*   **Fertilizer Markets:** Rising maritime shipping costs and regional blockades are beginning to threaten the export of farm products and the delivery of essential fertilizers, risking a delayed impact on global food prices. [Source](https://news.google.com/rss/articles/CBMipAFBVV95cUxNUldGQWJmdC05Z2NoTkp6QU9ibzlXZXo0WnNweTVBYnlOd2JSdjRqbWFfbXVsRVBFXzROZXh3alVIV0M5ODVUU2ZGNmNnWGpGZ2F0dGNIUzJFSHpvM1AwMnFJOE9XSnp1TzVLUC1UVXNhbHRoVFFPWmc2UlFLVHhfd3pRYWo2MXZnQ1RuOW9BY2Z4NG05SFNxN0M4ZFBrZHVhUXdUUw?oc=5) [2026-12-05]
+*   **Ukraine Infrastructure:** Russian strikes have targeted a key dam in Ukraine, highlighting the continued use of critical infrastructure as a primary target of war. [Source](https://www.reuters.com/world/europe/twelve-killed-by-russian-attacks-ukraine-key-dam-targeted-2026-12-05/) [2026-12-05]
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 5. Active Wars, Peace Negotiations & U.S. Policy Shifts
-*   **US Policy Personnel:** Trump has named Mike Waltz—a noted hawk on China and digital security—as White House Press Secretary. [Source](https://www.bbc.co.uk/news/articles/cwvg2vqem094o)
-*   **Ukraine Conflict Attrition:** UK intelligence estimates over 600,000 Russian troops have been killed or wounded since the invasion began. Concurrently, Russia is striking critical infrastructure, including a key dam and civilian sites in Kharkiv and Zaporizhzhia. [Source](https://apnews.com/article/russia-ukraine-war-casualties-uk-spy-chief-2026-12-05) [Source](https://www.reuters.com/world/europe/twelve-killed-by-russian-attacks-ukraine-key-dam-targeted-2026-12-05/)
-*   **Israel Governance Deadline:** A critical Sunday deadline looms for Israel’s government formation as the U.S. prepares to send 500 international troops to Gaza for a "demilitarization" role. [Source](https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand) [Source](https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers)
-*   **Legal Deterrence:** Former Trump National Security Adviser John Bolton has been sentenced to six months in prison for mishandling classified material, signaling a rigid stance on document security. [Source](https://www.reuters.com/legal/former-trump-adviser-john-bolton-sentenced-six-months-prison-2026-12-04/)
+Major political shifts in Israel and the U.S. are redefining the landscape of current conflicts.
+*   **Israel Political Upheaval:** Gadi Eisenkot has secured an agreement to form a new government, effectively ousting long-time Prime Minister Benjamin Netanyahu. This comes as Israel announces the killing of Hamas' military chief in Gaza. [Source](https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change) [2026-12-06]
+*   **Ukraine Stalemate:** CIA Director William Burns stated that Vladimir Putin is unlikely to consider peace negotiations until at least the end of winter, while Zelenskyy has urged the U.S. to shift tactics against Russia. [Source](https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief) [2026-12-06]
+*   **U.S. Administration:** President Trump has named Mike Waltz as the new White House Press Secretary. Meanwhile, former National Security Adviser John Bolton has been sentenced to six months in prison for mishandling classified material. [Source](https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss) [2026-12-05]
 
 </section>
 
 <section class="card" markdown="1">
 
-### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness Trends
-*   **Agricultural Drought:** Worsening drought conditions across the U.S. have put the domestic agriculture industry at high risk, potentially impacting food prices and availability. [Source](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbU5uWFE2alliSG4ycGdMOE5ZUlNYRndxelBzbG52UlRJNm1HelNkbGNHSW5RTXR1MTBuVWEza0RNMklNazRhbjNadVJjY1VibmUxS29adndiTWZPWlRwYmEySnlmMnphWm12bUZzLThtellZcmhac2NiN1ZteURJU3lDaGhXaFZXSzlkZjdjeS1pZlhDTTRWajhIS0jSAaIBQVVfeXFMUDg0VFZkaTd2d2trTzF1cjFuRlNSVTJtUFd6a3Q1WFVUNnc1QkFFeUxVX3N5YjlQeUZPSmtaVnBTeXFCbWoyYnV0SW5XbldNWDU2OW0yVHR4d19yLWdBVllrMWpKcmFRRnlMZlFNVWMyN091bnRqVjZhQTg2MFR3X0tJbFlMM25JaDY0c3hQS2VjLUV5dURfN1F4bk5aU3JtZ25R?oc=5)
-*   **Health Resilience:** An influenza outbreak in Iran is expected to be deadlier this winter due to the "U.S. siege" (sanctions) impacting medical supplies, a reminder of how geopolitical tension creates public health crises. [Source](https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites)
-*   **Fuel Shortage Concerns:** Experts are warning California residents of potential gasoline shortages if the conflict with Iran further disrupts global oil flows. [Source](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNmt4UnZTS2FnLXFYUmpSMllrOEZQbWxJSTVIbzU4QVNKbWtIRVFYOTFVb3NHdU50a0pWU2QyUnQxNWtsS3pBY09nckxwa1FwTDhZMzFxWl9VUmlMaEh4NUlSTTYzZXEwYmFUSkFrOEJMbEVMaXhmVGJVTy1UeTlyaERxRTNEbHNTSFgzUzZEOEFvVWg4Z1RneGhBRnJodG9ONnRkQ3Jn0gGrAUFVX3lxTE9DazE5N3puTzVrU2hCUUJmYU9FY1RiNTA1Y2hiZG84QVU5TjZzTG9aaFhsY3lLVFZwNE9RX0IwTy1VRm9lbV95Y2NWX1U0RjlOaVl2ZXBveUNxNk95dFZnYzQyNF82MFhqSmItcXJQa09QODVWRWcwMVZ3cW45bWVYd1FqZlUwcDNzU0hwUkRCX0lNeEUtWW9VWHVtUkxvaHFTRmY3TUlaRjJjSQ?oc=5)
-*   **Water Scarcity Trends:** In Bengaluru, the drying of Hebbal’s groundwater and aquifers serves as a global canary in the coal mine for urban water security as climate and infrastructure stress mount. [Source](https://news.google.com/rss/articles/CBMizgFBVV95cUxOY21LY0J6cW5aYks4RmZhS3V1d2p2ZjJzM1pxTDY3QUJ1VTl5eTNyRFFVNFhBT3kyVFRLYWxQWENTWjQxelcxbmJGUFpwQnZOUkZ1V1c2Wk5RbHFUVk9TZHFqbGpVZVdFU2hGSUtvdDYxdGxvYnRqYWkwQVM3eENza1NnQVA0ODBzemFsaXRZVXhsaE9sR3g3azVKOFZZQW9Jb29Ca0psdnVCZ2tkU1dDNXdQYndyRVkzejlXdEVkT0dZZlRCa2s0SVJLSDBNd9IB2wFBVV95cUxPbDVEcHM0VmJIUU9MUEFRbjlTcktfaExCdnFJXzdZQ2FnT3JsZmFtZi13Ukx4VjhCT0YxbXA2dUZjOEVLUXhtc0p0MUhVWkpHT3dsd2g5QkQyZjI2cnFKcnVCam11aFppTlByaWxuN1UtTWI3eFl2cjdHd29CTTZ0cERaZkdaVlJYUDZobjhQbW9LOVZNS3M0eXlCMnkyVjJNaTZsQlFlVVpvMllRQkZaNWU2cHFBZWNDdldnWERXYVpETlExQlFmZFBDNXlCeFVRbGdHY0ItMXg4SnM?oc=5)
+### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness/Survival Trends
+Environmental and health crises are emerging as secondary threats to household stability in multiple regions.
+*   **U.S. Agricultural Risk:** Worsening drought conditions across the United States are placing the domestic agriculture industry at severe risk, potentially leading to local food price spikes in 2027. [Source](https://abcnews.go.com/US/us-agriculture-industry-risk-drought-conditions-worsen/story?id=116493863) [2026-12-05]
+*   **Ebola Outbreak:** The WHO warns that violence in the DR Congo is severely hindering efforts to contain a worsening Ebola outbreak, presenting a potential regional health security threat. [Source](https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss) [2026-12-06]
+*   **Humanitarian Hardship:** In Gaza, heavy rains are flooding tent camps, exacerbating an already dire humanitarian crisis. In Cuba, severe economic collapse has left even endangered species and basic food systems "to fend for themselves." [Source](https://www.pbs.org/newshour/show/gazas-suffering-deepens-as-heavy-rains-flood-tent-camps) [2026-12-04]
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past global briefings</summary>
 
+- [2026-12-06](archive/2026-12-06.html)
 - [2026-12-05](archive/2026-12-05.html)
 - [2026-12-04](archive/2026-12-04.html)
 - [2026-12-02](archive/2026-12-02.html)
