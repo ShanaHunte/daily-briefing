@@ -33,74 +33,91 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g on" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Sunday, December 13, 2026 · Last 48 hours</p></header>
-
-<div class="lede" markdown="1">
-
-This briefing synthesizes critical developments in global infrastructure, geopolitical conflict, and supply chain resilience based on reports from December 12–14, 2026.
-
-</div>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Tuesday, December 15, 2026 · Last 48 hours</p></header>
 
 <section class="card" markdown="1">
 
-### 1. Subsea Cables, Space Timing & Digital Chokepoints
-*   **Space Logistics & Energy Infrastructure:** Major aerospace competitors SpaceX and Blue Origin are increasingly pivoting to supercooled Liquid Natural Gas (LNG) for rocket fuel. This shift signals a deepening reliance of the space economy on specific terrestrial energy supply chains. [Source](https://gcaptain.com/spacex-blue-origin-are-tapping-supercooled-lng-for-rocket-fuel/) [2026-12-13]
-*   **AI-Driven Trade Normalization:** Global trade routes are showing signs of adaptation to AI demand. Suez Canal transits are reportedly nearing normal levels as the shipping industry prioritizes high-tech component delivery speeds despite ongoing regional instability. [Source](https://gcaptain.com/global-trade-chases-ai-demand-with-suez-transits-nearing-normal/) [2026-12-13]
-*   **Digital Conflict Stalls:** Official AI dialogues between the U.S. and China have stalled ahead of the G20 summit. Deepening rifts over semiconductor curbs are preventing functional cooperation on digital governance. [Source](https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1) [2026-12-13]
+### **Geopolitical & Resilience Intelligence Briefing: December 14–15, 2026**
+
+---
 
 </section>
 
 <section class="card" markdown="1">
 
-### 2. Maritime War-Risk Insurance, Shipping & Red Sea / Hormuz
-*   **Contested Crisis in the Strait of Hormuz:** Iran claims five oil tankers were struck by naval mines in the Strait of Hormuz. The U.S. military has explicitly denied these reports, creating a high-stakes "fog of war" in the world’s most critical energy chokepoint. [Source](https://www.reuters.com/world/middle-east/iran-says-mines-hit-five-tankers-strait-hormuz-us-denies-any-ships-hit-2026-12-14/) [2026-12-14]
-*   **Escalation in the Red Sea:** Houthi rebels have claimed new strikes on the Jeddah port and a major Saudi oil pipeline. This follows a deadly Saudi strike on a detention facility in Yemen, signaling a breakdown in regional de-escalation efforts. [Source](https://www.reuters.com/world/middle-east/yemens-houthis-claim-attacks-jeddah-port-saudi-oil-pipeline-2026-12-12/) [2026-12-12]
-*   **Black Sea Cargo Under Fire:** Russia has reportedly struck three cargo ships near Odesa, Ukraine. This escalation targets the maritime export of grain and industrial goods, further straining war-risk insurance viability in the region. [Source](https://gcaptain.com/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa/) [2026-12-13]
-*   **U.S. Pressure on Tanker Traffic:** Despite rising risks, the U.S. administration is urging shipowners to increase tanker transits through the Strait of Hormuz to stabilize global oil prices. [Source](https://news.google.com/rss/articles/CBMigwFBVV95cUxQZmdJeXdXek5EckZtdDlSemlhRUl1SjRuMGM0Z3o1MlJWNFR3WWlKdExMSDJXRGlvUTlxSWZqNU41U0lXSGhGYU1iT1VsUUxya2xlbkZVTFgyNXgtRzZTdXEydFJHYVR3ZTVWZFk0dXJhUHdjbDRQQ2txWE44QUNPd0I3Zw?oc=5) [2026-12-12]
+### **1. Subsea Cables, Space Timing & Digital Chokepoints**
+Strategic connectivity in the Mediterranean and Indo-Pacific has accelerated, alongside significant state-sponsored cyber disruptions targeting critical infrastructure.
+
+*   **Subsea Cable Expansion:** Israel and Italy have solidified a digital corridor with the Bezeq-Sparkle agreement for a new subsea cable [Source](https://news.google.com/rss/articles/CBMidkFVX3lxTFB4MUxxQWFTT1JpeWRkaGRGQzIzSnNvZXVfbXJ3a2NjMFE3Y0lyeFpqWi1MdE9tUk42VGxldkxtQkk4MUhORV85ZEZSQkwxS1JuSTlpQ1RqMWxvT29SXzFRRF9zVFh5eG9RWUd1OHo3WWJoRTdLNWc?oc=5) [2026-12-14]. Simultaneously, the Medusa cable has officially landed in Libya [Source](https://news.google.com/rss/articles/CBMihAFBVV95cUxNNFNWbENtenlWV3NjYTZ0dzNaQThzNlVPNWVvM2s3NXVUWUpUWnl6VUM2TUY5SFBTR0lOelZkdnk4cVQyNGgzdWw2MVFVY0N4LVFGVkFHamt2cUl4UF8zRE9hbS1fYXp4M3hTMEYzRVRtN1FMT0dBX0hkcHUzM2ZOTnZiTFI?oc=5) [2026-12-14], and Taiwan has committed $14.8M to support the Vaka submarine cable system in Tuvalu to counter regional influence [Source](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTUVoTGlVQmtoV3BJbnpuZnJkYmxMazB5Y2dmeGtYbkRWNVdjUDhGVGZLdk9UcWYzbmhZcnVuQzM5cmFCd2RaSnhWeHdIektfQWxvLXlLQkVNdHZZYTA1Wl9QLVJYdnVPdnJRMzBPLTlWY1V3NFBYQjJZMDhKOTI5bDRLNWVvNHVvWjlCQnluaHlRdEJybDlmejNQd0tQWm1HREU1dnpUSEM?oc=5) [2026-12-15].
+*   **Infrastructure Cyberattacks:** The UK government has formally attributed a major June cyberattack on its energy sector to Russian state actors [Source](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5) [2026-12-14].
+*   **Retail Supply Chain Sabotage:** The EU has imposed sanctions on Iranian entities linked to cyberattacks targeting supermarket digital infrastructure [Source](https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1hIMm5hZk8wU2hsR0VyNGcwcDFUajhkY3FScUR5TmNHbEZ6d1o4QTdZVWNDdVpIQ0dLWDJ3UXlXZkVIR2NpZlVyRnN3Zk1vZHlpNEhXMTdEbU1xbURUVTlfR0FPS3lfd0laVHZHR0kwaFpZTG53QWxyY1IyeEJOZUxhVHR4cENDekdwQ2VNTlhPVTJNZUEybE83SWZ4WGxoTlhULQ?oc=5) [2026-12-14].
 
 </section>
 
 <section class="card" markdown="1">
 
-### 3. Semiconductors, Critical Minerals & U.S.–China Tech Conflict
-*   **Nvidia Fallout:** U.S.-China relations face a "rockier path" as the fallout from Nvidia’s global strategy and China’s semiconductor smuggling networks complicate diplomatic efforts at the G20. [Source](https://www.pbs.org/newshour/world/latest-trump-xi-meeting-comes-as-nvidia-fallout-leaves-a-rockier-path-for-u-s-china-relations) [2026-12-13]
-*   **Rare Earth Competition:** Analysts are monitoring India’s burgeoning rare earth industry as a potential challenger to China’s market dominance, which remains a primary leverage point for Beijing. [Source](https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf) [Recent]
-*   **Vietnam Trade Realignment:** The U.S. and Vietnam are set to sign a major trade deal, with Vietnam cutting tariffs on U.S. industrial goods to zero. This move is viewed as a strategic effort to decouple supply chains from China. [Source](https://www.reuters.com/business/trade/vietnam-cut-tariffs-us-industrial-goods-zero-us-trade-chief-says-2026-12-14/) [2026-12-14]
+### **2. Maritime War-Risk Insurance, Shipping & Red Sea / Hormuz**
+The Strait of Hormuz has reached a crisis point following multiple kinetic incidents, impacting global energy insurance and transit security.
+
+*   **Hormuz Escalation:** A Qatar LNG carrier was struck by an "unidentified object" [Source](https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss) [2026-12-15], while a supertanker caught fire following reports of mine strikes. Iran claims five tankers were hit by mines, a claim currently disputed by the U.S. [Source](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS2pCRjljaU1RSUhzcl9qWlRDdS1SV0Y5XzNfdUFCNDQ4QW5DdTRKeEIzTHFUbnFlRG93NnBiTDNKVUd5WU4yYlp6WkxMUHQxX2tiTHlqX3pPZVJJSy1KNUI3U3pRbFpZUk1BQWFJWkhNeFV4XzlTb2w3N21pTnNtQ3B0elozZHZSV0VFaVVrYTVZM0NPbFpNUlpOcElrUk5hcXlKWUZPamR2R0ZYYVN2MGJoR1BYaFZSUzlITUhQNzM4UkdCV1dCM3k5dDZ2aVV1X01r?oc=5) [2026-12-13].
+*   **U.S. Military Response:** Following the loss of a C-130 in Iran, the U.S. Air Force is urgently seeking new "self-rescue" capabilities for aircraft operating in contested zones [Source](https://www.defensenews.com/industry/techwatch/2026/12/14/after-c-130-loss-in-iran-us-air-force-seeks-new-capability-for-aircraft-self-rescue/) [2026-12-14].
+*   **Tanker Security Regulations:** MARAD has tightened rules, barring tankers built in "arms-embargoed countries" (specifically China) from certain U.S. security programs [Source](https://gcaptain.com/marad-tightens-tanker-security-rules-bars-new-entries-built-in-arms-embargoed-countries/) [2026-12-14].
+*   **Arctic Logistics:** Russia has deployed a nuclear icebreaker to rescue four cargo ships trapped in Arctic ice, highlighting the fragility of northern transit routes [Source](https://gcaptain.com/russia-sends-nuclear-icebreaker-to-free-four-cargo-ships-trapped-in-arctic-ice-for-two-weeks/) [2026-12-14].
 
 </section>
 
 <section class="card" markdown="1">
 
-### 4. Electrical Grid Transformers, Fertilizer & Industrial Supply Chains
-*   **Energy Rationing in Iran:** In a sign of severe domestic energy strain, Iran declared a public holiday specifically to save energy, highlighting grid fragility during the winter months. [Source](https://news.google.com/rss/articles/CBMiY0FVX3lxTE0tM1E1UV9obGc3RFpZQ2dIVFF1MVlCTW8tSlZlMzlsbzl6SFYtc1kxTGhNU0FIalgyUEppWVJYYjhscGswN1RPNmVwX0pJQzlPbFpxcEVPc3Zxc2hHMGxuUDZ6UQ?oc=5) [2026-12-12]
-*   **Industrial Decay in Ukraine:** The steel-producing town of Pokrovsk is reported to be in "dire straits," as the grinding conflict destroys the industrial base required for Ukraine’s post-war recovery. [Source](https://www.dw.com/en/ukrainian-steel-town-in-dire-straits-as-russia-s-war-grinds-on/a-80193361?maca=en-rss-en-world-4025-rdf) [Recent]
-*   **Fertilizer Market Stability:** Despite broader supply chain volatility, fertilizer stocks (Potash, Nitrogen, Phosphate) remain highly profitable, driven by consistent global demand for corn crops. [Source](https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbklTdTBFU2lvai1yMUMtN0xkZExWcEdnenR2eUNvanFtZmVDUFF5OFUxLUNwTVVzZ2JnZ2pFYUJHNVhPS2dFY2VhWGR6cDJpa3ZsYkpKUkNzclBJQnVJX3AyZ05KVEE0THV0d3NFeEhwRExfV0Z0SW5IWUE3WmRrUVFjS2YxSjBHcTVZZ1JrdFVyb2l3ZnMwRjdYc18zLXlXUFZZSkJvLXY5bmEyUHM0Wnp3ZHk2bUhuZUVjREtXU1pjWmlVbEdnTGYzbkFmODBUMWRSTW13d0hBMjJwTkcybjNweEdhQXpWTXpWZF9xU2lPNmFEZm5vM1p3?oc=5) [2026-12-13]
+### **3. Semiconductors, Critical Minerals & U.S.–China Tech Conflict**
+The "Nvidia Scandal" and unresolved rare earth dependencies dominated the final hours of the Florida G20 summit.
+
+*   **Nvidia Volatility:** Nvidia has halted China shipments of several AI chips that previously met export rules [Source](https://www.reuters.com/article/business/exclusive-nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-idUSKBN3D60R5/) [2026-12-15]. The company's stock erased all gains since Jensen Huang's return as CEO following revelations regarding China-based business ties [Source](https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html) [2026-12-15].
+*   **China’s Tech Gap:** SMIC (China’s lead chipmaker) admits it is now 5–6 years behind TSMC due to U.S. equipment restrictions [Source](https://news.google.com/rss/articles/CBMi1gJBVV95cUxQYkkwcjZrNVhQRk5mSVhmS2JsRFhHaU82blI1QUxhRnk0N3lmNWlBSVdDWllhUWVBYkdxSVA5cVU4UWlkekR6c2N1SFhTd2JvTHEyQTRSLWxraHR6YXNHa1QwNnF2SzdULU1YV25QM0xINGZuTC1ram1ZTTN5X0QtcGdVU004MWhxckV0VTc4WS0zQUZVVE5JWFQtRWJ3QlZQTWhfNFNUVEs1TTNBeGdSMlVSSkg5bDgtVWN3QklrcXVsdmg5bEFNdTZoUzFvVDJFeGtMbFhmcGI4cWI5d1MyZEJSeDdhdERuNHNCVk40ZThQODZBMlpocmVhck1Yd3ZfY1JaejFoMktYcVRST1dGUVdhbVc3UldXdXhWX1lWVjh2YlAxT05DeDc3QWsxV3ZGRGVyeEtQMkVsU1EwX25oRzJqQTlnMzlOM1VKeGl4R0hwVUQtSGc?oc=5) [2026-12-13].
+*   **Mineral Scarcity:** Despite the Trump-Xi meeting, no solution was reached regarding the rare earths supply shortage [Source](https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html) [2026-12-14].
+*   **Industrial Materials:** Rio Tinto is investing $4B in copper, anticipating long-term demand from AI data centers despite current market jitters [Source](https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html) [2026-12-14].
 
 </section>
 
 <section class="card" markdown="1">
 
-### 5. Active Wars, Peace Negotiations & U.S. Policy Shifts
-*   **U.S. Threatens "Offensive" Against Iran:** President Trump has stated the U.S. may go on the offensive against Iran to "finish it all off," while threatening to veto defense spending bills that restrict his ability to take military action. [Source](https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib) [2026-12-14]
-*   **Ukraine "Holiday Truce" and Pressure:** While a temporary holiday truce appears to be taking shape, President Trump is reportedly urging President Zelenskyy to visit Moscow for peace talks, a move Zelenskyy has cautioned against. [Source](https://news.google.com/rss/articles/CBMiY0FVX3lxTE5EYll6Nms4ZnpqaUJBYll0YVhyN2dJbUZtY0p6S2VNX3ljQ0t1azJOVXdYVmlkVkZ5LUE1TkY3eS1Pdk1keXJCeFY5Z3UyX2xnMDZBcER4ZlJoalJWaEZiRlhFVQ?oc=5) [2026-12-13]
-*   **Israeli Political Pivot:** Israel's new government under PM Gadi Eisenkot is signaling a "reset" with the EU and a potential shift in Palestinian relations, though domestic unrest remains high with rival rallies for and against the new administration. [Source](https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations) [2026-12-13]
-*   **Miami G20 Diplomacy:** The summit is characterized by "low expectations" for major deals. Key agendas include Trump's dinner with Xi Jinping and the UK's commitment to confront Putin (attending via video). [Source](https://www.bloomberg.com/news/videos/2026-12-13/trump-wanted-a-g20-spectacle-but-hope-for-big-deals-fading) [2026-12-13]
+### **4. Electrical Grid Transformers, Fertilizer & Industrial Supply Chains**
+Supply chains for food and energy are facing new regulatory and legal headwinds.
+
+*   **Fertilizer Costs:** New EU carbon taxes are projected to potentially double fertilizer costs, threatening global food price stability [Source](https://news.google.com/rss/articles/CBMikAFBVV95cUxOTjFlU3lBNmlSWndoZklfcVNLYzU4UV9MVVpjN3RQVkRSd0pEbV9qNk9kZE55Yjc1YkdQWkdmQUNhcWl3dS1uTXJjN2JfRjJRWG1xbm03Z19Yb3lBdkRfLWNrTjZkUFA2UTV1YXd3aFYxcGhiNFJTRHdPbzFqaDNTY2ZsZTFhczBBdkxzbGdQQ2w?oc=5) [2026-12-14].
+*   **Offshore Wind Stalled:** Eight U.S. states have sued the Trump administration over a $1.1B deal to cancel a New York offshore wind project [Source](https://www.reuters.com/legal/government/eight-states-sue-trump-administration-over-deal-cancel-offshore-wind-lease-2026-12-14/) [2026-12-14].
+*   **Pharmaceutical Fragility:** New reports highlight "hidden supplier dependencies" as the root cause of persistent drug shortages [Source](https://news.google.com/rss/articles/CBMimgFBVV95cUxOVlVmcDRFRVNEWmNIaEpiMWxoTXBVR01DRGtyNjl5TXh1UV9VUC02NngtT2RVV3NMd1VlVEgyb0NVWUpkamE5N3l4aVd1RkMzQS1obENHTGxSNXZTWnl2QlhfWW1jOWE0VG1PbFNBNVdFX1Z2a2p2VmRVVG9ZR0JnSmlyNGUwY0lzRzlkY0FnYkVjVTNick5USjBR?oc=5) [2026-12-14].
+*   **Energy Shift:** BP has agreed to a $3.6B deal to exit North Sea oil and gas production after six decades [Source](https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html) [2026-12-14].
 
 </section>
 
 <section class="card" markdown="1">
 
-### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness
-*   **Agricultural Innovation:** Scientists have identified a fungal gene that can boost crop yields by up to 42%, even under drought conditions—a significant development for long-term food security. [Source](https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1JoWnhLTnhkU1dvSDd2MEJrT3d5M0doY09YNV9yT0xBbTJsVUV4Vk9tYjNyczBUaUNnclZUOFo3bzdyU1ZiR0RvRDE4eGdUWnlJTTh5azF3aUdhaUJhOUVfbEpsRjAwQlNHM0RCVXF2NUFla2pjQlFZNVR1Y0ZsWXZMc0RvRkpQLVZiMjRTZUVoaDFJcWZQN3hKVDBNVndW?oc=5) [2026-12-13]
-*   **Regional Water Protests:** Farmers in Hansi, India, have entered their third day of protests over acute canal water shortages, highlighting the increasing civil risk associated with water scarcity. [Source](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNN2Z4aUFuMFVGeWJsZmFSM29mbzBEazlVbHJXZ2k4RW52UUI1d0Jsb3VDcXdaSjlqdVQybzdkQWZnS2Q0emJwel9IcF9PbmlBS2ZRTW93djJiQWpNUFFuTnNXNTJHbmU5ZWVzMGE5cmVBTjZlSHhxQmxlbzdHczJKNkQ4X2UzeGNMaEJoVjFCeHZtR0l4Vk02c25sTl9KMzR3VjBDS1JmR2pBb05kT21MYzMxWWItLWRaU1JRd0ZLTVZyRERWUWZGd0FQTUUyUmRrVE1pWFlfeG9OR09oQ2fSAd4BQVVfeXFMTTdmeGlBbjBVRnlibGZhUjNvZm8wRGs5VWxyV2dpOEVudlFCNXdCbG91Q3F3Wko5anVUMm83ZEFmZ0tkNHpicHpfSHBfT25pQUtmUU1vd3YyYkFqTVBRbk5zVzUyR25lOWVlczBhOXJlQU42ZUh4cUJsZW83R3MySjZEOF9lM3hjTGhCaFYxQnh2bUdJeFZNNnNubE5fSjM0d1YwQ0tSZkdqQW9OZE9tTGMzMVliLS1kWlNSUXdGS01WckREVlFmRndBUE1FMlJka1RNaVhZX3hvTkdPaENn?oc=5) [2026-12-12]
-*   **Ethiopian Food Insecurity:** While harvest forecasts are high (72mn tonnes), reports of hunger persist in the Tigray region, underscoring the gap between production and local distribution/access. [Source](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PanEydElfRHQwRms2ZHNjSXNmX05jTTBBaE95YmRyVkc0b3hQUkhfRUZkdU5ueWlwOXZJem5zQl9EekpXNWJTZjhEZTFGS295ZUF4VDZRbkxwb1pOX3FWT09iWWhFRmdaMHVrMXA2Sm4zYVk?oc=5) [2026-12-13]
-*   **Inflation Sentiment:** U.S. consumer approval regarding inflation has hit an all-time low, signaling significant domestic pressure on the administration to resolve supply chain disruptions. [Source](https://www.cnbc.com/2026/12/12/trump-inflation-approval-cnbc-survey.html) [2026-12-12]
+### **5. Active Wars, Peace Negotiations & U.S. Policy Shifts**
+A major restructuring of U.S. trade and defense alliances was unveiled at the Florida G20, alongside potential breakthroughs in the Ukraine conflict.
+
+*   **Ukraine Ceasefire:** Russia has confirmed three 48-hour ceasefires for the Christmas and New Year holidays, brokered during Trump’s G20 summit [Source](https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss) [2026-12-14]. Putin stated Russia is ready for a peace settlement with the U.S. and Europe [Source](https://www.reuters.com/world/europe/putin-says-russia-is-ready-work-with-ukraine-us-europe-peace-settlement-2026-12-14/) [2026-12-14].
+*   **Massive Trade Deals:** The U.S. signed a landmark $500B trade deal with India [Source](https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal) [2026-12-15] and a comprehensive trade agreement with Vietnam aimed at ending tariffs on U.S. goods and securing Boeing plane orders [Source](https://apnews.com/article/trump-vietnam-trade-deal-g20-0081014e7a2b988f98018e69c2776c5b) [2026-12-15].
+*   **Israel Policy:** The new Israeli government under PM Eisenkot has approved a state inquiry into the October 7 failures [Source](https://apnews.com/article/israel-oct-7-inquiry-eisenkot-e2f01f7c00e1e69b07166e92976b91c1) [2026-12-14]. Meanwhile, Israel conducted its first strikes on Lebanon under the new administration [Source](https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government) [2026-12-15].
+*   **Nigeria Conflict:** A new report ranks Nigeria as the world’s second-deadliest conflict nation, trailing only Ukraine [Source](https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss) [2026-12-14].
+
+</section>
+
+<section class="card" markdown="1">
+
+### **6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness Trends**
+Inflation and climate-driven agricultural shifts are impacting consumer resilience globally.
+
+*   **Global Hunger:** South Sudan is facing a severe hunger crisis with civilians going days without food [Source](https://www.aljazeera.com/news/2026/12/15/going-days-without-food-inside-south-sudans-hunger-crisis) [2026-12-15]. Ethiopia forecasts a 72M tonne harvest but reports persistent hunger in the Tigray region [Source](https://news.google.com/rss/articles/CBMic0FVX3lxTE1PanEydElfRHQwRms2ZHNjSXNmX05jTTBBaE95YmRyVkc0b3hQUkhfRUZkdU5ueWlwOXZJem5zQl9EekpXNWJTZjhEZTFGS295ZUF4VDZRbkxwb1pOX3FWT09iWWhFRmdaMHVrMXA2Sm4zYVk?oc=5) [2026-12-13].
+*   **Retail Inflation:** India’s retail inflation jumped to 6.17% in November, driven by rising food and oil costs [Source](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html) [2026-12-14].
+*   **Agricultural Adaptation:** In Vietnam’s Mekong Delta, authorities are urging strict planting schedules to counter increasing drought and salinity [Source](https://news.google.com/rss/articles/CBMimgFBVV95cUxOblpXTzlBdGtlY3NoOGpfN2g2WVJsN3htQUZYZ2J5Qkp0Vm9tYksybnBJdjZaeE5FRFRjclFzS19FT2hXanFzSG16dWFnMThyeU1xQXFvMkVtWjVoVUNSUnF5TFlkM0N3MTJoV0dObUZUeUtldTU4MTdZb01sM3lfLXpTaXpNNXdTNUY4YUlQQzlGcThPV0RBZDlB?oc=5) [2026-12-15].
+*   **Ag-Tech Breakthrough:** A new fungal gene has been shown to boost crop yields by up to 42% even under extreme drought conditions [Source](https://news.google.com/rss/articles/CBMioAFBVV95cUxQb1JoWnhLTnhkU1dvSDd2MEJrT3d5M0doY09YNV9yT0xBbTJsVUV4Vk9tYjNyczBUaUNnclZUOFo3bzdyU1ZiR0RvRDE4eGdUWnlJTTh5azF3aUdhaUJhOUVfbEpsRjAwQlNHM0RCVXF2NUFla2pjQlFZNVR1Y0ZsWXZMc0RvRkpQLVZiMjRTZUVoaDFJcWZQN3hKVDBNVndW?oc=5) [2026-12-13].
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past global briefings</summary>
 
+- [2026-12-15](archive/2026-12-15.html)
 - [2026-12-13](archive/2026-12-13.html)
 - [2026-12-12](archive/2026-12-12.html)
 - [2026-12-11](archive/2026-12-11.html)
