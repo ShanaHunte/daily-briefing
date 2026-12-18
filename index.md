@@ -33,72 +33,92 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g on" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Thursday, December 17, 2026 · Last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Friday, December 18, 2026 · Last 48 hours</p></header>
 
 <div class="lede" markdown="1">
 
-This briefing synthesizes critical developments in global infrastructure, geopolitical volatility, and supply chain resilience from December 15–17, 2026.
+This briefing synthesizes global developments from December 16–18, 2026, focusing on critical infrastructure, maritime security, and systemic resilience.
+
+---
 
 </div>
 
 <section class="card" markdown="1">
 
 ### 1. Subsea Cables, Space Timing & Digital Chokepoints
-*   **Iran Threatens Global Banking:** Intelligence reports suggest Iran is actively threatening to sever subsea internet cables, a move that could disrupt global banking and trade for months. [Source](https://news.google.com/rss/articles/CBMifEFVX3lxTE85cVdNVF9zcnFfOHY0UFZLYUktYXlqZjZ4WXZmVFdUWk03VW54WnduYi1aaUt2ekU2bTYzcUVjRDFoYldCWHZHY1I0VDhMaFlUS0I0LVhTZnFXVFNZVTVXc0R1WnBLREhQbWJHZ1lHZTZpallBcTA0cFRHN28?oc=5) (2026-12-15)
-*   **Quad Response & Mediterranean Resilience:** In response to rising threats, Quad partners have increased subsea cable security through new patrols and repair protocols. [Source](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWRod0NScV81Wkc3N3VBRkV1N3BrMDM5Mi1mOUV1Q1NuaHdYVm5QUW1DVnY4Y1BKbkFnR0E5WTA4VUg4VkJzYXo4MkRpZkhGd1pIVEpyaXNrWTdFT2JKazlLN3YyMjBJOUpSekZpR2JTeWlwYzRmWFpJRDVBTGlTSl9XOEhNcWFpbmM5V3NhRDU5cnlPRnBTekRUZnhrWjViMXhjX2IxbEQ?oc=5) (2026-12-17). Simultaneously, Israel's Bezeq signed a NIS 240m deal for a new undersea link to Italy, and the Medusa cable successfully made landfall in Libya. [Source](https://news.google.com/rss/articles/CBMibEFVX3lxTE9FNUd3OHctWXMtNGhJNFY1Q1JmMjYwSzNBZHcxUm90clBiQnlwVkZZOUhXSTU2X2lhNks2TlNaWVFqSC1wNjcyUWtOelpBQmZFVEZ3TlJXZm4tY2J2Zk9OajlVVTRad1B4ZkdaZg?oc=5) (2026-12-17); [Source](https://news.google.com/rss/articles/CBMimgFBVV95cUxQd21aanF5d2FJVHNkUG1vWmVNTW5Tc2RuQWdJZTJ1aHUzNjRTNm81YS1lT2F1NTJlNmRQQ0QtMHVYeTkyM1lDRjNRdVdwdXlNcmxjZVJwU0Fab25qRmFjcVNPMzNGS3d1RmEyc2JaY2E2TGJOSm5wU1Q1Z3hERC03T1pCWE1WTnFlVkNpWHdHbXBGUER2SHVxYWxB?oc=5) (2026-12-17)
-*   **West African Capacity Surge:** Orange has boosted its Djoliba network sixfold to 2.4 Tbit/s, significantly increasing subsea cable resilience across Pan-West Africa. [Source](https://news.google.com/rss/articles/CBMimwFBVV95cUxOZE9qdUIxVUdGaVRRd1ZBR2E2b0FMTXBNa19iNEt3SFJYTkthOGkxWldkclhvWEpkYTdRR2M4VHRqbExzaHA5bnM3S1AwMnNuTE1IQTN0eUtJVFpjN1NEZ0wzVnlGLVJ3WnJQMUJDNjlzOEpGeDhxbE9QVjJKa2ZPWU9jNVloTlpZQ1JMWVRqNC1FejAzWkJKUHBDOA?oc=5) (2026-12-17)
+The fragility of global data transit has moved to the forefront of national security as Quad partners (US, Japan, India, and Australia) have launched coordinated patrols to protect subsea infrastructure. Simultaneously, the energy-water nexus of data centers is reaching a breaking point.
+
+*   **[2026-12-17] Quad Cable Security:** Quad partners have initiated joint patrols and repair protocols to address rising gray-zone threats to subsea data lines. [Source](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWRod0NScV81Wkc3N3VBRkV1N3BrMDM5Mi1mOUV1Q1NuaHdYVm5QUW1DVnY4Y1BKbkFnR0E5WTA4VUg4VkJzYXo4MkRpZkhGd1pIVEpyaXNrWTdFT2JKazlLN3YyMjBJOUpSekZpR2JTeWlwYzRmWFpJRDVBTGlTSl9XOEhNcWFpbmM5V3NhRDU5cnlPRnBTekRUZnhrWjViMXhjX2IxbEQ?oc=5)
+*   **[2026-12-17] Infrastructure Financing:** A £253m borrowing ceiling was approved for a major new subsea cable project to enhance resilience. [Source](https://news.google.com/rss/articles/CBMiW0FVX3lxTE40QXFRRDkzZEVUREFmSHZnMkdKREJXNW9fNGdnQkx1alNMZ0oxTDZmd0ZOOFZyeFltVVpDRENPcGc5ZHRQR2NmZFV2WEhFQUNXUHV4MXUzbmtmdXc?oc=5)
+*   **[2026-12-16] Data Center Power Crisis:** Grid agencies warn that cutting power to data centers may be the only way to prevent wide-scale rolling blackouts during summer peaks. [Source](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUk90YUhFelMyc0VXcm1SVzV2RzhJYmRtNE5qMk5WRjdSLXAwb2NlSzZTbzVhRXFDNk51a0o2SE9fekloQzVZMTJUYlZwZlR0X2NjWEVkbFJOTlg3UFIyZmM3WlVyb2NpeXZzN0d4aXJDZHNSVWFfZjVsMW5fTzIyYjV3aEpIZG5ERkZlYlVkT0hIaWdsQU1jaXVmLUR0NXJDRV94YkIzd19fVGxpMlBmclJmTXluNjNMTmlqbEVxMA?oc=5)
+*   **[2026-12-17] SpaceX Scrutiny:** The GOP military oversight chairman divested his entire SpaceX stake as Congressional scrutiny of private space contracts and Elon Musk intensifies. [Source](https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 2. Maritime War-Risk Insurance, Shipping & Red Sea / Hormuz
-*   **Escalation in the Strait of Hormuz:** Iran has entered a "new phase" of maritime aggression, allegedly hitting eight oil tankers in a single day. [Source](https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/) (2026-12-17). Oil prices surged 3% following these attacks. [Source](https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html) (2026-12-17)
-*   **Vessel Loss off Djibouti:** The tanker *Lilac* was hit by a projectile and subsequently sank off the coast of Djibouti; a massive search is underway for seven missing crew members. [Source](https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o) (2026-12-17)
-*   **China-Houthi Quid Pro Quo:** Investigative reports reveal that China and Houthi rebels traded safe passage in the Red Sea for arms components, bypassing the risks faced by Western shipping. [Source](https://gcaptain.com/china-and-houthis-traded-red-sea-safe-passage-for-arms-parts/) (2026-12-17)
-*   **Hormuz Fertilizer Blockade:** The Strait of Hormuz remains closed to fertilizer shipments, causing severe price spikes for American agricultural producers. [Source](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUHB5UFF4UUl1c3hsVDVvSVhmLTF2SEctbFc0SE1TZTVzUDVva0h6VndzZTA3WFFGM1prd29wOGhRV2dsa0lVcExVcHJ4S3FlX1hpRnVkU21qa3ZWZG5HLThDTWUtODFuLTJfckhtQjRHUGtyYmN0OV9oajZYcUJvNGU4QTVEQVVKTUpCTU1NR0I5cW1ySGVzQXd4N1NSLWkzOGtIcU44YV96aURVWmJJWkJZZFM5eTQxMWRKMTRxMi1SVWxGeFJpWEZBNnhYVTBhOWRfU1RWZGFGeGdiamNTSg?oc=5) (2026-12-16)
+A massive escalation in the Persian Gulf has seen Iran target nearly a dozen tankers in 48 hours, driving Brent crude toward $90 and rendering the Strait of Hormuz a "kinetic zone."
+
+*   **[2026-12-18] Hormuz Tanker Massacre:** Iran hit at least eight oil tankers in a single day, marking a wartime high for shipping attacks in the Gulf. [Source](https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/)
+*   **[2026-12-18] Naval Mines Disclosed:** Iran has released footage of naval mines deployed in the Strait of Hormuz, a direct threat to global energy transit. [Source](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTBNZnF1TC1hX29qcGJTZXBtM2EyMHc3SndiSk5CVDF0Y2VzcmpHOHZuYTRjMzJJMFFrWC0zSW1ReHlFaVZnbEx6X1pDc1FPMkZmSEVNWU5LeHZtd2poaDRUWXh6Vkl0bVI0NC1GQldlSG1Lc0twcFNPdmx0Zlhia1RYbUFVVlY3R2JPM3RXUDRacXZhX1ZwNFBhbUh2UUx2RGl1bFNVVnZGczJ6emtTWmViWkZEWFplUkh5cUN5WEc0aHPSAdYBQVVfeXFMUEM3ZGg3dmYtbFJmMW0yTDdZdEFBRHhrMDJ6RGxzQ0RkejBhYkVvNk41VTBuRG1RRzNBUlB4N2JFcW1oZkt4UWJ6TGxXMGdYRHlYeEdxVC1tRWJRMUhQRWE0VGt5cS1MTTdTLUl1Q3NtbkRpRDBOdmZubFF0SF9yZ1VLMk95LTlNeEQ5V2E0ZEFwdmJPTjZXY1N3YUNaUkVHUlRoaG9zQTJNTlhycU1oR013VDM4eHctaUxocHJ6LUw0MXYxblZGRThvVWJ5Sm1IbTZwbnRuUQ?oc=5)
+*   **[2026-12-18] LNG Cutoff:** Europe is set to cut off its second-largest LNG supplier, Russia, in the middle of winter, further straining global heating fuel supplies. [Source](https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/)
+*   **[2026-12-17] Shadow Fleet Enforcement:** Germany has threatened to begin boarding "shadow fleet" tankers to enforce sanctions and environmental standards. [Source](https://splash247.com/germany-threatens-shadow-fleet-boardings/)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 3. Semiconductors, Critical Minerals & U.S.–China Tech Conflict
-*   **Nvidia Espionage & Scandal:** Howard Lutnick announced the imminent indictment of Alice Huang in a major Nvidia chip diversion scandal involving suspected Chinese espionage. [Source](https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal) (2026-12-17). Concurrently, Foxconn fired subsidiary employees for stealing hundreds of Nvidia B200 GPUs intended for Chinese black markets. [Source](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZXl6QmZ0UHozYWxTSmhNTlhObS1ZNVoxcDdsMzl1b0hfQV9SUmR1VVNKT3ZTMGdaWktIekNRd3RxNWkxdUM1aFUwRGU1WldnWElFdk9YYTVjbGNlNDJmVm9adUpSMThnM21TRk82azVuckI1RmwyVVU4a0pwd2tHZl9fY0JpT1p4dktIaEZ4TFZadGt1WWFXaFVpb0RXSjRiamtReFFyeGh3WmZwNVpmQ1EzdWJqcDZRRmtLRk9hYkxVNlgya01lOEtrdE16QXhBMmtjckdROGFUM1doV0h1Ty0wWXZMVk9zN3NVdDVPTm5mbE9aOTdVbWVhYXJPRHNjR190NUhoYkM3ZlFiaUwtN2JiSWpRQzFDQVQ2S1IyMmZFU3BsdDJyVkx3?oc=5) (2026-12-17)
-*   **Conflicting Signals on Chip Exports:** Chinese state media claims Trump vowed to cooperate on chip exports; however, the U.S. Treasury clarified that exports remain capped at the H200 level for now. [Source](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html) (2026-12-16); [Source](https://www.reuters.com/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-says-2026-12-17/) (2026-12-17)
-*   **Banning Chinese Connected Vehicles:** The U.S. Congress passed a bill banning Chinese-made vehicles from U.S. roads due to security risks, sending it to the President's desk. [Source](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html) (2026-12-17)
+Conflicting signals from the G20 summit and U.S. Commerce Department have created high volatility in the chip sector. While diplomatic "cooperation" is teased, smuggling and theft highlight the desperation for high-end AI silicon.
+
+*   **[2026-12-17] Chip Export "Detente":** Reports emerged that the Trump administration might raise limits on Nvidia chips (currently capped at the H200) for export to China, though official policy remains restrictive. [Source](https://www.reuters.com/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/)
+*   **[2026-12-17] GPU Smuggling & Theft:** Foxconn fired employees for stealing hundreds of Nvidia B200 GPUs; meanwhile, the DOJ is investigating smuggling routes through South Korea and Europe. [Source](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZXl6QmZ0UHozYWxTSmhNTlhObS1ZNVoxcDdsMzl1b0hfQV9SUmR1VVNKT3ZTMGdaWktIekNRd3RxNWkxdUM1aFUwRGU1WldnWElFdk9YYTVjbGNlNDJmVm9adUpSMThnM21TRk82azVuckI1RmwyVVU4a0pwd2tHZl9fY0JpT1p4dktIaEZ4TFZadGt1WWFXaFVpb0RXSjRiamtReFFyeGh3WmZwNVpmQ1EzdWJqcDZRRmtLRk9hYkxVNlgya01lOEtrdE16QXhBMmtjckdROGFUM1doV0h1Ty0wWXZMVk9zN3NVdDVPTm5mbE9aOTdVbWVhYXJPRHNjR190NUhoYkM3ZlFiaUwtN2JiSWpRQzFDQVQ2S1IyMmZFU3BsdDJyVkx3?oc=5)
+*   **[2026-12-17] Vehicle Ban:** Congress passed a bill banning Chinese connected vehicles in the U.S., citing data and infrastructure security risks. [Source](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html)
+*   **[2026-12-17] Lutnick Under Fire:** Commerce Secretary nominee Howard Lutnick faced a combative Senate hearing over his ties to Nvidia and potential conflicts in enforcing chip export controls. [Source](https://www.apnews.com/article/lutnick-commerce-senate-nvidia-china-7d1c68f21e5e4d5885c3b9b4f23b2b3f)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 4. Electrical Grid Transformers, Fertilizer & Industrial Supply Chains
-*   **Nigerian Grid Collapse:** Nigeria suffered a total nationwide blackout after its power grid collapsed twice within 24 hours, highlighting extreme infrastructure fragility. [Source](https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours) (2026-12-17)
-*   **Industrial Load Shifting:** The Georgia PSC has ordered large-load customers (primarily data centers) to cover additional fuel costs to protect residential ratepayers from surging energy prices. [Source](https://www.utilitydive.com/news/georgia-psc-orders-large-load-customers-to-cover-additional-fuel-costs/886040/) (2026-12-16)
-*   **Strategic Ammonia Production:** New forecasts indicate ammonia pump markets will grow through 2035 as fertilizer capacity expands to meet global demand, with new engines now running on ammonia for maritime transport. [Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNR0otTEdoZF80ZVhUQTh5R0oxMVdVVkQwYTlKU29wTXJYRVA0ZHR4b1FBazZBa0l0SUlBSnl3WEhEcVF6Mm9ES2x2YXZMU2wxbjB5UzNvMmxqM0Z2cXljVWR4REYzX1RHS055T0dCMlQzVTBHNllZNHVtX0xsWEluZG92TlJsb1p6eS1GRG41ZzRBb1ZsOTNsNUlBTjI4a1FIU2cyS0NHVVA1Z282X2FpcUF0bGNHNi10Tms5NlBpY3A?oc=5) (2026-12-17)
+Supply chain disruptions are hitting both the high-tech and agricultural sectors, with fertilizer shortages and freight costs emerging as primary inflation drivers for 2027.
+
+*   **[2026-12-17] Fertilizer Crisis:** Nebraska’s Governor has convened emergency roundtables to address fertilizer production shortages, which threaten the next planting cycle. [Source](https://www.klkntv.com/gov-pillen-joins-roundtable-focused-on-fertilizer-production-in-response-to-shortage/)
+*   **[2026-12-18] Freight Inflation:** Campbell’s and other major food producers report that a persistent truck driver shortage is driving freight costs higher, which will likely be passed to consumers. [Source](https://www.supplychaindive.com/news/campbells-freight-costs-truck-driver-shortage/735821/)
+*   **[2026-12-18] Nitric Acid Market:** The market for nitric acid (essential for fertilizer and explosives) is projected to hit $38.8B by 2033 as global demand for chemical precursors surges. [Source](https://www.openpr.com/news/3321543/nitric-acid-market-to-reach-us-38-8-billion-by-2033-at-2-8-cagr)
+*   **[2026-12-18] Ammonia Shipping:** The first commercial engine running on ammonia has begun operation, signaling a shift in industrial maritime fuel supply chains. [Source](https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmI1cW1UbjZ2OXhxRHZDTWh5b2JpU0xTWHhJVFZIai1yQXVLdkZsSW9FbG1hXzdGY1pfcE04VzFhWW5VOTBzWFpLWHpteXlJdEFXakFwLXNfTmJzRFVFTFdPM0pmMDZIT0lVc25NQ3lQVFdrUThXczVrVFE0YzlSNmNvd2g?oc=5)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 5. Active Wars, Peace Negotiations & U.S. Policy Shifts
-*   **Historic Russia-Ukraine POW Swap:** Under the mediation of U.S. envoys (including Jared Kushner), Russia and Ukraine completed their largest prisoner exchange of the war, totaling over 3,400 captives. [Source](https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap) (2026-12-16); [Source](https://www.kyivpost.com/post/43112) (2026-12-15)
-*   **Zelenskyy vs. Trump on Peace:** President Zelenskyy dismissed Trump's claims that Ukraine doesn't want peace as "nonsense," even as Trump announced three "Christmastime ceasefires." [Source](https://www.bbc.co.uk/news/articles/ckj0552m0816o) (2026-12-17); [Source](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjNWNGEzSXN3TkRzMV9NaE04b1VjT0ZVS0wtSlBTT0hlNFFJb0xsNU8zYXhsUDhCQ29qNjVtUDdRTW5aX3FRWTdyYllRZnZBaVc5LVdEbFN0bGVValRBWG5FY2hqRVZvTXBsV2tvd09Lem9VYmpneXVnTWFVcDNLUHZxc084cWtuMWRqMnlQa3dNTGx3X3RFVm1sQ3pUbmd1T21EcGFSVUdjRU9CUUxr?oc=5) (2026-12-16)
-*   **Epstein Bill Veto Override:** In a rare bipartisan move, the U.S. House overwhelmingly voted to override President Trump’s veto of the Jeffrey Epstein transparency files bill. [Source](https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-bills) (2026-12-17)
-*   **West Bank Expansion:** Israel’s government advanced plans for 3,000 new settler homes, sparking international condemnation and domestic political violence. [Source](https://www.bbc.co.uk/news/articles/c5gm3327y983o) (2026-12-17)
+In a historic move, Congress has overridden a presidential veto regarding the Epstein files, signaling a rift in Republican loyalty. In Ukraine, the war remains intense despite talk of a US-negotiated "holiday ceasefire."
+
+*   **[2026-12-18] Veto Override:** In a major blow to Trump’s executive authority, Congress successfully overrode his veto of the Epstein Transparency Bill. [Source](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o)
+*   **[2026-12-18] Crimea Bridge Strike:** Ukraine successfully struck the Kerch rail bridge linking Crimea to Russia, just one week before a proposed ceasefire. [Source](https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia)
+*   **[2026-12-17] Peace Negotiator Controversy:** GOP senators slammed Jared Kushner and Steven Witkoff for their refusal to explicitly state that Russia "invaded" Ukraine during peace negotiations. [Source](https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/)
+*   **[2026-12-18] Japan Defense Spending:** Japan has announced record defense spending and advised citizens to "prepare for conflict" in the Indo-Pacific. [Source](https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness
-*   **Government-Led Stockpiling Advice:** New Zealand and the UK have officially advised citizens to stockpile food, toilet paper, and cash due to a persistent wave of cyber-attacks affecting retail systems. [Source](https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks) (2026-12-16). In Australia, panic-buying has already begun despite government pleas to "only buy what you need." [Source](https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb) (2026-12-17)
-*   **Regional Fuel and Water Risks:** Experts warn that California is at high risk of gasoline shortages due to the ongoing maritime war with Iran. [Source](https://abcnews.go.com/Business/california-risk-gasoline-shortage-amid-iran-war-experts/story?id=116812491) (2026-12-17). Meanwhile, the massive expansion of data centers in Texas is projected to consume billions of gallons of local water supplies, threatening household availability. [Source](https://www.newsweek.com/texas-data-centers-could-use-billions-gallons-water-1999942) (2026-12-16)
+Consumer behavior is shifting toward "panic buying" at major retailers as household resilience becomes a mainstream concern.
+
+*   **[2026-12-18] Costco Stockpiling:** Costco's CFO confirmed that members are clearing shelves of "emergency items" including canned food, generators, and paper products. [Source](https://moneywise.com/investing/stocks/costco-cfo-says-members-are-clearing-its-aisles-of-emergency-items)
+*   **[2026-12-16] Texas Water Crisis:** New data shows Texas data centers could consume billions of gallons of water, competing directly with agricultural and residential needs. [Source](https://www.newsweek.com/texas-data-centers-water-usage-1998543)
+*   **[2026-12-18] Gaza Humanitarian Collapse:** Restrictions on essential supplies have led to infant deaths from cold and starvation as the blockade continues to tighten. [Source](https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade)
+*   **[2026-12-18] Digital Fraud:** Vinted is investigating sophisticated fraudulent ads directing users to scam websites, highlighting the increasing risk of digital consumer theft. [Source](https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website)
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past global briefings</summary>
 
+- [2026-12-18](archive/2026-12-18.html)
 - [2026-12-17](archive/2026-12-17.html)
 - [2026-12-16](archive/2026-12-16.html)
 - [2026-12-15](archive/2026-12-15.html)
