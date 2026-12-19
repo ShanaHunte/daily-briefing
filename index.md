@@ -33,91 +33,76 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g on" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Friday, December 18, 2026 · Last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Saturday, December 19, 2026 · Last 48 hours</p></header>
 
 <div class="lede" markdown="1">
 
-This briefing synthesizes global developments from December 16–18, 2026, focusing on critical infrastructure, maritime security, and systemic resilience.
-
----
+This briefing summarizes critical geopolitical shifts and infrastructure vulnerabilities from the last 48 hours, highlighting a period of extreme maritime volatility and significant shifts in U.S. foreign policy regarding its traditional alliances.
 
 </div>
 
 <section class="card" markdown="1">
 
 ### 1. Subsea Cables, Space Timing & Digital Chokepoints
-The fragility of global data transit has moved to the forefront of national security as Quad partners (US, Japan, India, and Australia) have launched coordinated patrols to protect subsea infrastructure. Simultaneously, the energy-water nexus of data centers is reaching a breaking point.
-
-*   **[2026-12-17] Quad Cable Security:** Quad partners have initiated joint patrols and repair protocols to address rising gray-zone threats to subsea data lines. [Source](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOWRod0NScV81Wkc3N3VBRkV1N3BrMDM5Mi1mOUV1Q1NuaHdYVm5QUW1DVnY4Y1BKbkFnR0E5WTA4VUg4VkJzYXo4MkRpZkhGd1pIVEpyaXNrWTdFT2JKazlLN3YyMjBJOUpSekZpR2JTeWlwYzRmWFpJRDVBTGlTSl9XOEhNcWFpbmM5V3NhRDU5cnlPRnBTekRUZnhrWjViMXhjX2IxbEQ?oc=5)
-*   **[2026-12-17] Infrastructure Financing:** A £253m borrowing ceiling was approved for a major new subsea cable project to enhance resilience. [Source](https://news.google.com/rss/articles/CBMiW0FVX3lxTE40QXFRRDkzZEVUREFmSHZnMkdKREJXNW9fNGdnQkx1alNMZ0oxTDZmd0ZOOFZyeFltVVpDRENPcGc5ZHRQR2NmZFV2WEhFQUNXUHV4MXUzbmtmdXc?oc=5)
-*   **[2026-12-16] Data Center Power Crisis:** Grid agencies warn that cutting power to data centers may be the only way to prevent wide-scale rolling blackouts during summer peaks. [Source](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUk90YUhFelMyc0VXcm1SVzV2RzhJYmRtNE5qMk5WRjdSLXAwb2NlSzZTbzVhRXFDNk51a0o2SE9fekloQzVZMTJUYlZwZlR0X2NjWEVkbFJOTlg3UFIyZmM3WlVyb2NpeXZzN0d4aXJDZHNSVWFfZjVsMW5fTzIyYjV3aEpIZG5ERkZlYlVkT0hIaWdsQU1jaXVmLUR0NXJDRV94YkIzd19fVGxpMlBmclJmTXluNjNMTmlqbEVxMA?oc=5)
-*   **[2026-12-17] SpaceX Scrutiny:** The GOP military oversight chairman divested his entire SpaceX stake as Congressional scrutiny of private space contracts and Elon Musk intensifies. [Source](https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html)
+*   **Humboldt Subsea Cable Expansion:** Chile has initiated onshore works for the Humboldt subsea cable, a project connecting South America to the Asia-Pacific region. Google received final approval to proceed, with service targeted for 2027 [2026-12-18; [Source](https://news.google.com/rss/articles/CBMiugFBVV95cUxNR0xVUGZtWVM1VFM3SmRUTm81LVkxZXRaZWcwY0YzNjFQVDFjbWh6dEIwS3VRenVBejEtYTE1U2J5WWF1Tlk3ZGRCNVNsVTVKYjVvOXNnNlN2bXFlYkR6QlFaMjByTXlMTnNZR3BORHZGUjBXV2pfdmtNcjJiMXN4R3BtVGwtYy10N2tBaWdfS3VzRDhpLXhGOUlhTXV0SzdDczE1dkVXcm0zTS1rbkVldkx4X1d0MnNfSWc?oc=5)].
+*   **Brazil Data Center Boom:** Increased investment in Brazilian data centers is raising concerns regarding local climate impacts and the heavy consumption of natural gas to power these facilities [2026-12-18; [Source](https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas)].
+*   **Infrastructure Financing:** The UK has approved a £253m borrowing ceiling specifically for subsea cable infrastructure, signaling heightened Western focus on securing digital conduits [2026-12-17; [Source](https://news.google.com/rss/articles/CBMiW0FVX3lxTE40QXFRRDkzZEVUREFmSHZnMkdKREJXNW9fNGdnQkx1alNMZ0oxTDZmd0ZOOFZyeFltVVpDRENPcGc5ZHRQR2NmZFV2WEhFQUNXUHV4MXUzbmtmdXc?oc=5)].
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 2. Maritime War-Risk Insurance, Shipping & Red Sea / Hormuz
-A massive escalation in the Persian Gulf has seen Iran target nearly a dozen tankers in 48 hours, driving Brent crude toward $90 and rendering the Strait of Hormuz a "kinetic zone."
-
-*   **[2026-12-18] Hormuz Tanker Massacre:** Iran hit at least eight oil tankers in a single day, marking a wartime high for shipping attacks in the Gulf. [Source](https://gcaptain.com/iran-hits-at-least-eight-oil-tankers-in-a-day/)
-*   **[2026-12-18] Naval Mines Disclosed:** Iran has released footage of naval mines deployed in the Strait of Hormuz, a direct threat to global energy transit. [Source](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdTBNZnF1TC1hX29qcGJTZXBtM2EyMHc3SndiSk5CVDF0Y2VzcmpHOHZuYTRjMzJJMFFrWC0zSW1ReHlFaVZnbEx6X1pDc1FPMkZmSEVNWU5LeHZtd2poaDRUWXh6Vkl0bVI0NC1GQldlSG1Lc0twcFNPdmx0Zlhia1RYbUFVVlY3R2JPM3RXUDRacXZhX1ZwNFBhbUh2UUx2RGl1bFNVVnZGczJ6emtTWmViWkZEWFplUkh5cUN5WEc0aHPSAdYBQVVfeXFMUEM3ZGg3dmYtbFJmMW0yTDdZdEFBRHhrMDJ6RGxzQ0RkejBhYkVvNk41VTBuRG1RRzNBUlB4N2JFcW1oZkt4UWJ6TGxXMGdYRHlYeEdxVC1tRWJRMUhQRWE0VGt5cS1MTTdTLUl1Q3NtbkRpRDBOdmZubFF0SF9yZ1VLMk95LTlNeEQ5V2E0ZEFwdmJPTjZXY1N3YUNaUkVHUlRoaG9zQTJNTlhycU1oR013VDM4eHctaUxocHJ6LUw0MXYxblZGRThvVWJ5Sm1IbTZwbnRuUQ?oc=5)
-*   **[2026-12-18] LNG Cutoff:** Europe is set to cut off its second-largest LNG supplier, Russia, in the middle of winter, further straining global heating fuel supplies. [Source](https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/)
-*   **[2026-12-17] Shadow Fleet Enforcement:** Germany has threatened to begin boarding "shadow fleet" tankers to enforce sanctions and environmental standards. [Source](https://splash247.com/germany-threatens-shadow-fleet-boardings/)
+*   **Hormuz Escalation:** Iran has escalated its campaign in the Strait of Hormuz, hitting a record eight tankers in a single day. This has driven war insurance costs to new highs and caused oil prices to gain over 5% this week [2026-12-19; [Source](https://news.google.com/rss/articles/CBMihwFBVV95cUxNdE83czFxbUNPVHJDTHBtcndlN0dRMm5kTjMzR0ozX1dvT3p6aFlFQzA4Sm5YNUdYcGxXZVBJOVAyUEl2aVFfSjVLai1Cakl5ckRuaHFhOXg4SUVRWHo1RGVubzJsMnJVQlZwcEc4dUc3d3NtcWpySUYzYlhmWUpTZGdSY2NWd0U?oc=5)] [2026-12-18; [Source](https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html)].
+*   **NATO Waters Under Fire:** Romania has accused Russia of attacking three cargo ships within the territorial waters of a NATO member, a significant escalation of the Black Sea conflict [2026-12-19; [Source](https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss)].
+*   **Shadow Fleet Pressures:** Germany has threatened to board "shadow fleet" tankers suspected of evading sanctions, while the US Treasury recently lifted sanctions on nine specific tankers to balance market supply [2026-12-18; [Source](https://splash247.com/germany-threatens-shadow-fleet-boardings/)] [2026-12-19; [Source](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5)].
+*   **Houthi-China Collaboration:** Reports indicate the Houthis granted China safe passage in the Red Sea in exchange for drone and missile components [2026-12-19; [Source](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5HV1pjVENLUjBLYTNMTE9aUXBzUFo3WFRKRWJXcnREdjhFbzgwTjBoRzgwYm9XNngzeF9N?oc=5)].
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 3. Semiconductors, Critical Minerals & U.S.–China Tech Conflict
-Conflicting signals from the G20 summit and U.S. Commerce Department have created high volatility in the chip sector. While diplomatic "cooperation" is teased, smuggling and theft highlight the desperation for high-end AI silicon.
-
-*   **[2026-12-17] Chip Export "Detente":** Reports emerged that the Trump administration might raise limits on Nvidia chips (currently capped at the H200) for export to China, though official policy remains restrictive. [Source](https://www.reuters.com/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-2026-12-17/)
-*   **[2026-12-17] GPU Smuggling & Theft:** Foxconn fired employees for stealing hundreds of Nvidia B200 GPUs; meanwhile, the DOJ is investigating smuggling routes through South Korea and Europe. [Source](https://news.google.com/rss/articles/CBMiqgJBVV95cUxQZXl6QmZ0UHozYWxTSmhNTlhObS1ZNVoxcDdsMzl1b0hfQV9SUmR1VVNKT3ZTMGdaWktIekNRd3RxNWkxdUM1aFUwRGU1WldnWElFdk9YYTVjbGNlNDJmVm9adUpSMThnM21TRk82azVuckI1RmwyVVU4a0pwd2tHZl9fY0JpT1p4dktIaEZ4TFZadGt1WWFXaFVpb0RXSjRiamtReFFyeGh3WmZwNVpmQ1EzdWJqcDZRRmtLRk9hYkxVNlgya01lOEtrdE16QXhBMmtjckdROGFUM1doV0h1Ty0wWXZMVk9zN3NVdDVPTm5mbE9aOTdVbWVhYXJPRHNjR190NUhoYkM3ZlFiaUwtN2JiSWpRQzFDQVQ2S1IyMmZFU3BsdDJyVkx3?oc=5)
-*   **[2026-12-17] Vehicle Ban:** Congress passed a bill banning Chinese connected vehicles in the U.S., citing data and infrastructure security risks. [Source](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html)
-*   **[2026-12-17] Lutnick Under Fire:** Commerce Secretary nominee Howard Lutnick faced a combative Senate hearing over his ties to Nvidia and potential conflicts in enforcing chip export controls. [Source](https://www.apnews.com/article/lutnick-commerce-senate-nvidia-china-7d1c68f21e5e4d5885c3b9b4f23b2b3f)
+*   **AI Export Ceilings:** The Trump administration has set the Nvidia H200 as the current performance ceiling for AI chips exported to China, though officials suggested the limit may rise depending on compliance [2026-12-17; [Source](https://www.reuters.com/technology/nvidias-h200-is-most-advanced-chip-us-will-sell-china-limit-will-rise-bessent-says-2026-12-17/)].
+*   **Smuggling Crackdown:** A federal probe has revealed Chinese firms are routing Nvidia chips through South Korea and Indonesia. The U.S. Commerce Department has blacklisted Megaspeed Indonesia in response [2026-12-18; [Source](https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html)] [2026-12-18; [Source](https://news.google.com/rss/articles/CBMidEFVX3lxTE5ZSkU0dUJwZjl3d0F0X0FNY0NEMFJxVmNXeHVzajlmUXZta1JNcjNoX1oyOURQWW1PMEJiLUc1cU0wZVBiWXczaGFoRkR0SlNTRlJRTzYxVWhHVG9mTGYxbDgwWVFydno4VkNPSHVEbExvNnNJ?oc=5)].
+*   **Chinese Vehicle Ban:** The U.S. Congress has passed the Connected Vehicle Security Act, effectively banning Chinese-made software and hardware in vehicles on U.S. roads due to data security risks [2026-12-17; [Source](https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html)].
+*   **Supply Chain Pivot:** General Motors is reportedly decelerating its efforts to pull supply chains out of China, highlighting the difficulty of decoupling in the automotive sector [2026-12-18; [Source](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUzh5VS1heGd6ajZYNTNWTW1BR1l0aGZjUUlHTmNqY0NpbnRVajk2UnFDSUtWR1JXbjJPTXV5bm9uT0NGNF9jZ1RNUnJIMVlSYXMzazVRYVpnYWZxUFJZZXVHS05uQzFvdmlWMTFQbFI0NmhCaHJXOUt3dEZFX2VyVEZoMWwwaUh1TVZ6cGR2aEtLYWpaMmtscklKVE5jY1AtYU5EOWxDV0FKZWJianVGZnVGU1FXNkpLa0pqc25fSVJ5QQ?oc=5)].
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 4. Electrical Grid Transformers, Fertilizer & Industrial Supply Chains
-Supply chain disruptions are hitting both the high-tech and agricultural sectors, with fertilizer shortages and freight costs emerging as primary inflation drivers for 2027.
-
-*   **[2026-12-17] Fertilizer Crisis:** Nebraska’s Governor has convened emergency roundtables to address fertilizer production shortages, which threaten the next planting cycle. [Source](https://www.klkntv.com/gov-pillen-joins-roundtable-focused-on-fertilizer-production-in-response-to-shortage/)
-*   **[2026-12-18] Freight Inflation:** Campbell’s and other major food producers report that a persistent truck driver shortage is driving freight costs higher, which will likely be passed to consumers. [Source](https://www.supplychaindive.com/news/campbells-freight-costs-truck-driver-shortage/735821/)
-*   **[2026-12-18] Nitric Acid Market:** The market for nitric acid (essential for fertilizer and explosives) is projected to hit $38.8B by 2033 as global demand for chemical precursors surges. [Source](https://www.openpr.com/news/3321543/nitric-acid-market-to-reach-us-38-8-billion-by-2033-at-2-8-cagr)
-*   **[2026-12-18] Ammonia Shipping:** The first commercial engine running on ammonia has begun operation, signaling a shift in industrial maritime fuel supply chains. [Source](https://news.google.com/rss/articles/CBMihAFBVV95cUxOVmI1cW1UbjZ2OXhxRHZDTWh5b2JpU0xTWHhJVFZIai1yQXVLdkZsSW9FbG1hXzdGY1pfcE04VzFhWW5VOTBzWFpLWHpteXlJdEFXakFwLXNfTmJzRFVFTFdPM0pmMDZIT0lVc25NQ3lQVFdrUThXczVrVFE0YzlSNmNvd2g?oc=5)
+*   **Strategic Energy Attacks:** Houthi rebels claimed strikes on power stations in Saudi Arabia's Jazan region, targeting critical energy infrastructure [2026-12-19; [Source](https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5)].
+*   **Fertilizer Shortages:** Nebraska Governor Jim Pillen hosted a roundtable to address fertilizer production shortages, as global supply chain disruptions threaten 2027 crop yields [2026-12-17; [Source](https://news.google.com/rss/articles/CBMirAFBVV95cUxOQUlNeTN1cXJfbl9Bc0wtaV9FU0RQZlY5V1I2Y1dTTEQxRkpOazlMd1BrSU12NE45WnJkQ2Z1U1NlVnlPSFY1elU0YmxFRFVjWjVHcEhWUnJxcHkwRUpVSG84dGhycExkaFNDUHQwYlVGMVVyVEk2ZUxvaGZGUUNTZXcwZURCWTgxbEZkVFlYUVpENDMyVWRUQTlFX0xnM2s1MVdtb2x4ZFRxNnFH?oc=5)].
+*   **LNG Cutoffs:** Europe is preparing to cut off Russian LNG—its second-largest supplier—in the middle of winter, heightening industrial energy risks [2026-12-18; [Source](https://gcaptain.com/europe-to-cut-off-no-2-lng-supplier-russia-in-middle-of-winter/)].
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 5. Active Wars, Peace Negotiations & U.S. Policy Shifts
-In a historic move, Congress has overridden a presidential veto regarding the Epstein files, signaling a rift in Republican loyalty. In Ukraine, the war remains intense despite talk of a US-negotiated "holiday ceasefire."
-
-*   **[2026-12-18] Veto Override:** In a major blow to Trump’s executive authority, Congress successfully overrode his veto of the Epstein Transparency Bill. [Source](https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o)
-*   **[2026-12-18] Crimea Bridge Strike:** Ukraine successfully struck the Kerch rail bridge linking Crimea to Russia, just one week before a proposed ceasefire. [Source](https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia)
-*   **[2026-12-17] Peace Negotiator Controversy:** GOP senators slammed Jared Kushner and Steven Witkoff for their refusal to explicitly state that Russia "invaded" Ukraine during peace negotiations. [Source](https://www.defensenews.com/news/pentagon-congress/2026/12/17/gop-senator-slams-kushner-witkoff-for-refusing-to-say-russia-invaded-ukraine/)
-*   **[2026-12-18] Japan Defense Spending:** Japan has announced record defense spending and advised citizens to "prepare for conflict" in the Indo-Pacific. [Source](https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict)
+*   **South Korea Troop Withdrawal Threat:** President Trump has threatened to pull U.S. troops from South Korea unless the trade deficit is reduced and defense cost-sharing is increased [2026-12-19; [Source](https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit)].
+*   **Crimea Bridge Targeted:** Ukraine successfully struck the Kerch Bridge rail span again, disrupting Russian military logistics to Crimea [2026-12-19; [Source](https://www.bbc.co.uk/news/articles/cvglrr7804rro)].
+*   **Peace Talk Rumors:** President Zelensky indicated that a new round of peace talks could occur in Abu Dhabi after the New Year, though he remains critical of Russian logistical movements near Kaliningrad [2026-12-18; [Source](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb1A2VWRXbTFNODZyanAxUDR2NnZzX1E1dU4tYl9VVXZXdUJFQk9Ub1lLVWVvVWV0aTZGSjZSYkZKblpmN3N0TF9tYTRjaXJ1SWxmMTRmV3E5RTdXTV9ZQmUwSThibTBDMXpUTW16cTdCSnNwOW55V2RzYnNBZDRyTllzS0sxSDlmS25GX2Q2SDdwVnQtekN1ZlVzbE1qdXRaaHJDMW96YTQ4VGpUek9fZ0tGbUN6b2RHYVRQbThGcGtJanFETFY2NlEwR0hpZkFWd0E?oc=5)].
+*   **Israel Weapons Package:** The U.S. administration is moving to approve a $7 billion offensive weapons package for Israel amid escalating operations in the West Bank and Gaza [2026-12-19; [Source](https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons)].
+*   **Epstein Files Override:** In a rare display of bipartisan defiance, Congress overrode a presidential veto on a bill to release the "Epstein files," prompting immediate legal challenges from the DOJ [2026-12-17; [Source](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html)].
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness
-Consumer behavior is shifting toward "panic buying" at major retailers as household resilience becomes a mainstream concern.
-
-*   **[2026-12-18] Costco Stockpiling:** Costco's CFO confirmed that members are clearing shelves of "emergency items" including canned food, generators, and paper products. [Source](https://moneywise.com/investing/stocks/costco-cfo-says-members-are-clearing-its-aisles-of-emergency-items)
-*   **[2026-12-16] Texas Water Crisis:** New data shows Texas data centers could consume billions of gallons of water, competing directly with agricultural and residential needs. [Source](https://www.newsweek.com/texas-data-centers-water-usage-1998543)
-*   **[2026-12-18] Gaza Humanitarian Collapse:** Restrictions on essential supplies have led to infant deaths from cold and starvation as the blockade continues to tighten. [Source](https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade)
-*   **[2026-12-18] Digital Fraud:** Vinted is investigating sophisticated fraudulent ads directing users to scam websites, highlighting the increasing risk of digital consumer theft. [Source](https://www.theguardian.com/business/2026/dec/18/vinted-investigation-fraudulent-ad-scam-website)
+*   **Bulk Hoarding Trends:** Costco’s CFO reported that members are "clearing aisles" of emergency items, including canned food, generators, and paper products, citing fears of war-driven shortages [2026-12-18; [Source](https://news.google.com/rss/articles/CBMingFBVV95cUxPdjA4cXR6eXc1d3VVN0RFT2VZa18tNWpoZmFDV1pnck40YWRyZFh6LW1yS3hOOXd2OWltMzA1aW9peWczTEJwVXBwdVJQVzAxN1djWko4OXBjdHVwRWQ1Q0NYTWxwMXBsVWJmb195NFp0QTFpTU5PTGgySFROdHBfb1d1d3JfMHRZZFppeWNWQW9sVXpWVFU2dHpRcHdZZw?oc=5)].
+*   **Climate-Driven Famine:** Fiji has extended its state of disaster due to severe El Niño-driven drought. Simultaneously, Northern Ethiopia is facing a deepening food crisis as granaries run empty [2026-12-19; [Source](https://www.bbc.co.uk/news/articles/cknv4v5pg1leo)] [2026-12-19; [Source](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lUVY0T2QzT0dNYW93MGl6UW1DYnJTd2ptbVRNVmFyMDF4TmZkZW9qazNkb3JJdnUzaUVxU2NVRkROajY0OVBfdXJiQ1dPdGttbmdnUQ?oc=5)].
+*   **Gasoline Supply Risk:** Experts are warning of potential gasoline shortages in California if the naval conflict in the Middle East continues to restrict tanker traffic to the West Coast [2026-12-19; [Source](https://news.google.com/rss/articles/CBMipgFBVV95cUxQNmt4UnZTS2FnLXFYUmpSMllrOEZQbWxJSTVIbzU4QVNKbWtIRVFYOTFVb3NHdU50a0pWU2QyUnQxNWtsS3pBY09nckxwa1FwTDhZMzFxWl9VUmlMaEh4NUlSTTYzZXEwYmFUSkFrOEJMbEVMaXhmVGJVTy1UeTlyaERxRTNEbHNTSFgzUzZEOEFvVWg4Z1RneGhBRnJodG9ONnRkQ3Jn0gGrAUFVX3lxTE9DazE5N3puTzVrU2hCUUJmYU9FY1RiNTA1Y2hiZG84QVU5TjZzTG9aaFhsY3lLVFZwNE9RX0IwTy1VRm9lbV95Y2NWX1U0RjlOaVl2ZXBveUNxNk95dFZnYzQyNF82MFhqSmItcXJQa09QODVWRWcwMVZ3cW45bWVYd1FqZlUwcDNzU0hwUkRCX0lNeEUtWW9VWHVtUkxvaHFTRmY3TUlaRjJjSQ?oc=5)].
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past global briefings</summary>
 
+- [2026-12-19](archive/2026-12-19.html)
 - [2026-12-18](archive/2026-12-18.html)
 - [2026-12-17](archive/2026-12-17.html)
 - [2026-12-16](archive/2026-12-16.html)
