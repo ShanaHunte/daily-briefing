@@ -33,72 +33,80 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g on" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Friday, December 25, 2026 · Last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Saturday, December 26, 2026 · Last 48 hours</p></header>
 
 <div class="lede" markdown="1">
 
-This briefing synthesizes critical developments in global infrastructure, trade, and security from December 23–25, 2026.
+This briefing synthesizes global developments from December 24–26, 2026, focusing on infrastructure vulnerability, maritime security, and escalating geopolitical friction.
+
+---
 
 </div>
 
 <section class="card" markdown="1">
 
 ### 1. Subsea Cables, Space Timing & Digital Chokepoints
-*   **Japan Intensifies Cable Security:** The Japanese government has proposed 34.3 billion yen ($225M) specifically for the protection of subsea cables, highlighting the increasing vulnerability of island-nation connectivity to gray-zone aggression. [2026-12-25] [Source](https://news.google.com/rss/articles/CBMib0FVX3lxTE13bU9xWXUzTlVQN201OThCWEZxTkNDaHdUak9IekVjVXU4dXNZa1E2NjhWd0xrX0VTSVRoSlhsNTBodGptT2Fma1VvYmFjYmhEZHRoeVlwS0N4SDFoY2xfTFR0QVNFbFc3eFJ2YW5nVQ?oc=5)
-*   **SpaceX Limits Starlink in Ukraine:** SpaceX confirmed it has restricted Starlink and Starshield speeds in Ukraine, citing "extensive unauthorized drone use" that violates service terms. This move creates a significant tactical hurdle for Ukrainian front-line operations reliant on low-earth orbit (LEO) data. [2026-12-23] [Source](https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html)
-*   **Latin American Digital Hubs:** Google has begun laying the "Alisios" cable to Panama, while the "Humboldt" cable (connecting Chile to Australia) has officially landed in Santo Domingo. These projects shift the digital gravity of the Southern Hemisphere away from traditional North American transit points. [2026-12-24] [Source](https://news.google.com/rss/articles/CBMitAFBVV95cUxNTk41WExvV29NVk45SFRzNGdHaTRIcFFxZWphZkJ0V2o2QWU2TkdMelhOWV9VUzhWOTc3NHF1MEVUMnNLQjRaMnJ3NWdjZ3dDLW92UlQ1WkIwVC1zcmN2aTlwU0hjdl8xQktETVBpci1YdTBxek1OWW9uLVF6aTlJRGVnQ0FsS1pzaWZuMy04QWJaVHFXc201WDl3aDBrNl9ldnhGMml6cTVLV1pqcmFiR2pYbU8?oc=5)
+The security of data transit is shifting from corporate oversight to direct state intervention as "digital chokepoints" become primary targets in the Iran conflict.
+*   **Hormuz Threat:** Analysts warn the Strait of Hormuz is now a "digital chokepoint," with the Iran war posing an existential threat to subsea cables that facilitate global financial data [2026-12-24, Source](https://news.google.com/rss/articles/CBMirwFBVV95cUxOaFRoVXBrbFNLTFFYa21tOXMxR180b0NWNDdBWkhKNEpBWjltdUNZR21jSlNoUzBsTW9NWEVCbHRnS2JZMnk0T1E0VDRBNndBN3Y0WWlKak1jQzl5MUthWWNGY3B6b0Nxc0dvWUEzVmVHLU5XSzdOSExEb1pKMlRlZzZEY19wWUpuZEpVREx1c25YWmdYRFRSLWliNVBtSjNfMkJQTlVPNGRKeVVVV0xN?oc=5).
+*   **National Hardening:** Japan has proposed 34.3 billion Yen for subsea cable protection [2026-12-25, Source](https://news.google.com/rss/articles/CBMib0FVX3lxTE13bU9xWXUzTlVQN201OThCWEZxTkNDaHdUak9IekVjVXU4dXNZa1E2NjhWd0xrX0VTSVRoSlhsNTBodGptT2Fma1VvYmFjYmhEZHRoeVlwS0N4SDFoY2xfTFR0QVNFbFc3eFJ2YW5nVQ?oc=5), while the FCC is seeking comment on mandatory security incident reporting for Team Telecom-exempt cables [2026-12-26, Source](https://news.google.com/rss/articles/CBMingFBVV95cUxQUXNrcWpNQW1BaTdjeXJRV05rcEVsQ19RUXJpcE40WWRNVVJ4WF9NOVI1S0x0U29QTVRESWdTSUN3VzVHaU9zVkRFNW9RTmR4VHdMNjYydndSUzZpYWllVDhyRzQ0aWEwV0tINmNMcXhxbC1FbGk1ZXdXUmNrM0s1TWJLdGZBNDl1WjYyaUMzSDBaNzV5QWU3YTg3d24zUQ?oc=5).
+*   **Space Infrastructure:** A "finicky" connector on the ISS disrupted a Christmas Eve spacewalk, highlighting the fragility of orbital maintenance [2026-12-24, Source](https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss).
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 2. Maritime War-Risk Insurance, Shipping & Red Sea / Hormuz
-*   **Strait of Hormuz Escalation:** Two tankers were attacked off the coast of Oman, with Iran claiming multiple vessels are ablaze in the Strait of Hormuz. UKMTO has issued high-level alerts as regional tensions threaten the primary artery for global LNG and oil. [2026-12-24] [Source](https://gcaptain.com/two-tankers-attacked-off-oman-ukmto-says/)
-*   **Insurance Crisis & Sovereignty:** In response to rising war-risk premiums and Houthi-driven blockades, India has begun building a "homegrown shield" for maritime insurance to decouple its trade from Western-dominated insurance pools. [2026-12-25] [Source](https://news.google.com/rss/articles/CBMikgFBVV95cUxPRE51WUhsZlpjNlVNeGg3dG1lU3JEOXoyeWxNaUxWaktpSWlCNEN2NDZ6NkxqTE5aWG5uZUc3THpwWldwUS0wRlI4ODZNVFpWRHE3WXZESFUzNEF5cFBmMHFDWGZMU1lvV01LT1k1Q3J1eld4b0tCWkJYdTkxTXU1V1dPZ2ZkQk4zTXdGcWNWWjhnQQ?oc=5)
-*   **US-Europe Energy Dependency:** A landmark report indicates the US plans $45 billion in LNG sales to Europe over the next 13 years, solidifying a long-term transatlantic energy corridor despite the aging and vulnerable tanker fleet currently transiting the Middle East. [2026-12-24] [Source](https://gcaptain.com/us-plans-45-billion-lng-sales-to-europe-over-13-years-report-says/)
+A "mine war" in the Strait of Hormuz is decoupling global shipping from traditional insurance frameworks, leading to massive surcharges.
+*   **Hormuz Escalation:** Iran reports oil tankers are ablaze in the Strait of Hormuz following sea mine collisions [2026-12-26, Source](https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss).
+*   **Cost & Insurance Impacts:** Maersk has imposed a $1,000 surcharge on every container transiting the Strait [2026-12-25, Source](https://news.google.com/rss/articles/CBMilwFBVV95cUxPU1JEUXZyVmo1Y0RycmtiYmhFMWlPVmpJM2pTV2p3NVZ4VmFacE5wRDk2SGp3d1RaLWloa3VwYVFqR2hVTmRFaGVOQVRHcnR0VGQwZFpOeTVyNUlDTEJTX1VTRlNMc3hBcVRObzlmamJHMzQyVldrUW4xMWdEX0tlQXBtN2NLaVJSMWx2U2NmS1RmME1Kbk80?oc=5). Major broker Marsh is meeting with US officials to discuss restoring trade under war conditions [2026-12-25, Source](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeHkxODZ1NXE5djdpVHpXTk1wN21Fa2RHQmxYOTVWaXFPZWhWbGhoYzNXc1BZeDBRX3lyWHJBWjFkMjlaT3ZMN29KcWQ4QVdyTXVhOVZEWmtyTExycFNoOUJNZDRwSXRUTUJzQ0oxMWdGb0VYS0lsbWoxeVFUc2RWeHN0azNRdmdCN2VNcU1ydk5QdVQwRzJlR0FuMms1UzMzOHhlQ3haWXRya3RkenBtam5OVXpYdGxqVXUw?oc=5).
+*   **Retaliation:** Iran has designated the Australian Navy as a terrorist organization in response to political friction [2026-12-26, Source](https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb).
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 3. Semiconductors, Critical Minerals & U.S.–China Tech Conflict
-*   **AI Chip Crackdown:** President Trump is set to sign a bill severely restricting China’s access to advanced US AI chips and computing power. China has retaliated by warning of "global economic chaos" and "supply chain collapse" if the bill is enacted. [2026-12-25] [Source](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno)
-*   **Rare Earth Strategy:** Japan has announced a $2.3 billion push to extract rare earths from a remote Pacific island to reduce reliance on Chinese processing. Simultaneously, China has fined Japanese firms for breaching its own gallium export controls. [2026-12-25] [Source](https://news.google.com/rss/articles/CBMitwFBVV95cUxPQXpPOHU2elpYampkZ1VjekNKMmk2QXpXU2tiaGhZZVN6SUZTOWpsTTVwQUh0dGFwU194WG9QTGN0bXdJMHRieldEYmZ1SkFZQnNhSHZ2Z1haS25jN2JlS0ltWU5WRVFuMHFHb05KWW1kT1E2MmxPUFNmdk9XN1hFYlhQUlY1cFFhemU1eVdzRjVMUTZtLXNDNGJTakd2M2JSeHpYblRIM05DZUhaNXZUTWJfeEE3Mlk?oc=5)
-*   **Trade Truce Extension:** Despite the tech conflict, the US and China agreed to extend their broader trade truce by six months, freezing new tariffs until July 2027 to provide a temporary "cooling off" period for general commerce. [2026-12-24] [Source](https://www.bbc.co.uk/news/articles/cwr55m6j35r9o)
+The "Chip War" has entered a critical phase where export controls are being met with threats of systemic economic destabilization.
+*   **Advanced Computing Ban:** President Trump is set to sign a bill curbing China's access to advanced US computing and AI chips [2026-12-25, Source](https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips). 
+*   **Retaliation Warnings:** Beijing has warned that this law will trigger "global economic chaos" [2026-12-25, Source](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss).
+*   **Sanctions Evasion:** Reports indicate Supermicro servers containing restricted Nvidia AI chips were smuggled into China, underscoring the difficulty of enforcing tech blockades [2026-12-25, Source](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM0Z2STIzdU9sRDQzYmxCREJWSGxnMkRzcUlSVGJOejdtc2JCZ21aNURQVm5PVFpHLU5iOTRRQzZVQ1BFZVRwN1JJdHp5M2d6UDl1a0lidjJVZFJNN2ctbXg0TFNDNS1TVm4yeHJWTXdycWdIMTJGSmd3T2pPdUZ5Ul9jQnk5RTRM?oc=5).
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 4. Electrical Grid Transformers, Fertilizer & Industrial Supply Chains
-*   **Agricultural Safety Net:** President Trump signed a new Farm Bill into law, shoring up the agricultural safety net and delaying planned SNAP cuts, which provides a buffer for US farmers facing volatile fertilizer markets. [2026-12-23] [Source](https://www.cnbc.com/2026/12/23/trump-farm-bill.html)
-*   **Russian Energy Resilience:** The Russian government claims new equipment installed at its oil refineries will boost domestic fuel supply, suggesting a mitigation of the impact of recent Ukrainian strikes on energy infrastructure. [2026-12-25] [Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5)
-*   **Potash Stability:** Market reports indicate that potash remains the most affordable major fertilizer, a rare silver lining for global food production chains currently stressed by maritime disruptions. [2026-12-24] [Source](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeEhaTnlVQzFtcUkwTGZUMC1Da3BYSUhxeWRYakNLVFY3cmd1NExRUmhUVUVmQ08yOFd1bUxYcnpuNGhjSk1WWDNlZ2pLOThXR2hIaWZIenptSVNubTV2S0hGalJ6clR0STRFWF8xYmtDNEpXcnhtOFJ2YUhDWmdOTlFkQ05ERXhBVkZPS25kZTc2ZDRCRmUyVllvTDkyVG52VS1WM3l4VQ?oc=5)
+Infrastructure in active war zones is failing as winter sets in, while US policy shifts toward industrial protectionism.
+*   **Grid Collapse in Kyiv:** Russian missile strikes following the end of the Christmas truce have left over 3,000 residential buildings without heat [2026-12-26, Source](https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends).
+*   **Offshoring Memo:** Trump signed a memorandum seeking ways to prevent the offshoring of white-collar jobs, signaling a broadening of trade protectionism [2026-12-24, Source](https://news.google.com/rss/articles/CBMisAFBVV95cUxOQmtPOWFFVmp6dGUwa2pkQUxwTk9iWkFKR1pkVjdlSXhZN056UG5IbmtJQ0pFZWQxdnI1SGU3TjNjU3Zfd094THBmLTVBVXQzZUF0LVp6aTBwQ1BWUnExNjhGT3BLRjNjUmluVWxNZUJsbzZEYWJwY3c3SFBlazk2cmtzbTdmU21Ocl9BZlFvLThrRU9JNEFraUJLOHIyel9NR1psRUI1V0hpZEFGd0tNZQ?oc=5).
+*   **Fuel Resilience:** The Russian government claims new equipment at oil plants will boost domestic fuel supply despite ongoing sanctions [2026-12-25, Source](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5).
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 5. Active Wars, Peace Negotiations & U.S. Policy Shifts
-*   **Fragile Ukraine Truce:** A 48-hour Christmas ceasefire in Ukraine is "broadly holding" despite thousands of minor reported violations. However, the Kremlin has explicitly resisted calls to extend the truce into the New Year. [2026-12-25] [Source](https://www.bbc.co.uk/news/articles/c6eww2r589vzo)
-*   **Finland/Russia Airspace Clash:** Finland likely shot down an armed Russian cruise missile that entered its airspace, marking a "serious and exceptional" escalation on NATO's eastern flank. [2026-12-25] [Source](https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile)
-*   **Sudan/Ethiopia Conflict:** The Sudanese army is clashing with RSF fighters who allegedly crossed the border from Ethiopia, threatening to expand the civil war into a regional Horn of Africa conflict. [2026-12-25] [Source](https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia)
-*   **U.S. Cuba Posture:** President Trump has signaled a potential military or diplomatic intervention in Cuba within the "next couple of weeks," describing the country as being in a "weakened state." [2026-12-25] [Source](https://news.google.com/rss/articles/CBMivgFBVV95cUxQWm9falNjamF0OGFPdTBoeHFxVUN3SzA4b1Z1d2VoTWY1VDl5MWdzcEZJSXZBeGwwU1o2cV96Q2xYdFBMRXp6dVBWYjFvbDRpUEYwZTNsWWVZT09vTXgzaGY1ZVBtMXNLMzhFdm9IcThnc1FacWhER0ZDRGpIVmVmVzZVS1N6SUtEczI3aGVRSkZ0Yzg0U01BU0JsZVF6d1FQbmNwVDVpSDlJcDdxOUZST1NMbnFuaDI0MGZKbXpn?oc=5)
+Traditional battlefronts in Ukraine are expanding to the Baltic, while a new potential theater opens in the Caribbean.
+*   **Ukraine/Finland:** The 24-hour Christmas truce has ended with massive Russian strikes across Ukraine [2026-12-26, Source](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss). Finland shot down a suspected Russian cruise missile and reported new airspace violations, prompting NATO to bolster Baltic defenses [2026-12-25, Source](https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland).
+*   **Cuba Intervention:** Tensions between the US and Cuba have spiked; a US warship was spotted off the Cuban coast as Trump weighs military action within "the next couple of weeks" [2026-12-26, Source](https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss).
+*   **Sudan-Ethiopia Border:** Rival armies have clashed near the Ethiopian border in what is being described as a "declaration of war" [2026-12-26, Source](https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss).
 
 </section>
 
 <section class="card" markdown="1">
 
-### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness
-*   **Amazon Water Crisis:** Researchers report that Amazonian lakes are drying rapidly due to an El Niño-fueled drought, threatening local food security and biodiversity in Brazil. [2026-12-24] [Source](https://www.reuters.com/business/environment/brazil-amazon-lakes-are-drying-amid-el-nino-fueled-drought-researchers-say-2026-12-24/)
-*   **UK Healthcare Strain:** Nearly 100,000 cancer patients in England are facing critical treatment delays as hospital trusts miss key targets, highlighting a systemic resilience failure in a major Western economy. [2026-12-25] [Source](https://www.theguardian.com/society/2026/dec/25/hospitals-england-missing-key-cancer-target)
-*   **AI Disinformation Warning:** Analysts warn that 2026 was the "year of deception," with AI fakes (including a viral fake Bill Gates article) significantly eroding public trust during holiday periods. [2026-12-23] [Source](https://news.google.com/rss/articles/CBMiWEFVX3lxTE03VmZ0VF9WTmNYXzlvU1JEZmYxX21IWlFPUWY5UzRDTDNyZXZzaktpRWpzaDh6Xy1GSkJONDNMS04xSU5jbnd2NDVmSlJnd2Y2ZDh2TkZsOFc?oc=5)
+### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness/Survival Trends
+The cumulative effect of climate volatility and infectious disease is beginning to overwhelm regional resilience.
+*   **Ebola Outbreak:** The Ebola death toll in the DR Congo has surpassed 7,000, as violence hinders the medical response [2026-12-26, Source](https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss).
+*   **Water Crises:** Residents of Hassan, India, face severe drinking water shortages despite major infrastructure projects [2026-12-25, Source](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVmo3cWlGT3FZNk9BQmVZSi15MzhSMy1QMWR4SUN2Q25Tcm5iZ0N0aXhGYWNwX0x5U2xpcHFyWC1FUjNFVlh1VHdfNlQtdEtTSE0yMDJrNXJucWpxTHAwdkQweHZuRHhVY29qM0hGb0VGVWdlNzgzQnl6WXc0NWxuWnJtbXVzajdrMV9vNUtxZ29QU3diN2RUY3d0T3ltVE5jQW55cVgzWGdhcHJFMGQtajl3TGhkOUZvM1lDVXJtYWZ1TmtJTjlLUF81cURzYjA4REdnY1pmeUNRZXR2cHfSAeMBQVVfeXFMTnBESWxmWXI5VzRadnpOc21CbG4zcjJYR0I4TVNQekVXVnRoT2VXY0R6dEpkVW1mSE1fTmhwTWZaLTF6TENnZlhaMzhLQTFqSVZLWjBKTzV5NWVmS0Ewbk5xc3dlLXpWY3NsRV93dlZsbTRyUjVzM3dtTDJzWTA1VHlqcmJzdkx3YzNJbk5rY0tzZnc5S1M2WUx0Smlocm9MZmdmSFhVUlBhejFnRTRwcGthWU9RVmdLZ0ltMTJpRGx1bF9LMzlocml4UXNMQkM2V0VLUTNzem1lRkcwNjdTU2pLMU0?oc=5).
+*   **Agriculture Risk:** US wildlife and agricultural officials warn of worsening drought conditions that threaten domestic food stability [2026-12-25, Source](https://news.google.com/rss/articles/CBMinAFBVV95cUxQbU5uWFE2alliSG4ycGdMOE5YUlNYRndxelBzbG52UlRJNm1HelNkbGNHSW5RTXR1MTBuVWEza0RNMklNazRhbjNadVJjY1VibmUxS29adndiTWZPWlRwYmEySnlmMnphWm12bUZzLThtellZcmhac2NiN1ZteURJU3lDaGhXaFZXSzlkZjdjeS1pZlhDTTRWajhIS0jSAaIBQVVfeXFMUDg0VFZkaTd2d2trTzF1cjFuRlNSVTJtUFd6a3Q1WFVUNnc1QkFFeUxVX3N5YjlQeUZPSmtaVnBTeXFCbWoyYnV0SW5XbldNWDU2OW0yVHR4d19yLWdBVllrMWpKcmFRRnlMZlFNVWMyN091bnRqVjZhQTg2MFR3X0tJbFlMM25JaDY0c3hQS2VjLUV5dURfN1F4bk5aU3JtZ25R?oc=5).
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past global briefings</summary>
 
+- [2026-12-26](archive/2026-12-26.html)
 - [2026-12-25](archive/2026-12-25.html)
 - [2026-12-24](archive/2026-12-24.html)
 - [2026-12-23](archive/2026-12-23.html)
