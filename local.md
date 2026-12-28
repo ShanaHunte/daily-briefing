@@ -37,17 +37,15 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l on" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Raleigh &amp; NC Household Costs</h1><p class="date">Sunday, December 27, 2026 · Updated Sun Dec 27, 2026 12:54 PM ET · news from the last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Raleigh &amp; NC Household Costs</h1><p class="date">Monday, December 28, 2026 · Updated Mon Dec 28, 2026 5:05 PM ET · news from the last 48 hours</p></header>
 
 <section class="card" markdown="1">
 
 ### Local alerts and emergency notices
 
-Checked Sun Dec 27, 2026 12:49 PM ET.
+Checked Mon Dec 28, 2026 5:01 PM ET.
 
-- **Flood Watch**, Wake County (Raleigh): Flood Watch issued December 27 at 12:49PM EST until December 28 at 7:00AM EST by NWS Raleigh NC (until Mon Dec 28 7:00 AM ET). [National Weather Service](https://www.weather.gov/rah/)
-- **Wind Advisory**, Wake County (Raleigh): Wind Advisory issued December 27 at 12:28PM EST until December 28 at 6:00PM EST by NWS Raleigh NC (until Mon Dec 28 6:00 PM ET). [National Weather Service](https://www.weather.gov/rah/)
-- **Flood Watch**, Durham County (Durham): Flood Watch issued December 27 at 12:49PM EST until December 28 at 7:00AM EST by NWS Raleigh NC (until Mon Dec 28 7:00 AM ET). [National Weather Service](https://www.weather.gov/rah/)
+- No active National Weather Service alerts for Wake or Durham County right now.
 
 **Other emergency channels:** Wake County residents can sign up for AlertWake through [wake.gov](https://www.wake.gov/); Durham County has Alert Durham through [dconc.gov](https://www.dconc.gov/). Check the county site for current sign-up links.
 
@@ -57,16 +55,18 @@ Checked Sun Dec 27, 2026 12:49 PM ET.
 
 ### Local news highlights
 
-* **Severe weather**, A flood watch is in effect for central North Carolina through Monday morning due to heavy rain and potential travel delays. 2026-12-26. [CBS 17](https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWRsVGFzRkJMbHlmMm8zd3BzVV9MdjllLTdJd2VORHl4Z1liS0VJQ3M3a1UtVjJpSXp2SzVXZ2dtdTBwOVlIU3gtTENYUGdmVXRpWV91QTJneVdFd0RVRS1UVTZlWXZ6WlZ3SVBLeENhdm1BalBLVXdQNEx1M2ZCSWVPbGJSX3NNMXg1cURWNlJDV3NEN25KZG9CUUxITW1pc0Y1NVN2RkM5VWUxbXBOaXltTTBWZ1Fad2dPOVdB0gHDAUFVX3lxTE80V1JEUWhuSHZZaFctTlpqa0lYcnY1M3FPM2NHcWRaM2duWnpmeU00eE5lMnBtOWRReWZrTkRUMWJfZGVrR0g1TnhkSnNKOGItejN6RDNTLV8xYWZLcDg0R0ZJTXpMZGJBeGZDOThiTmJaT0o5LVNGYnFCVTZUbHlwWWlBcmp4Zk82ZVo3VU5jcjlrd1ZscjdSRmwzVGtZQi1JQkZvN0NMTWpPMHQ1dkxKMlJNVk5GaF9PT1FqN0hNNUhvcw?oc=5)
-* **Downtown Raleigh crash**, Three people were hospitalized following a vehicle collision involving a Raleigh police cruiser on Edenton Street. 2026-12-27. [CBS 17](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzhzVjI1RXJYcmFMWENQN19kLU1qQm1KVnJjR01qSnR3NnFKZnhqVjIzRnJwZFRqQmlOX1N0bzdMdGxpYk1BNjdTNkltcXcyTkxzZzdWU3RCQ2s3SlFpWHZQQ2w0RXVkQlE1b1JtenNXRjhOaE13NFdidEF1UGEyQzFQU2JqUy1GQVU4Qk5aejlPMTk5clZ2dlotYklVVUtFUkFhdUROcXdaLW1jZFpFUlFEdlpWNl9qbE5sa2MtaE5ZVHUtc0lmcXJGRjdmUWFoaXctenln0gHbAUFVX3lxTE9EMmZpbnJRWHp1ZTczeGdBSkRQbGs3VGhyNzVlbzNEVDlZYXdTN281V0NkNGtZMHBHdTBsdzdPNjh3Z2t5a1l2SG5tQVgwZG9QR3NIOGFMdW9YN2VPb25JOFpLWFJhbmpvWjlrUUtfV0UyTmxNTVlWMDFNdlBJUkxVckIwa3lxU1ZQbVM1d29tTndUeXJkSUlXbEVuUGhwNTNxdnhZQ1RkWk43VGozYm9EcEpsZGFyaFo0dDhDRVc2OS00RXJtSEdJOGliTlFlLTNfZzJPN0lBV1FpWQ?oc=5)
-* **Vehicle rescue**, First responders rescued two people from a car that was found wedged eight feet up a tree following a crash. 2026-12-27. [WRAL](https://news.google.com/rss/articles/CBMinAFBVV95cUxPR2tNakZVWlN2RmhZbjY1MVBwYURGYnd6Rm9aQXNzRU5wcGNqS3ZwRE8yNEQxY2t3QjZpcFgwQW9yaDFsZWZPUHdRdHpUUWN2elBub2Q5c2l0MmdnUWJZNFVZODZrN2VpZHNWVFh4bnV5Smt0em1sbDNOUHBIV3V2Z0ZxVUR5dG82ZmJpODFkZFJaWGdSeHFwZmtETUQ?oc=5)
-* **Durham apartment fire**, A fire damaged one apartment unit and caused smoke and water damage to two others on Saturday. 2026-12-26. [ABC11 News](https://news.google.com/rss/articles/CBMikAFBVV95cUxQdHFRSk52aVhCNGwyWDJQVG14bTBqckY5TGcxcllnZzVtY0xVXzBFMWFQdC12OW1sSXNfc29SXzZxNkZPdkVPLXhocjRLU01GUjhhWkpiU1RfdzJYQVhvbXRaM2ZqaTJzZEt1eng1Smh5Z29LVHFEQ0VBdU12Z2Yyby1ESUI0TkFzakVJMUhBNTE?oc=5)
-* **Durham church fire**, An electrical accident destroyed Covenant Presbyterian Church, and officials noted that hydrant issues impacted the firefighting response. 2026-12-26. [CBS 17](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSWZfbzNTbGducGF5OXZrM3diX2tSTEJsekwxajZxM2hYal9QQmVWUkpwV2o0R3Y2dHZPU1FWbUVpaDliRmV1bnhUaDJCQ3pCOTVhdFlIRlZ4VWpTZXRERmVGbW95WW1DeEdVTDFibnVfdU1KSWI4bGMteGdib01XdTlBYVZXMk4ybzlxeTFvM25ZWmZzRmQ3RFNrcGpDTWprYWhlRFBoeEstaGxIWkRVV0VpYWl5TTBTUnNpMUpQVUJzMUozY0VIS0VtV2M4cjRVcE1qN1NPQdIB3AFBVV95cUxPX2I4VmZfMWxFODRnWWtGVG5FbzBvVUdZNWZDTE1PTGhYbGlsc3RfMFBYZ3hGaGNNc09lU3NUbl8wWmZFZE1obTBQN2l0S3dWdlhqQlFZdHhOUldqT0M1OHBIY3UyWWtmMjhDQ1lWclpESEVUYTJNQ0RGRDJUdXE1VzJkaDBaWUlaVW5uUC1MNUY2S0w5MFItMnlQNlF0VzNzRjZ2dzhyRTRwQm9SRWtoMUlRN09VLVh1c25kdkxkRWxOUmhqNEU3N05oOS1BQ3hjVXd5MzJUeGhBaEp6?oc=5)
-* **Raleigh wastewater spill**, Heavy rainfall led to a spill of 18,600 gallons of untreated wastewater in Raleigh on Christmas Day. 2026-12-25. [CBS 17](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVkJHZHdTUVY5RDd1VzI2NUJwUWlTYXVsNFpLdkhEWDdOTE9ubTNwQmxsbzQ2Xy1SUkhKTWh0elU3Y2Y1OE5fWkloc2tZbnRld0J4dTdNSnpJVEFQd3c0MGxsX3dwM1dCZ2dsVnIyNnRQcEZmV2NEd0s3dldwWktaTmN3SXAzX1cyUnQwNWNNX29qeC0ta1FFRUYyU3M1Y19EYl9fb28yanNZZEZRVHFpUVViMEgzTkVOWncyS2VGbFlUbjQ2N2fSAcsBQVVfeXFMTk9vc1Z4aU84QWJneEY4WERIV0hKWHFQYm9seUhFYzhWOTZBY21CU0FKUkMtcVczbzlzQUFPOFRlTWdESENLRDhTQUFPOFRlTWdESENLRDhUN0dzY2FjY0dDTks1a1h0aklEdzdERkU2WUV3elpnck9RWGFoT0VvdWdETWNJNkJWOGJ1cVA3LU9DYkdFM0sxazZiRXo3OUtpdzlqUnJpMkxZVGh4aWRrMkw4ZWRnS2tnRl9NLVlvOFpLMURGVlg1ZW04OUl1bEhNMi1hdF9qN0FEc2s?oc=5)
-* **January events**, A list of upcoming community events in the Triangle for January 2027 has been published. 2026-12-26. [WRAL](https://news.google.com/rss/articles/CBMikgFBVV95cUxOSFprOWtramtLbW9FZ3dTMEN1eWYwVFhnb01RN0gwMDI4Z3RuOThQclM1a0xsVEZ6Z0k1LWlxX0VwWi1ETjRUcXRmUnRXamJMRHJHRmN0bi1sRTYwNnVGbVl6NjlqYkl3T19LX1pFcGdtOU5sbTc3dnNfejFsRndKWVhXY293LXVhWGc0V3Z2ZFNNQQ?oc=5)
-* **New Year's Eve**, First Night Raleigh will celebrate the start of 2027 with live music and its traditional acorn drops. 2026-12-25. [ABC11 News](https://news.google.com/rss/articles/CBMivAFBVV95cUxOM2s2MnhRdTJhaVFzbTJwLWNSWGJMZjFRMEdoUVF5aGM1LUJoRUZXLTczR1Y4R3Q3aDhjUkd6OVdVUmlValZLQkN1R1d6a3l3bE9pWW81c2xIWmJpd3I2cEhWRWtqXy05cEJKLTZmYTF0SERYczdESHRvX3c5Z3puYmNIWDdUQ3h6RXVuRS1ib0FoYlFEa3BXd1dSaks3VGoyd0VSRXRLTFhONVQ1R25rUnpqMVdHSlFzd2U3TQ?oc=5)
-* **Road rage shooting**, A woman was grazed by a bullet during a road rage incident in Raleigh on Christmas night. 2026-12-25. [WRAL](https://news.google.com/rss/articles/CBMijgFBVV95cUxORmZIYVJCRnB2ZVdsci1mc2diZmVLSXo5RENWXzNvM0Y2SnB2VEx1cnc0ODlCYVRuWVBrR3BseG9ET0xhTU4zT3FoVG9WS1hrNnlkN1ZmRmRBTFQtc1ROTmFldzd4SG04RGZmNUNtdVlkaEV0NDRtenhGakJLMDhySmxJZVJYdHI5Sk55WTRn?oc=5)
-* **Raleigh power outage**, Nearly 400 Raleigh residents lost power on Christmas morning due to equipment failures and downed lines. 2026-12-25. [WRAL](https://news.google.com/rss/articles/CBMiywFBVV95cUxQRWJ6RVJXVmtiVE8wYTJ0Y0FQVnl3bzBZcFdOMWRLRXBTSmFLZzJnNkJ5OTZMWVJBUjFFdUFnMHFNOUVlR1VUaHJHV3FSRmpZRkFPRzY3bmw3Ykt1ZnpDUG95Q0REOHZWZktpbUFpQ2JjYVZka3duSTE2M0xBWnVpdDBZS0xuZnJETENkVjlWVlFSdmRRdW5HRXpYanVpbXJSRWZlQ2RvOWhHWVFWS0xxR2lMcjM5UGc4OWdfWmpiT2Y2RnVOSTZ1M3ptcw?oc=5)
+- **Wind advisories**, The National Weather Service has issued wind advisories for Wake and Durham counties with gusts expected to reach up to 50 mph, 2026-12-28, [CBS 17](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbi1qWlByel9ydGJVVmE0ek0xcHBCbzdiSjB4TFR1aTRGV2pLVlZzY3Nzeno3d1FPVjA1eVNMeGNBZXpkMnRvTnNWQ3BPNzBhMG5rX1hIMVpoLURTLWNqTlpkdzJReDA0VEd4ZjdEUV9RM3NERHF1dVgtUzI5T055TS10UjBFNUpsM2VlLWVhd1NTYzhSajFXVDQ4Y0R5THpHb3fSAacBQVVfeXFMTUxVR3k4OXkxYUd1eURCTXJoRldoMTZGdFRLRFQzdFJnZTRkMXFvMjVEX2ZzdThrUFdLdU5DMUtMa1VFY2R4cEVuYkNRamh0VXdfRUZpUFZfVDkxclEwLVFPOWtnR0c1N2h4bF8wbEVmaXpQeFkyREg3YlNHSFVkdEg5cElKRWRtUkVVbUVQUVpfb21TZ0VDcHNmb0F6dFV0cTZqT1JTUEE?oc=5)
+- **Flight disruptions**, Over 15,000 flight delays have been reported nationwide due to storms, causing significant disruptions at Raleigh-Durham International Airport, 2026-12-28, [CBS 17](https://news.google.com/rss/articles/CBMivgFBVV95cUxPNHlBZktpRm9ydTk3Y3o0bmZuajlZUUVxRTM1NkphNFhJTThyT1h0OUF2Qk9Xc0J3bG1MUmhqdi1pVEFHTW80SmtYQ0dQeERiZkl0NzdtUmVZdGhiQUxmZkFUVjQ2SzJrZXdnQmRTS093Y21MR3d6Mk1URHdVRjkyeWpkUWpXaV9wMjlVdG5Rdy14NGZwMldKLTlNVVpOOGhZMVdPWEczYXdSUkNXVThqM3lDR0RLY1NpMkR5ZjZn0gHDAUFVX3lxTE5kZW13RUJWNmlmVnFYUkRhRkRrMUoxVTZubXFLWXpmWUQ4YlJqam9IblpzbG5IV0d6cGI4Qm8zZkVrdExZR1k0SGhNd1pKdmQtV0Jra1dzYWlYOVZJODFNcGZOTzQ5dGpjeGRUN1BVVUo1Z2xJemNrYlZNbXVvaWRwdmVnUGFpUFZRQTVZZFI2RldJQTBYMUJkaUkyMkFiWUlEWkFuV3JVV2ZNTjJOUnpTZlp2MVdKZWQzaUUyYXJza0gxSQ?oc=5)
+- **Flood watch**, A heavy rain and strong wind flood watch is in effect for the Triangle, threatening the Monday morning commute, 2026-12-26, [Raleigh News & Observer](https://news.google.com/rss/articles/CBMid0FVX3lxTE85ZG9yVXRoRVU0eHVJLVJ3c2I3bDZ0TnZkUzlLV1RPNTVGYklPZlk3YjM5a1h6R09LY0I4Wk1URDM4c0FhU0VJUXpTV3FYNXZnTERBOEowd25FMXVVODhYeDFkMkJPX0x6T2tqU2V0WDQwbExuR3Nv0gF3QVVfeXFMT0NSdnIzc3p6UjNoX2hraklkbjlPOTNCVVFLZ0l5b1poMFVCam5vWm50RFg1aE00dWtSLWpDNlVEaHRwNXgtamlRQlhBYVJQeEFQb0t1RFRKUnlnRndpSUVnNWZ2aHNjZjlWaTFWN3ctRFZnakFmcUk?oc=5)
+- **Gas prices**, The average price for a gallon of gasoline in Raleigh has decreased slightly to $3.21, 2026-12-28, [CBS 17](https://news.google.com/rss/articles/CBMisAFBVV95cUxQU29LQUNWODUtMVdiNm1CaGpTYWtyYlZ2SVpBNHhFSUNnSWV1N2NfMHNTb3hEV3JicTVlRU1oRzkzQXBBcE1IakxHb0JBRTItcjZ2aG5xektGWHF1UDl1b2d2bHh0QWM1VUNvd1BVUElqbTh6MnFuRmtfM1g5ZHNZMmZOdVAxSXVMajlwOVdCT0NzdlFpTmtJS0tERHVwNEpwSWtuRnNycGZtY05jM19zb9IBtgFBVV95cUxNdHp0ajRNNTdfdEdfMGQza2dQSGlKRlh3dWJtRzRMN0R1bHgwM2taeWl6X3BMaV9kMERIaVNQd2h0bDROcWc4WWR2N05Hc2hocVNpQjlDMFhwYmhYQml5RGtJOUExUng1RFBfUGVtUHFEcWtpVDFWM2ZkVWpmbFA2QmlVYVNwSW5raE4wSnBlZDJCZ2JYLUlpSjRuS3lEVHNfbWFmQ00yQXBWN2wydmZMMVVfWl84QQ?oc=5)
+- **Downtown crash**, Three people were taken to the hospital following a vehicle crash in downtown Raleigh involving a police officer, 2026-12-27, [CBS 17](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNSzhzVjI1RXJYcmFMWENQN19kLU1qQm1KVnJjR01qSnR3NnFKZnhqVjIzRnJwZFRqQmlOX1N0bzdMdGxpYk1BNjdTNkltcXcyTkxzZzdWU3RCQ2s3SlFpWHZQQ2w0RXVkQlE1b1JtenNXRjhOaE13NFdidEF1UGEyQzFQU2JqUy1GQVU4Qk5aejlPMTk5clZ2dlotYklVVUtFUkFhdUROcXdaLW1jZFpFUlFEdlpWNl9qbE5sa2MtaE5ZVHUtc0lmcXJGRjdmUWFoaXctenln0gHbAUFVX3lxTE9EMmZpbnJRWHp1ZTczeGdBSkRQbGs3VGhyNzVlbzNEVDlZYXdTN281V0NkNGtZMHBHdTBsdzdPNjh3Z2t5a1l2SG5tQVgwZG9QR3NIOGFMdW9YN2VPb25JOFpLWFJhbmpvWjlrUUtfV0UyTmxNTVlWMDFNdlBJUkxVckIwa3lxU1ZQbVM1d29tTndUeXJkSUlXbEVuUGhwNTNxdnhZQ1RkWk43VGozYm9EcEpsZGFyaFo0dDhDRVc2OS00RXJtSEdJOGliTlFlLTNfZzJPN0lBV1FpWQ?oc=5)
+- **Apartment fire**, A weekend fire in Durham destroyed multiple apartments and left tenants searching for new homes, 2026-12-27, [CBS 17](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGpCTXhTTF90ZlRYUHgxQnJreW4tWHNyTUZyWUlKRVNQdE5UWTBJLWJpRXpyN0hEMzNfU1l5Qmx0eUhVV2dtYVBtWFFDU2ZQbm9acV9aUnZGMEwtSU90ak9pWWFBdHFJY1pSUnQzRTkzOE1DMkhROFJxY1hqVXZUeEpTRUhoTUJN?oc=5)
+- **Church fire cause**, Investigators ruled an electrical accident as the cause of the fire that destroyed the sanctuary of Covenant Presbyterian Church in Durham, 2026-12-26, [ABC11 News](https://news.google.com/rss/articles/CBMib0FVX3lxTE1lbjJ0OU5ndmM5S1dRdFZ3Q1JrYTVxXzN0Z0pnRUw5cVVIZDBxQWRlNng0ZjJFbmNKbXpsdXV5cExSR2x3dmR4amxuNk5KMkFNQWVzcjdwdUxoZ1hVZFRkUFFJVV9aMjc1UGd4UDVrNA?oc=5)
+- **Mental health conference**, Raleigh will host the 4th annual Black Mental Health Conference to provide community support and resources, 2026-12-28, [CBS 17](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQ19mcHpCZWwwcWMxQUJ3bTR2bXhiNXJBUE56ekgwcmRzTEo5eVIwT3o5SFVFVnpnYlA4UzVTdlliZXZ4X2V1Q3VCaEl0M2ZrMERrZ3hveElvWHJnRDYwbjhMamdwbHdkZjlGamcxLTBZanUzMmdIdl9MYy1QMmhCc1NsTS1GVDhGTmNqZklwTDBhYUVaR3pSb01Ob2lDdVhaS2ZVc0YyV2F4cmNfa2FxU1pOelE0UjBKaEJTZUNHYmFxeWNZbEhyZtIBzgFBVV95cUxNeXRYNU5yT3J6RXhNak0tNkNBLVVOZ1lMRUk3dTJVQXdDNFhZWUNpV1VVY0hzVW5ubVpWS05qWHViS1JYVU1RWGl1Mzd3QXhzVkFycjJSeGY5ZHQ3aksyLTNHaXkyN0E0djE3RjBSSDB3Tmh1Vm54bDUzQnF0R2FTUGhNb3h2QnNMVzRicG94dEpXZzZFTGFkR2NSSEJkMS1WZVFWTzd1cUtuYnZUVHFReGNMVmZHMUFHREpuWjh5eUZNUGxuaFU5MjBGVXh6dw?oc=5)
+- **Child abuse case**, A Durham mother faces new child abuse charges in an abortion pill case after her previous charges were dropped, 2026-12-28, [CBS 17](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQVo0VnBlbjZpMzlmcUdsc00xRl92TTY4ZkFHMWZfenNyamlQaUd6ZzZRWmUzSVpDT1FrMWpnM0VvOVQ5Nld4Mk9uZXlxQTVrS09pa0pXX0xoTEF4ZUh1SGRsOHlJaVE5eWV0UFc3aG5aM1RrU0V4Q1NqeEF3aG1RTG1FOTNINWwyTkpEOXEzOFJiT1BUcFc2UGhYYTN2dHZxR2lCb0ttdXpvT3JnRWo5TDdzV0JSbDNta1hzaDJDMGFhSWJIVzNpVlFyZ00wWlZmWkVJMmtmTksza0E5N0lNRC1aM3VwNDjSAewBQVVfeXFMTlhuQzNrQlByWHJwa1lpaFlPVDFqRzlLM3o2aEctb3BJMWlvYzJRTF94STNaZXdSZExQSmdRNHV1Nk1NYkFpTFZGU3FBRHdTZDItMURLTUEzNG1sN250dkxhX1dUZUlVbmpUeElvWWFvb081QXlpWUNrajNXUlEzMWtKdkx0T1V4c2s5OERRQ0Eyemdmc2Ric0tuSHJjWmh6UG9Pa3NaRkUtYlBfcVYwRzZTMmw4aXFDWnhDY3hYNHlSWXI2WVZkYzNNTWhUaGN6VDh0MlFYQUJzQlk0cmVrbWhpOHFBN0dFMlV5Y08?oc=5)
+- **Restaurant lawsuit**, A former cook is suing a Chapel Hill restaurant following allegations of racism and retaliation in the workplace, 2026-12-28, [Raleigh News & Observer](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWUtcWpyeU5aYlV2VHBTb0hKOEJTeUZFVlZiVWhYelJzOEdYT0RFczlzZHF0a2NtVWJkeDZIZ2NBY3J1Uml3Z3RSZDNnc0l1b0laWWoxRmdRNGpROVBsSjBIcWx0TXdORXRTcUw3Qkp1TzNfZ3ZIempWWEFmcm4zRWt3cElpS1ZITTBUa9IBjAFBVV95cUxQdHFfcGNWOElmalZKTnY0T091UTlVRHMzUVVUaXprSlpCSllJNnZudEM0T3hiMGU0UzhSd2xvNk1ha3FHZElRM013di1CeTJlYmJrS0QzZGw2N0hDZVh1aVJRU2F6Wmd6MVh6NkZGSW0yX0ZCSm1yRTYxXzJmaExBcGRDbnMyd1BsaUhWRg?oc=5)
+- **Ski resort death**, A child has died following an incident at a ski resort in the North Carolina mountains, 2026-12-27, [CBS 17](https://news.google.com/rss/articles/CBMitgFBVV95cUxPTWIwRWhfVG9fV01QS1FxMDhsUEEzeEpPYnByTWk0anJadVk0X0t4SnR3cWNobVF3YlF3d0JNYVdGMUp6c0ZXRnVfQm5pcGFHcWVQZF9xWFc3T3JFZUI1blRQdFVEMGlYTVRIOVg0cXVrbGlhU201LUFjeTM1N1Jkc3J0dHYzWmNSaFpRY3F6cG9yRE1FRjJlaVBwU1pvX1ZYRkdCYUpGaWtYNW1NeldLdW55NWlBZ9IBuwFBVV95cUxOY2lHdHNhTGZ4cW9yR2w4Yld4OHVuWGdKbzdFWjJYbGlFdEhxd0g0Ry16SWZMdjFnREN0YjRUQmZKQzhIUlp2NVpVQ1p0a1FrQlVwMXR6cU9mOGEwTjcwYmtKUFpxcDNLMzhlYVdLNXVFbkVmMHR1NndHREk0dU5JeXBGaW9pT0hpN3AtS2VpVGRGSGRUX3NZRFVqV1RscldURzdoNmlrcE9KNTdSUEladWlhY2tUdGhRdkdF?oc=5)
+- **Hit-and-run bond**, Bond was increased to $200,000 for a Fayetteville driver charged with a DWI hit-and-run that killed a skateboarder, 2026-12-27, [CBS 17](https://news.google.com/rss/articles/CBMi_gFBVV95cUxONF9yQUp5SlBwSEMxUjl3dERQUTdSMUZwOU9BUS0zeFdiRGVUalo2bnQ0TU5SSk5kb0NHS25BNEYzd0pDOUZqN2hwNnVCRE9HSlpxNTFtcVplNnhXS0tmd0VnOXpmbzk0U1VVTlFYM3huRmFwRXcwbHlfajhTNUtyT0pkNzFaYXpqU3o4blNoaWxzamxlTXRuV0QxNldQazhLcjZ2VGZyb3NGMTh0eVQ3b09nMHBqQjNiRjVqZGViVnRtc3oxUzNhUm9iQjJ0d2pCU1pyQWs2RnZOdER4UzBfbzNHQVpCa3I2NHptVkExNzhEMVVvQkxLYkxUQy03UdIBgwJBVV95cUxONkNtb1ZZXzQtdUlQQkFrQlU2S01EMmZicmZtS0VNZm1XbHVuLXJJNjF4WWt2b0tEcm9POGtEWURzQUZwWklZako4cDVlTWQ4V2E4aEU5TlNLY0ZjV1hOMDBwMVdQekJxaDZQYWdkMFpKcE1ZU0doMFBSZXpOZHgtakRBU1o5RXdEU2Z0anJVX2lXMy1SRWRrVlZ6d3lZQ0dYMXlHYkVMRkt3Snl1U0NuZVo4NGZFMkxwTFhSUWJSVndJQmR3Rzg2bVBUQ2hVUUYzMmhjLTZxcVg4MUNuc3lqSEttOVVkX2k2U2p1WGpORU5pdmlOTnFOenA4VU5LWVRNQ2NF?oc=5)
 
 </section>
 
@@ -74,7 +74,7 @@ Checked Sun Dec 27, 2026 12:49 PM ET.
 
 ### Housing market: typical home values
 
-Checked Sun Dec 27, 2026 12:50 PM ET.
+Checked Mon Dec 28, 2026 5:02 PM ET.
 
 | Area | Typical home value | vs. 1 year ago |
 | --- | ---: | ---: |
@@ -144,7 +144,7 @@ This section could not be retrieved this run (RuntimeError). It will retry on th
 
 ### Groceries: average prices and this week's best staples
 
-Checked Sun Dec 27, 2026 12:52 PM ET.
+Checked Mon Dec 28, 2026 5:03 PM ET.
 
 **Average prices (national, monthly).** The Bureau of Labor Statistics does not publish Raleigh or Durham prices for these items, so this is the U.S. city average, updated once a month.
 
@@ -184,64 +184,67 @@ This section could not be retrieved this run (RuntimeError). It will retry on th
 
 ### Cost of living watch: utilities, benefits, financial aid
 
-As a North Carolina public policy and household cost analyst, I have synthesized the latest utility developments and state policy updates for Raleigh and Wake County residents.
+As a public policy and cost-of-living analyst for the North Carolina region, I have synthesized the following actionable updates based on recent utility developments and current state/county program deadlines.
 
 </section>
 
 <section class="card" markdown="1">
 
-### 1. NC Electric Rates, Duke Energy & Utility Bill Relief
-**Update:** Recent regulatory approvals for Duke Energy’s multi-year rate plans have solidified. While headlines focus on investor optimism, the practical impact for Raleigh residents is a confirmed increase in monthly transmission and distribution costs.
-*   **Actionable Update:** The North Carolina Utilities Commission (NCUC) has moved forward with rate structures that allow Duke Energy to recover costs for grid modernization. For the average residential customer, this translates to incremental bill increases over the next three years. [Source (2026-12-25)](https://news.google.com/rss/articles/CBMijgFBVV95cUxPZHJxd3NZZFNybW1qYkFwaFlIcmJnM21GVGNQSzdpbW4yc25aOEVEMXNRTzdwcVRObDBEdFZFX2dzV0l5bGtHTjQ4ejc1Sm03Z05SQ2ZjSkpSNnFLbjJGVnpBSnQzaERGd2RuQ3hnbFczelFpZnJnQjF4WkhSTDZWR3FPNG9nR1kzbjJLMTVn?oc=5) | [Source (2026-12-26)](https://news.google.com/rss/articles/CBMixwFBVV95cUxOTHhOZk81RWdxNWtzRmRPY05fYkE4VmxlNlFlUV9SNk5SajNicEFfYWJEdUgwT1M2VnYzaWxqYnRqc3JibDFvRklTVk1fbkcyZm96SEMyMkFfN0NTLTF3dXdVaDg3d0JDYkxXN0VvY2UxUXNOUFd0NTZ4R1hJbjdESE9fcW1ubmd4Wmp0TXpQaEJmdC11dnlkMWljMVNRdWdTR3kzNXRuS3ZKQkx0bEI3NkE3THJNUEVUa0xUcDFFZkQ1dnFSZVpn0gHMAUFVX3lxTE01bGp4UFZPdFhHUHlTQVNkOVh2S2pMQW0yb0RkM1BZaFNMa0VaNDdlNy13NXRoa0RnTHByaHE5OTBBbURacDBHMkt1Q3JtVWcxeDFQZGRpeE1tM1hqZjNpRFdJYUhwQUxoaDdIR191bEU2NHlOZmtTeTJpM1NpRGp6N1dFVUsyYmZmdDRnU05jTzdDMV9Yd0JiZnpRUGdXaHFCWlhKR2tnb2UyOU83UkgzS3l4dnlYUkFXc2M5WlFDMlYzZVBjREJkem40SA?oc=5)
-*   **Savings Opportunity:** 
-    *   **LIEAP (Low Income Energy Assistance Program):** The priority window for seniors (60+) and disabled individuals is currently open. **General applications open January 1st.** This provides a one-time vendor payment to help with heating bills.
-    *   **Lifeline Discount:** Ensure you apply the $9.25 monthly credit to either your phone or broadband bill if you participate in SNAP or Medicaid.
+### 1. NC Electric Rates, Duke Energy & Utility/Phone Bill Relief
+**Update: Duke Energy Rate Hike Effective January 1**
+Residential customers under Duke Energy will see an immediate impact on their monthly expenses starting **January 1, 2027**. Rate increases are estimated to range between **$6.53 and $14.58 per month** for typical households. 
+*   **Actionable Step:** Enroll in the **Low Income Energy Assistance Program (LIEAP)**. While priority for seniors and disabled individuals began in December, the general public can apply starting **January 1, 2027**, through the Wake County Human Services department.
+*   **Savings Opportunity:** Apply for Duke Energy’s "Share the Light" fund if you are facing a disconnection notice. You can also request a free **Home Energy House Call** to identify efficiency leaks before the summer peak.
+*   **Source:** [NewsBreak: Local News & Alerts (2026-12-27)](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNZ2xHa3FuNm5TQlgxV0YyUjVKYzJxMFZFamQtS1p1WHNBTThISEk4S0NYX1NwUHNnY0dGbHFKelZza3lZOTBSdFJ2UGxySlJPT0hYX1JOWEpiby1tOVdnYm9uRm5pTVFWd1V0TFh5dkJGYnhGa1l5WUczWmY5Z1dzOVlfZVkxWERLcTVzenhremlGQ2NxbVlqSWZYWjVVUXc4NFpRVlBQSldVbzRHN21NTV9DbXprc2ZDeEIzWHJBN1psX0tRUDljYTh6RHc1X2pmY3MzZk1BM2tQeEtNODByV09TUmFKSURiOGNNaUVOYlR1UG45LWRhTnRjbGFCQ3JLMTZlZVlnMUlQY0JId25xdU9EVDdWSXFsXzMzQVR3NmZjdkU4R0lLemZHUGVZcU1YemdpV0FIcGhfMEQ1UTVQbnZ6TUZaaEVtRHEtWjIwVFdJZld6cDljNTBwNnZtdVpm?oc=5)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 2. Unincorporated Wake County: Well Water, PFAS & Property Taxes
-**Update:** As infrastructure expansion continues in unincorporated areas, groundwater safety and tax relief remain primary concerns for non-municipal residents.
-*   **PFAS/Well Testing:** Wake County continues to offer subsidized well-water testing for residents in southern and western Wake where "forever chemicals" (PFAS) have been detected. 
-*   **Property Tax Relief:** The deadline to apply for the **Elderly or Disabled Property Tax Exclusion** (which can reduce assessed value by $25,000 or 50%) is **June 1st**, but residents are encouraged to apply early as 2024 revaluations have increased the tax burden for many rural parcels.
-*   **Action Step:** Unincorporated residents using private wells should request a "Basic Plus" testing kit through the Wake County Water Quality division to check for nitrates and arsenic.
+**Update: Property Tax Deadline Approaching**
+For residents in unincorporated areas like Willow Spring, New Hill, or northern Wake, the deadline to pay property taxes without interest is **January 5, 2027**.
+*   **Actionable Step:** Pay your bill online or via mail postmarked by Jan 5 to avoid a 2% interest penalty. 
+*   **Groundwater Safety:** Wake County is currently offering discounted well water testing for PFAS (“forever chemicals”) and lead. If you rely on a private well, visit the Wake County Environmental Services portal to request a test kit, especially if you are near historic industrial sites.
+*   **Source:** [Wake County Tax Administration](https://www.wake.gov/departments-government/tax-administration)
 
 </section>
 
 <section class="card" markdown="1">
 
-### 3. Raleigh Fuel Prices, NC Gas Tax & Commuting Costs
-**Update:** North Carolina’s motor fuel tax is subject to annual adjustments based on population growth and the energy price index.
-*   **Current Trend:** Raleigh gas prices are showing slight volatility due to end-of-year travel demand. 
-*   **Commuter Savings:** With the GoPass program recently undergoing changes, Raleigh commuters should check with their employers to see if they qualify for the **GoTriangle Tax-Free Commuter Benefit**, which allows for pre-tax dollars to be used for transit.
-*   **Note:** Keep an eye on the NC Gas Tax rate; any Jan 1st adjustments will impact the cost of every gallon at the pump for Triangle drivers.
+### 3. Raleigh Fuel Prices, NC Gas Tax & Triangle Commuting Costs
+**Update: NC Gas Tax Adjustments**
+The North Carolina motor fuel tax is subject to annual adjustments every January based on population changes and the energy consumer price index. 
+*   **Actionable Step:** Expect a minor fluctuation in pump prices at Raleigh stations starting **January 1**. To offset this, Raleigh residents can utilize **GoRaleigh and GoTriangle** services; check the "U-Pass" program if you are a state employee or student, which may provide fare-free transit.
+*   **Regional Context:** Neighboring South Carolina is also seeing upward pressure on utility and infrastructure costs, as Dominion Energy seeks its second rate hike under new state programs.
+*   **Source:** [South Carolina Daily Gazette (2026-12-28)](https://news.google.com/rss/articles/CBMirgFBVV95cUxQU2wxbUp6QU9LRnk3aHFkN0JtVXpfSFZqZE5ydi1WZ2tKRUdQRVNmZEdRRDBHR19YMDJ5TmszOVV0MzBXamxnOVp6M2xqMmgxNWhhanRoeXlfLXpsV3pKWTQ2RlRXajZGWmpseTBidWVFSllHOUl5WURfZVlWV2NYbFJnS19qb2xYY2NxalFPUjg3QkpCUUYtb2tIOVQtZlprSUJqYW45eW1kdHFSc3c?oc=5)
 
 </section>
 
 <section class="card" markdown="1">
 
-### 4. NC Medicaid (Healthy Blue) & Healthcare Benefits
-**Update:** North Carolina has officially expanded Medicaid, and "Healthy Blue" (Blue Cross NC) remains a primary provider for many newly eligible residents.
-*   **Enrollment Action:** If your household income is up to 138% of the Federal Poverty Level (approx. $20,000 for a single adult), you are now eligible.
-*   **Check Benefits:** Existing Medicaid members should log into the **NC ePASS portal** to ensure their contact information is current. This prevents "procedural disenrollment," where families lose coverage simply because renewal paperwork was mailed to an old address.
-*   **Deadline:** Open enrollment for the ACA Marketplace (for those just above Medicaid levels) ends **January 15th** for coverage starting February 1st.
+### 4. NC Medicaid (Healthy Blue) & State Healthcare Benefit Updates
+**Update: Medicaid Expansion Anniversary & Renewals**
+North Carolina continues to process renewals (redeterminations) for Medicaid. Over 600,000 North Carolinians have joined since expansion began.
+*   **Actionable Step:** Ensure your contact information is updated in the **ePASS portal**. If you receive a "renewal packet" in the mail, you must respond within 30 days to avoid a lapse in coverage.
+*   **Healthy Blue Opportunity:** Healthy Blue members in Wake County may be eligible for "Value Added Services," including free over-the-counter health products or memberships to local community centers. Check your specific plan benefits via the [NC Medicaid Managed Care site](https://medicaid.ncdhhs.gov/).
 
 </section>
 
 <section class="card" markdown="1">
 
-### 5. College Financial Aid & Wake County Youth Programs
-**Update:** The "Better FAFSA" rollout has created significant delays in financial aid packaging for NC students.
-*   **Income-Loss Appeals:** If your 2024 household income is significantly lower than your 2022 tax returns (which the FAFSA uses), you must contact the financial aid offices at NC State, Wake Tech, or other local institutions to file a **Professional Judgment Appeal**.
-*   **Wake County Youth:** The **Wake County Summer Employment Program** for youth (ages 15–24) typically begins accepting inquiries in early Q1. This is a critical program for low-income households to supplement income.
-*   **Scholarship Deadline:** The North Carolina Community Foundation scholarship applications generally open in January. Local Raleigh students should prepare their transcripts now.
+### 5. College Financial Aid (FAFSA) & Wake County Youth Programs
+**Update: FAFSA Income-Loss Appeals for 2027-28**
+With the FAFSA cycle in full swing, North Carolina families who have experienced a job loss or a significant change in income since their 2025 tax filings should take immediate action.
+*   **Actionable Step:** File the FAFSA as soon as possible, then contact the financial aid offices at **NC State, Wake Tech, or Shaw University** to submit a "Special Circumstances Appeal" form. This can manually adjust your financial aid package to reflect your *current* lower income.
+*   **Youth Programs:** Registration for Raleigh Parks & Recreation spring youth sports and "School's Out" camps opens in early January. Wake County residents should check the [RecLink portal](https://raleighnc.gov/parks/reclink) for fee waiver eligibility based on household size and income.
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past local briefings</summary>
 
+- [2026-12-28](archive-local/2026-12-28.html)
 - [2026-12-27](archive-local/2026-12-27.html)
 - [2026-12-26](archive-local/2026-12-26.html)
 - [2026-12-25](archive-local/2026-12-25.html)
