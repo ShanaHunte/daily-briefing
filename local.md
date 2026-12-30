@@ -37,13 +37,13 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l on" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Raleigh &amp; NC Household Costs</h1><p class="date">Tuesday, December 29, 2026 · Updated Tue Dec 29, 2026 2:43 PM ET · news from the last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Raleigh &amp; NC Household Costs</h1><p class="date">Wednesday, December 30, 2026 · Updated Wed Dec 30, 2026 6:32 PM ET · news from the last 48 hours</p></header>
 
 <section class="card" markdown="1">
 
 ### Local alerts and emergency notices
 
-Checked Tue Dec 29, 2026 2:39 PM ET.
+Checked Wed Dec 30, 2026 6:28 PM ET.
 
 - No active National Weather Service alerts for Wake or Durham County right now.
 
@@ -55,17 +55,7 @@ Checked Tue Dec 29, 2026 2:39 PM ET.
 
 ### Local news highlights
 
-* **Deadly parking lot crash**, one person died after an SUV crashed into another vehicle and landed on its roof near ATMs in the North Hills area of Raleigh, 2026-12-29, [NC crash turns deadly SUV crashes into windshield, lands top of another SUV near ATMs in Raleigh parking lot in North Hills - ABC11 News](https://news.google.com/rss/articles/CBMizAFBVV95cUxPaXlzUUllb0dfYXQ4RWN5ZURBZHJUTkhBMEtGdHYxNGNTQlFyMmNQNWRDUm5kOEUyNE9DU3otdmpKWnQ0VFdMTnJkYVN4dXpTSExndmJTM0JoOHlsOEdpOFdMdjd6b1lLaWJ3bm5vN2h5Z3pEQTN2OWtDTHRwMDFkVzJMd0Y4Y2ZEZjB6OG9lZ01jQ2R1bGkzNlhaNkppVnU1X3diT3JTakVSeU1WeVFkLXR3WktERmliNXV4TldvOWJUcFRWQWRvZ2FyUDPSAdIBQVVfeXFMUDJaaUllVERoTXRBc1c0bVdWdjItQi1JMmViMGprd0RmZVd0ZWtDUjNKTWlDNndkWXd3RnF2czlzUm55WU1xbFJ4OF9QbnF3RTc0MlNiY2VjejlMTG1PYTJSVlAwRjJ0TEVnb3J5OGUtbi00TnpIZTFZY1cwLXhZbmV6M3hlbzJ4b2pIMGdCRUxBbmFsbll5X083eGtLRllOMjRsZ1R5Unc0RXBMUXM2QlZWX1JVRnFwTGRhT3I1TWQtRWtWZVFWZVVlbnowWDNuQjln?oc=5)
-* **First Night Raleigh fireworks change**, the city’s New Year's Eve celebration will feature a laser show instead of fireworks this year due to construction in the vicinity, 2026-12-29, [First Night Raleigh 2027 to have laser show instead of fireworks due to nearby construction - CBS 17](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQR0ZjRnNnQV9iVkRYcFdaRGRaam9PSzZtNGRqYmF2eHJ6bEhRdTJsa2QwT2M4ZHQ4NFpJbmFxdThEd3VxdDF0M2sxeHJtb1hsbThXZGh3T0I2VHRvc3g4LWlMQ2hvbmxSYktnNFlwdTMtRS1aRDdPV2tyQnFhSW4zWlZEREJaZW5qeTBiQm9peU44cjFLYkotWjRuLWpxdkpHRFdQSTZXMVIxems2dFVJTW5YbVNTdEVIWXhJaWNxTkZCdTBDc05vZExtNF9NQWRCczY5ZHpKUnhaYnUtZHhUU9IB5gFBVV95cUxQUDVxQzhKS0I4UWYwTkl0Q2VsZ3l2cmtiMC1KeHB6d0M4Rk02QTBaTUpfUUVnaVRHclhKc1g5ZFczRHFoblZsTGdZend0d3ZsRVFrdnR3NXNIRElaTXJxWExBV0lCemNadFdkTDZtb2VrblJjR1JzTVJtTlUxUDg2NndmWDl2SXE5c2dxQzJNT3FrRkdCU1lDbUFaRHdoT3l0TkNQdl91RmZreW9Gank1UThJdktvUGhQUXJxek5xU2dvZXRIbDlsYlVYM0VVaHhwQXpLRXlwWUxfRVlxZm93cG53LUNEUQ?oc=5)
-* **Raleigh robbery shooting**, a man was hospitalized with injuries after being shot during a robbery on Chattahoochee Street, 2026-12-29, [Man shot during robbery on Chattahoochee Street, police say - WRAL](https://news.google.com/rss/articles/CBMinwFBVV95cUxQNk9wSlJudllpZzV3dW9DRVYtbzdFMkN4d3Bja2U1Qml5dHlkVWZxNXZQWXdtQzZLcV9JeXNzeVdqSEdTV0N2a1BFWXp3RVZicFdaSkxDVi0xd3FGaEFfd0g4My1LZXdHVHQzSF9FRTBPdC1XbE5xMHJVZVVXejA4MkNJZkZXS0pvSG5RbERYSzlBRmtnMTNlelNhNTRnREE?oc=5)
-* **Durham neighborhood shooting**, a man has been hospitalized following a shooting incident in a local residential area, 2026-12-29, [Man hospitalized after a shooting in Durham neighborhood - WRAL](https://news.google.com/rss/articles/CBMinwFBVV95cUxQSkh4ZzEwdXVqaHFfSlpqVHNnNy10N1VtRVFsOUJ1ZjhQZUR3VjFwdnA0WEE5WFNQVm5vMnREZGRmNFdDTFdHZGR6alpXSml5ZUtUSHpTa0pBLTY2U0R4R0w2ZTg5ejFNYnNxeFhmdjFHcFh6NjFscmtzaE1CcXVMdGs1SFg2dFRnTnluRlE0elZkY2NBZkU0UGZYbFp6M2c?oc=5)
-* **Durham child abuse arrest**, a father has been charged with abuse following the earlier arrest of the mother in a case involving an infant, 2026-12-29, [Durham father charged after mother's arrest in infant abuse case - WRAL](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXduMF9LNm5DSkVWTGk1NWhhVTJTX05fenNGbU50dnIwUHlSWnBOcno5YzdseVZwRm9tYzR4ajdvSEtLNE5vOVl2MF9YZXFTX3E2LUdQVzNnRllITEJGS0tTSi1Cd2NWUldUTG1wZ3FWX0VjaWtBQk9Fb21oTjN6Y1lsSHZ4a3pk?oc=5)
-* **Gas tax increase**, North Carolina’s gas tax is scheduled to rise to a record high this coming Friday, 2026-12-28, [NC’s gas tax set to hit a record high Friday. What it means for drivers - WRAL](https://news.google.com/rss/articles/CBMitAFBVV95cUxPMVg1U1lfdWkyTUFUMC1vaHBPT004MnRsQTZlUVdxUTdaZEczT0lyb3U1NnN5aDNLS1hpdEZCd3NMRTNpUHh3UUUzLS11ZjY4MGFSX2VJSUlyZlRtOC0xeG5BR2pxa1ZjbnJ4VElFMEZMOHJwcDRsOTVJWk1RNk9YUDZ5aWthWFRaRDVOSEhlaHVsYjZ0QVllLVlwRjhHNk9wNnA0TzhsY0lndTlHMDlnalkzM1I?oc=5)
-* **Toll rate hike**, Triangle Expressway toll rates are set to increase starting in the new year, 2026-12-28, [Triangle Expressway toll rate set to increase in the new year - WRAL](https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzB5dUFRYl9BcHVTR2NnZVBFVGxOMWd4dGdSdFoxTHYtdm9TT0t0S2ZQZjVEcjVDUlcyVXJaWUdSb056TGZNQXF1ZFpGdFpIQzRJNDI5TF9ZZ01ROFRxaENDZkgtZmt5ZEpvOGdua1BCeEVyOHdsZzVERm5Vb2dsb0ptbmw?oc=5)
-* **RDU flight delays**, travel disruptions are mounting at Raleigh-Durham International Airport due to a combination of winter storms and Cuban airspace restrictions, 2026-12-28, [Holiday travel headaches mount as winter storms, Cuban airspace restrictions ripple through RDU - WRAL](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTXo4NGMzdmlIMGRDOGxkamRKR1NfRWF6T0FOX181ZnpLa1Bncm90T1EzZElBYmhqYXlfRUlMQUR3aDgwSllrMEx5QTlHQmlJZ09NUG9hY3NoemZ6cHhFc19HVFNqX0h2empCV1NySC00Z3oxUGRSVnB4clFjTE5wcnZxVVFzc3VoOXZETGktQmZ3YW9Ibk1pNnZjWmJjVDdleGUwb010cVJzVTVMSndyODZGQlJkZWRYLXBXNU1JODM?oc=5)
-* **Food recall deadline**, the USDA has issued a recall for 55,000 pounds of frozen pizzas in North Carolina and four other states because of contamination concerns, 2026-12-28, [USDA: 55K pounds of frozen pizzas recalled from 5 states, including NC, over contamination concerns - WRAL](https://news.google.com/rss/articles/CBMipgFBVV95cUxOcVRmQ0pwNWFtS21CWWtnZGU5ZnFObGl6OG5YbmgxUEVSUHpqZmZ5NzRIV2dJOFFyWWgwSGgtUHpfMm9YVVcyTk1nOUltMlNteVV1SUpIYUVwWnBJVU91c0JzS1R5OGYwaERfNlBfUl9HSXdFRkdSWW9iVTRfczJ1ZWtPa184SnBTaWpQWkExLVhleld6b2xndFhuTjh3Qlk0TWdoZE53?oc=5)
-* **Garner traffic incident**, a crash near Garner caused a tree to fall onto power lines, though utility providers report no resulting outages, 2026-12-28, [Large tree falls onto powerline after crash near Garner; no outages reported - WRAL](https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlU2aWJjaXQ3TlNUMEJobmY1ZmJKVVNXOWJQX1FVc2JoN3VpVmxXdW0tOWo1ay1CUEJqSUVMUWlmYXkxTmUzb0JSRENRc2M5dXRCQ09pTG5mSlZvNWhVYS1wYm5BQlVuenljS1V1V1B2RVRhMlRIMGZ3Nmx4VXQwRjM3M19wSUxYc25LNFFENUc?oc=5)
-* **Durham church rebuilding**, a local congregation is working to rebuild its sanctuary following a massive fire that destroyed the facility, 2026-12-28, [Durham church trying to rebuild after massive fire - CBS 17](https://news.google.com/rss/articles/CBMikgFBVV95cUxQbGdEb3U5a2RIaVd0MWNaUFNlMzV4T0NMN2EzU2JBQk9id2tMaFJMOWxWR3pEX2txUHZHMkppZVN5eEJiU0xRVHFBN2VwV0p0X2x5YTJTRVdoWnJEM0dyUGl4Mk9IVC12bXpoclJodDY5OFRGTVJtWWNqdVVBMmhqZVNqTy1Tc0hlTGxYY0U3dG55UQ?oc=5)
+No local headlines came back this run. The feed health is in the workflow log.
 
 </section>
 
@@ -73,7 +63,7 @@ Checked Tue Dec 29, 2026 2:39 PM ET.
 
 ### Housing market: typical home values
 
-Checked Tue Dec 29, 2026 2:40 PM ET.
+Checked Wed Dec 30, 2026 6:28 PM ET.
 
 | Area | Typical home value | vs. 1 year ago |
 | --- | ---: | ---: |
@@ -143,7 +133,7 @@ This section could not be retrieved this run (RuntimeError). It will retry on th
 
 ### Groceries: average prices and this week's best staples
 
-Checked Tue Dec 29, 2026 2:41 PM ET.
+Checked Wed Dec 30, 2026 6:30 PM ET.
 
 **Average prices (national, monthly).** The Bureau of Labor Statistics does not publish Raleigh or Durham prices for these items, so this is the U.S. city average, updated once a month.
 
@@ -183,59 +173,14 @@ This section could not be retrieved this run (RuntimeError). It will retry on th
 
 ### Cost of living watch: utilities, benefits, financial aid
 
-As a North Carolina public policy and cost-of-living analyst, I have synthesized the latest regulatory changes and news reports from December 28–29, 2026. Significant shifts in utility pricing and state law take effect on **January 1, 2027**, requiring immediate action from Triangle-area households.
-
-</section>
-
-<section class="card" markdown="1">
-
-### 1. NC Electric Rates, Duke Energy & Utility Bill Relief
-*   **Rate Increase Effective Jan. 1:** Duke Energy residential customers in North Carolina will see their monthly bills increase starting New Year’s Day. Typical increases are expected to range from **$6.53 to $14.58 per month** [Source](https://news.google.com/rss/articles/CBMi4AJBVV95cUxNZ2xHa3FuNm5TQlgxV0YyUjVKYzJxMFZFamQtS1p1WHNBTThISEk4S0NYX1NwUHNnY0dGbHFKelZza3lZOTBSdFJ2UGxySlJPT0hYX1JOWEpiby1tOVdnYm9uRm5pTVFWd1V0TFh5dkJGYnhGa1l5WUczWmY5Z1dzOVlfZVkxWERLcTVzenhremlGQ2NxbVlqSWZYWjVVUXc4NFpRVlBQSldVbzRHN21NTV9DbXprc2ZDeEIzWHJBN1psX0tRUDljYTh6RHc1X2pmY3MzZk1BM2tQeEtNODByV09TUmFKSURiOGNNaUVOYlR1UG45LWRhTnRjbGFCQ3JLMTZlZVlnMUlQY0JId25xdU9EVDdWSXFsXzMzQVR3NmZjdkU4R0lLemZHUGVZcU1YemdpV0FIcGhfMEQ1UTVQbnZ6TUZaaEVtRHEtWjIwVFdJZld6cDljNTBwNnZtdVpm?oc=5). 
-*   **Assistance Warning:** Analysts warn that some households may lose access to existing assistance programs as rising costs outpace current subsidy thresholds [Source](https://news.google.com/rss/articles/CBMipgFBVV95cUxNTVQ1bi1CUE1jaDN1ZEl3UzQzNHdwb0RodGNWczZtREMzR3c2UENNcEcxMGYtSDhHQnJYRkx1dGRxS2djMmc5TFRmNzRLeDNHZFRaenVlYzhKZUpNRndDT29hZmJTVGtFMDRHcEdiUlFoZkNmZ2NPQ1hLeUZOU0xTVzFEUHpMZmJ6N3ZuX05scW1DbVAyNUxHTE4wRVpFeTJ4TUxiUlV3?oc=5).
-*   **Actionable Steps:** 
-    *   **Apply for LIEAP:** The Low Income Energy Assistance Program (LIEAP) is critical for elderly or disabled residents this month. 
-    *   **CIP Funding:** If you receive a shut-off notice due to the Jan. 1 hike, contact Wake County Human Services for the Crisis Intervention Program (CIP).
-
-</section>
-
-<section class="card" markdown="1">
-
-### 2. Unincorporated Wake County: Taxes & Financial Impact
-*   **State Income Tax Cut:** Effective January 1, 2027, a new state income tax cut takes effect, which may provide a small buffer for homeowners facing rising property costs [Source](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGVicjQwYmROei0yTmtITmJ5cW5LMUQwamcxbzhsT204bHdHOXVEaVVQRTVCSnJFNVk4a3hkZE1mZ1VTcTduX3ozNUprekY0QjlibGZGejhvaUk2TWFxbDZGQWM1RVdwRy1rRVBFTEdSMmpIRUpnYjhJYmN1X1hOQU9LSG9TSlk0eVFiMnRCTEFDVnc1VUxNOWprc2U5ZHBPTlh5WjlleHhHSURITnlTZmp3aGhoQzlSa3EzWkZyOEpXSzJPeEE?oc=5).
-*   **Household Strategy:** While specific well-water or PFAS legislation was not in this 48-hour cycle, the general reduction in state income tax should be factored into 2027 household budgeting to offset the Duke Energy increases noted above.
-
-</section>
-
-<section class="card" markdown="1">
-
-### 3. Raleigh Fuel Prices & Triangle Commuting Costs
-*   **Record High Gas Tax:** North Carolina’s state gas tax will reach a record high on **January 1, 2027** [Source](https://news.google.com/rss/articles/CBMingFBVV95cUxNU3hucGJlMnR5SlE5b29NRzNnSmliV1FibThlRkhRZzNScFpldnlBcTBPV2duR1FzOXVFazFaSXRxQXdhd2NERWFIZkJ1SHQxelhDdW9SWEExOVkxem9wNE1tRE1jTGxUZkFMcFZSYTRLaElXUzNEamtjUlNPd1N2ejNXbTJaTzF4RXk1OThpT04xSWlnQ0VJQV9JZjY5dw?oc=5).
-*   **Actionable Step:** Commuters in Raleigh and Wake County should **fill up gas tanks before midnight on December 31** to avoid the immediate tax-induced price jump. 
-*   **Commuter Impact:** Expect higher per-mile costs for Raleigh-Durham commutes throughout 2027; consider the GoTriangle regional pass if fuel costs exceed $3.75/gallon in your area.
-
-</section>
-
-<section class="card" markdown="1">
-
-### 4. NC Medicaid (Healthy Blue) & State Healthcare Updates
-*   **New Medicaid Work Rule:** A significant policy change takes effect January 1: North Carolina will implement a **Medicaid work requirement** for certain beneficiaries [Source](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGVicjQwYmROei0yTmtITmJ5cW5LMUQwamcxbzhsT204bHdHOXVEaVVQRTVCSnJFNVk4a3hkZE1mZ1VTcTduX3ozNUprekY0QjlibGZGejhvaUk2TWFxbDZGQWM1RVdwRy1rRVBFTEdSMmpIRUpnYjhJYmN1X1hOQU9LSG9TSlk0eVFiMnRCTEFDVnc1VUxNOWprc2U5ZHBPTlh5WjlleHhHSURITnlTZmp3aGhoQzlSa3EzWkZyOEpXSzJPeEE?oc=5).
-*   **Prescription & Voting Changes:** New laws also impact how prescriptions are handled and introduce new voting regulations [Source](https://news.google.com/rss/articles/CBMiswFBVV95cUxOX2xRR2ZOTG9ZcV96czRLSGxyR2NPZUlEZHZsS0VieHZ6cWhHckNERGE4OGlXRGdfWUtpVDR3Z3NhUWRIWHUtZmxzeTZPQmtyM3pxcFRDclpWU04xUzRvbkFySnVNbXMteGFfT09mWlQ5SWR4VnJZNFpzbmJ2bHJZRmlkSzMxZnRoZXMzbGJIY1YtQXBYWXNQQmx4azYxZHlQWW5hN1BKTTRCdFJWLVByU1NWUdIBxwFBVV95cUxNX1BQM3Fxa0Ntd1hIQ1d6cXhnU0xQTHpiNkRRNS1IeUZUWkRGbHRfRHBmVHk0NndTRC1OV19wbkdWYm52d1VFT2JQb2FSaVdQQ0hNOGRCRzQwN0pyLXBncS14R0c2aXQtSE9ReXdIcEw0VnJEMjhuTW9yXzIwSktvRDdKYmZrbXBHX19uU0wxZWxRQjJjOHl3Q2liLUp5WFhfVFFsMHVWcGNfS01nZ1hMVzV5clFNMERiWnN5ZXVKYWd6d0VrcDRJ?oc=5).
-*   **Actionable Step:** Medicaid recipients should check their portal/mail immediately to ensure they meet the new exemption or work reporting criteria to avoid a lapse in coverage on Jan. 1.
-
-</section>
-
-<section class="card" markdown="1">
-
-### 5. College Financial Aid & Wake County Youth Programs
-*   **FAFSA Income-Loss Appeals:** While not explicitly in the headlines, the concurrent rise in utility costs and the new NC income tax rates provide a "change in financial circumstances" basis for students.
-*   **Strategic Opportunity:** If your 2027 household costs have spiked significantly (due to Duke Energy hikes and gas taxes) compared to the 2025/2026 tax year data used on your FAFSA, contact your college’s financial aid office for a **Professional Judgment Review** (Income-Loss Appeal).
-*   **Local Warning:** Be aware that "Crypto ATM limits" also take effect Jan. 1, which may impact younger residents or students using digital currency for quick transfers [Source](https://news.google.com/rss/articles/CBMixgFBVV95cUxQUGVicjQwYmROei0yTmtITmJ5cW5LMUQwamcxbzhsT204bHdHOXVEaVVQRTVCSnJFNVk4a3hkZE1mZ1VTcTduX3ozNUprekY0QjlibGZGejhvaUk2TWFxbDZGQWM1RVdwRy1rRVBFTEdSMmpIRUpnYjhJYmN1X1hOQU9LSG9TSlk0eVFiMnRCTEFDVnc1VUxNOWprc2U5ZHBPTlh5WjlleHhHSURITnlTZmp3aGhoQzlSa3EzWkZyOEpXSzJPeEE?oc=5).
+Nothing new matched the cost-of-living filters in the last 48 hours.
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past local briefings</summary>
 
+- [2026-12-30](archive-local/2026-12-30.html)
 - [2026-12-29](archive-local/2026-12-29.html)
 - [2026-12-28](archive-local/2026-12-28.html)
 - [2026-12-27](archive-local/2026-12-27.html)
