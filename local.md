@@ -37,13 +37,13 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l on" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Raleigh &amp; NC Household Costs</h1><p class="date">Wednesday, December 30, 2026 · Updated Wed Dec 30, 2026 6:32 PM ET · news from the last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Raleigh &amp; NC Household Costs</h1><p class="date">Thursday, December 31, 2026 · Updated Thu Dec 31, 2026 2:37 PM ET · news from the last 48 hours</p></header>
 
 <section class="card" markdown="1">
 
 ### Local alerts and emergency notices
 
-Checked Wed Dec 30, 2026 6:28 PM ET.
+Checked Thu Dec 31, 2026 2:33 PM ET.
 
 - No active National Weather Service alerts for Wake or Durham County right now.
 
@@ -55,7 +55,18 @@ Checked Wed Dec 30, 2026 6:28 PM ET.
 
 ### Local news highlights
 
-No local headlines came back this run. The feed health is in the workflow log.
+* **Durham shooting**, A man was shot while leaving a Sheetz gas station in Durham on Thursday morning, 2026-12-31, [WRAL](https://news.google.com/rss/articles/CBMimwFBVV95cUxPdTQ0T291MWlubWVQMnlnTXNvMFZUTC1VeXBzQWpzcWc0UHBHZW1Sa01teldUVDlNUGg5UE9qdWxsU3pHcUdRRzVHano5alpCT2hneDVVR3Q5WFhRc3hvY1lzQjRxMWFIbzU5X2VqdmZCcDRxd0NuVEVmdTFhRVcyRmYxNHMwZGtnVFQxZ1hOd3FPb1Jac3dQOU5aNA?oc=5)
+* **Police chase and crash**, A pursuit following car break-ins in Cary led to an officer crashing their vehicle in Durham, 2026-12-31, [CBS17.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxQcXBNak9EQTBmWXdjQTVyWVdjeVBoRktlS3lQOE5IbXMyaENSZlEyallkMzU3UmNSSmZXTUJidkx1ZksxLWZvdnR5Nk4tRl9DYWpYWUZER2hYSXV6ZWF1WmM3aVlnUV9iR1YtVFh3M2k1Vmw5YXFLaWZ6bzh5amtpelV4SDd1QWpCQ21BTE9CYWFKUFRJdG9uWmRxRGE5ekt1?oc=5)
+* **Emergency landing**, A plane landed safely at RDU on Thursday after reports of smoke and haze in the cockpit, 2026-12-31, [WRAL](https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDQya2VIdHdDLXp0RXMyejZ4VUs4TUpaMndoemRWUkNCZzR3WmZJNEF1aWQwOEZDYzE0NHVnWF9Nc2RHRnJiTUpBUWEybmVybEp5UjFBX3Y4RGxRcnVtN0sxdzV2STVlTWNtT0pwTDYtWjE2NnhILXUweHdsSjZBVGh5eHpINVdWMzZQc3FKTF9kUmEzOWZDcDNZNFRCLUNmbnc?oc=5)
+* **First Night Raleigh**, The downtown New Year's Eve celebration is replacing its traditional fireworks with a laser light show this year, 2026-12-31, [WRAL](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc2UzMkY3S0trcTZ2WmFDZnJCRDBLVzAyZ0JVRkJIY190UnVBc2hSVlpNdUZCYkFQWUp3TWRQQUdBUGlxaVFmaFlBX0JqMlBGcm5MdnI4dkJJb3A0Z1BXNzc5Nm9mTEt4WTVXZWlLOHIzbm1CMEVRampyUHhlN1RzajVVYy03ZGxFZWhoamRRck1QYzJ0bUR3OUdITlhDRF80NW8tVjRfaVZxa3pI?oc=5)
+* **Duke Energy rate hike**, New electricity rates and data center regulations are scheduled to take effect on January 1, 2026-12-29, [CBS17.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQRFhvNXBkazBzZS1BSUJwdDdUd005R0FIZnNNT3A0TFQ1aUNFUTRxTmlVX0l3VnM0dEFUSmN3anFweWZjYXVWTUxEbzhWV19QZ3V5UlJ5RVlxLWJvdEozTnh6b2szd2hqWG9ZbDNpX0Z3ZmtMdk5QNnhGdkVIcXdDc1pRZ3d3NkhZUHVzMjlyd2lCVU9ncHR2aHp3eGhVTk04NEt6QjFZVW96QnVU0gGyAUFVX3lxTE1XbUtHV3ZKZ1NnTmdBcnhlOGphNVdSYm1GUHFZWjUtSTVwVWh2bnl0WllyV1cyVWJza1VpZHpPMDBveDA5cVhhZVVKS3lvZlNSWkx0MWpUckZvZXl1bjBFMTUxei1HNUNvUEdPd0gzS0ZPR3FjaGl0dks5ZXFzZW1BY3E4VC1XY0hkREVka1Utc0t0alBQQ2p2ekRaS21BaVE1Z2h2ZEFVX0lCdHZDdlltc3c?oc=5)
+* **New state laws**, Several North Carolina laws take effect New Year's Day, including Medicaid work requirements and restrictions on absentee ballot drop-offs, 2026-12-29, [ABC11 News](https://news.google.com/rss/articles/CBMixAJBVV95cUxOLWdGNmRzakhVRkRtMXNkellrZ0R2YTNZSG9yRVA1WXdFb3BBSlJHTjFZQnZfbWtDbkIteF9JekFkeVRpZUczVEZUa2p2cXFJM2hMVmM5WHlVY0VIcUlaMHdlWWhSNE1qRnMtYmhac2J6MF9RX2tWd1J5VUlRRVVaNjdHaE4xRDhpb042OWlKLVJ5TUVVMTI0ajFUZVphc09RRGRTdE5hVW5BSzdwdDlKc2llOEJzbmU5UmNCcnE1TjVBcktZU1hpejJKdER4bmM1THd6eFp2N3lNM0I5b3hfcThLVWN2dkpBZmJnWXJzVHZfWldIUURWelhUY2htTmhiN0NyOHk4MzFMYWxlaDBSa1U5c1ZvWlBiYXlwMzhBdjQtUDRQakdQeER0c05lN0NpYnhQV1JZdlRjZ3RtVFVvc2RqRmw?oc=5)
+* **Gas tax increase**, North Carolina's gas tax is set to hit a record high this week, 2026-12-29, [ABC11 News](https://news.google.com/rss/articles/CBMickFVX3lxTE5CZDBKeWczTFpTU3lGd2xxLVZKQmg5cGR1alBUbVhVdlNVZzlCTlpfcWktbHNhR0F1RjZELTJ3LWJLbUV5TlZ5aGp5RDlIaDRGazB1LWdZYjRGaVp5ZkNlMmVjRkh5bDc4VE4zcXpXcllqQdIBd0FVX3lxTE01OHFLemI3cDIyODRCZWcyaTFfQ21XeWlsa3I1TVVXd1luZFVIYjhIUlgzaEhCTFBBLVVWWk9kc1lpVjhWRTFzRjlTMHptZnptQ3F5TE5kdXNTdElwaG11TjZIMUg2bTdMci1tbnFYSDFyNEpJREtZ?oc=5)
+* **Holiday closures**, Residents should check for modified hours at pharmacies and grocery stores on New Year's Eve and New Year's Day, 2026-12-30, [ABC11 News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSG5aUnlVUGZ0WGJySEw1R1lRbXZOdzNObTN0VXpTTzhYQ1RMUWpWcmREQTlsYlA1TDU4alltVVBweWNCQ2dzcVppdUZ3UEx4NFYtbk1KR3hzeWI3aVZNMkFDYUtnUm8yQzR3bHJIMldjMmE1VzkxOXFnZTRiLXVsRTQxOW4yZDJRZThPTEg1OTNxVW1MSWprVlQ1QjNTbUhveVNRTWNOUXY4QdIBrwFBVV95cUxOcFVWeWVzMzhoY1UwbWhqMUg5VmY4VHVlTWt1VFJyWkpfZDhzTXNRR1JSMmY3b0hsS095U1VxVDk0WVZtcFBVQ0Z4NzhWVjVrSl9QeXhhaFBjNkNKaDM1Z0dnMGhaWXNPUjdSZFVDRGRDdUN3cjR4alhONGg5RjZlZHU4cGNpdTlEWFBUQ3JRNEU1bVNIR0RlY2FSTU9Dekk1d0N6Yy1vNHJVOU5OWUU4?oc=5)
+* **Animal shelter overcrowding**, The Wake County animal shelter is over capacity and urgently seeking adoptions ahead of the New Year, 2026-12-30, [WRAL](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRzctcVlBRGliSjBqb244TFUta2pmQU1CQ2hWWE5oM013cXR5TFRZQ2lTLXBJZ3I4U0JyTXFYRV9TbHU2SWttZl9OaG02SDRxckYzWHR5cFFOS05MM004Und4U1hkS1lWNEV4WWhUNmkyRTE1QW9kTHdab21RMHRLS3VHa25iZVJLdGVNRG9QbUVHN3YyTnlDSlF4YlhrM1ZaN1E4em1oUTlEVmpxNDlkUzNscG8?oc=5)
+* **Respiratory virus surge**, Doctors warn that cases of flu, COVID-19, and RSV are rising across North Carolina with the peak still expected, 2026-12-30, [ABC11 News](https://news.google.com/rss/articles/CBMioAFBVV95cUxQWGRZb1pnQ2w0R0VyVGl4NlFhRWwyVmNGN0lJelN4R1NDTWlvTFQybHZnM2FtT1BKWTdESlI4MlpuanR6amJaMDRXM3ZHcVFWcFFnNTVXWWdLbGRFdFBoMWplV3ZrRGhNcmN4dHBiM1hqNzQ2UTdsY3QtbFg3cThqR2NaeWU4NWhqR3paRHN2SlFlRUtfSWRCZzRiZG9YZ1M40gGmAUFVX3lxTE5RbW5yeDYtcUVrWDBMRDZLQUJ0RW9fZ2NOTlIwdzBES1dHMjB3d0pMVGRCB3F3OWdoYzFYVDdKQ0JOS3Z5QTdlV3JjWkpaWGJfUDliYTdHM00wdU9iOWtaeGpKazZMeTFYMFVXNlRVQy05TzJScE1mbVQyVjI1YVMxSGFUN0FObnNwSVROOFQwYzczZ2VPZnlaeG1WNUMwZ1c1LWpOT0E?oc=5)
+* **Parking scam alert**, The Federal Trade Commission is warning the public about scammers using fake QR codes on parking meters to steal payment information, 2026-12-30, [WRAL](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnI5b3NyVjNaUGRILWd5XzNETTdKVGdCVVZ2N0JDM1liOEc4QjlxU2p5cmFGa1BLOGsyTmswQXNjVUlsQk93WFI4cmg2SVlRNGx4d1FLQUhYQ0JSdVhqMEJlbXJLdHNSa0hkQ0NSYTloTk1lRFZHWEJuVE01cEtDcnJMdHJvOEpYa2lLMjRib0xnd1d2QU9kV09qU0ZuWkR0eXItUDlFWllpRE1lVVNDLUVMY3RzZw?oc=5)
+* **Christmas tree recycling**, Wake County residents can now recycle their live trees at several drop-off locations, 2026-12-29, [WRAL](https://news.google.com/rss/articles/CBMimwFBVV95cUxQdy11cmx2cXJWa0pBZElrNE1yS3Z4cU9DR0hMVmttVVFTWE9OUWRtRUhiR0NkQmQwR3M0YXlsNDhFY2E1akdIdG9Cekc2djZ0cHZKSWxhS3VTb2dueXU3d0FGYTNzR0ZMRlVfd2R0UWlNdVpUUFpBVWIwMVlUMUkwUXF4OHhCd1I1c2pUYlhYeFpCanJLajVWaW1Waw?oc=5)
 
 </section>
 
@@ -63,7 +74,7 @@ No local headlines came back this run. The feed health is in the workflow log.
 
 ### Housing market: typical home values
 
-Checked Wed Dec 30, 2026 6:28 PM ET.
+Checked Thu Dec 31, 2026 2:34 PM ET.
 
 | Area | Typical home value | vs. 1 year ago |
 | --- | ---: | ---: |
@@ -133,7 +144,7 @@ This section could not be retrieved this run (RuntimeError). It will retry on th
 
 ### Groceries: average prices and this week's best staples
 
-Checked Wed Dec 30, 2026 6:30 PM ET.
+Checked Thu Dec 31, 2026 2:35 PM ET.
 
 **Average prices (national, monthly).** The Bureau of Labor Statistics does not publish Raleigh or Durham prices for these items, so this is the U.S. city average, updated once a month.
 
@@ -173,13 +184,66 @@ This section could not be retrieved this run (RuntimeError). It will retry on th
 
 ### Cost of living watch: utilities, benefits, financial aid
 
-Nothing new matched the cost-of-living filters in the last 48 hours.
+As a public policy and household cost-of-living analyst, I have synthesized the latest regulatory shifts and news affecting Raleigh and North Carolina residents. Significant changes to utility costs and state laws take effect on **January 1, 2027**.
+
+</section>
+
+<section class="card" markdown="1">
+
+### 1. NC Electric Rates, Duke Energy & Utility Bill Relief
+A series of rate increases and policy changes for Duke Energy customers will begin on New Year's Day.
+
+*   **Rate Hikes Take Effect:** Starting January 1, Duke Energy customers will see higher monthly bills. Some estimates suggest increases of up to **$46 per month** for high-usage residential households [Source](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQTHpEVkk4TTNYMUhHR0c3aDhuRjRKclJwV3F5Ylo0MUowZ2RXN3FFUEJyY0pEbGR1Nkh6YTZlSFBKSHZpaExWMFJzTHVjclBxU09ieGNaWEZ5OVlScUlEWnpBMkxIaFJZSWs0TDY4Wmk0ckpBdTZLVWR1aF95cUp6NXQzckFEMTNEYUJaUGtaTnlIUTdYMkZuLUxpRTJwSHp4X1pWVGxnNWo4X0Mwb0RpUzYtSDZtVHQ5UDItQTA3UmYyZ3c3RVpfakZVeFlRN1N5c09ZOUpQcEh3Sm1zUGZENF9RNGdFR3U3dnZUSTJyczRpdHBXbGwyaHY1T1N3TkU?oc=5).
+*   **Controversial "Travel Costs":** Public scrutiny is high as reports reveal ratepayers are being asked to subsidize 50% of the travel expenses for Duke Energy’s Board of Directors [Source](https://news.google.com/rss/articles/CBMitAFBVV95cUxNaHRid0FIbTd5WUEwbHlEOUZDSHNnUV9WWlp6dkxSTnYweEVDQlhTSWd0cEF4S3JGUDR0aHRYbmk1N1BuZVRReUdkRmk4T3NlcUtWWnVJbm45dkl0dlBpWmUzLXB6SUlhaW9kcG0yZUZTM1VjSHVxMjlyb01ndUFBczZhNWRNd2pGbjRmNnR0UmtkWHdlOXFtYThvZmx3M3dYcGt4RTBySGw0QklqX3VXeXpoMk0?oc=5).
+*   **Assistance Gap:** A specific utility assistance program is ending just as these rates rise. Residents facing hardship should immediately apply for the **Low Income Energy Assistance Program (LIEAP)** or the **Crisis Intervention Program (CIP)** through the Wake County Human Services department [Source](https://news.google.com/rss/articles/CBMirAFBVV95cUxPM3NYQ29VOXhZdHJwYVFGOXVBUHVuWmhvMkhRWDhQR1UyTWtqT05LY2lzaVl0MzlYUEhucGlFeFQ2dERYcURmSGZYY2pHakliV09ncTlsbmNteDlhRFFRWFR1ZDMzOWtRVzYySzZsVF9yTk9QTnRjbklMNmliNnc5VzZMejdxTjBWQjQyRUFwTi0wRVJnV3hRWkx0SmRmT0luNzFISzBTdUhiWG9T?oc=5).
+
+</section>
+
+<section class="card" markdown="1">
+
+### 2. Unincorporated Wake County: Taxes & New Laws
+Residents outside city limits should prepare for shifts in state-level tax protections and administrative rules.
+
+*   **Income Tax Cap:** A voter-approved state income tax rate cap is now part of the NC landscape, providing long-term protection against significant state income tax hikes [Source](https://news.google.com/rss/articles/CBMixAJBVV95cUxOLWdGNmRzakhVRkRtMXNkellrZ0R2YTNZSG9yRVA1WXdFb3BBSlJHTjFZQnZfbWtDbkIteF9JekFkeVRpZUczVEZUa2p2cXFJM2hLVmM5WHlVY0VIcUlaMHdlWWhSNE1qRnMtYmhac2J6MF9RX2tWd1J5VUlRRVVaNjdHaE4xRDhpb042OWlKLVJ5TUVVMTI0ajFUZVphc09RRGRTdE5hVW5BSzdwdDlKc2llOEJzbmU5UmNCcnE1TjVBcktZU1hpejJKdER4bmM1THd6eFp2N3lNM0I5b3hfcThLVWN2dkpBZmJnWXJzVHZfWldIUURWelhUY2htTmhiN0NyOHk4MzFMYWxlaDBSa1U5c1ZvWlBiYXlwMzhBdjQtUDRQakdQeER0c05lN0NpYnhQV1JZdlRjZ3RtVFVvc2RqRmw?oc=5).
+*   **Absentee Ballot Changes:** Residents who utilize mail-in voting should note new restrictions on drop-off locations taking effect for future cycles [Source](https://news.google.com/rss/articles/CBMixAJBVV95cUxOLWdGNmRzakhVRkRtMXNkellrZ0R2YTNZSG9yRVA1WXdFb3BBSlJHTjFZQnZfbWtDbkIteF9JekFkeVRpZUczVEZUa2p2cXFJM2hLVmM5WHlVY0VIcUlaMHdlWWhSNE1qRnMtYmhac2J6MF9RX2tWd1J5VUlRRVVaNjdHaE4xRDhpb042OWlKLVJ5TUVVMTI0ajFUZVphc09RRGRTdE5hVW5BSzdwdDlKc2llOEJzbmU5UmNCcnE1TjVBcktZU1hpejJKdER4bmM1THd6eFp2N3lNM0I5b3hfcThLVWN2dkpBZmJnWXJzVHZfWldIUURWelhUY2htTmhiN0NyOHk4MzFMYWxlaDBSa1U5c1ZvWlBiYXlwMzhBdjQtUDRQakdQeER0c05lN0NpYnhQV1JZdlRjZ3RtVFVvc2RqRmw?oc=5).
+*   **Actionable Step:** Property taxes in Wake County were due by early January to avoid interest; ensure payments are postmarked or submitted online to avoid the 2% penalty typically applied after the Jan 5/6 deadline.
+
+</section>
+
+<section class="card" markdown="1">
+
+### 3. Raleigh Fuel Prices & Commuting Costs
+Commuters in the Triangle should prepare for a spike in daily driving expenses.
+
+*   **Record Gas Tax:** The North Carolina motor fuel tax is set to hit a **record high** this week. Analysts suggest "fueling up now" before the rate adjustment officially increases the cost at the pump starting Jan 1 [Source](https://news.google.com/rss/articles/CBMiggFBVV95cUxQelFZd0FmVUJYeUZrT3R0cGZaZ2E3YU5CSUc3ejNvcmVOUldsR0JyZDd4dGx0dW1QNGljbFU4LVc5ZzlreTZ0MzROSV9idUtBbVdXQUk2S2s4ZExjdVpMeTlMbF9zRzMteGFYeG5JN2JrLWQybzFVQlBzMGM0UU5jb3BR?oc=5).
+*   **Savings Opportunity:** Utilize rewards programs or apps like GasBuddy to locate stations that have not yet adjusted their prices to reflect the new state tax rate.
+
+</section>
+
+<section class="card" markdown="1">
+
+### 4. NC Medicaid & State Healthcare Updates
+Major administrative shifts for Medicaid recipients go into effect with the new year.
+
+*   **Work Requirements:** New legislative changes include Medicaid work requirements. Recipients should verify their eligibility status and documentation to ensure no lapse in coverage [Source](https://news.google.com/rss/articles/CBMixAJBVV95cUxOLWdGNmRzakhVRkRtMXNkellrZ0R2YTNZSG9yRVA1WXdFb3BBSlJHTjFZQnZfbWtDbkIteF9JekFkeVRpZUczVEZUa2p2cXFJM2hLVmM5WHlVY0VIcUlaMHdlWWhSNE1qRnMtYmhac2J6MF9RX2tWd1J5VUlRRVVaNjdHaE4xRDhpb042OWlKLVJ5TUVVMTI0ajFUZVphc09RRGRTdE5hVW5BSzdwdDlKc2llOEJzbmU5UmNCcnE1TjVBcktZU1hpejJKdER4bmM1THd6eFp2N3lNM0I5b3hfcThLVWN2dkpBZmJnWXJzVHZfWldIUURWelhUY2htTmhiN0NyOHk4MzFMYWxlaDBSa1U5c1ZvWlBiYXlwMzhBdjQtUDRQakdQeER0c05lN0NpYnhQV1JZdlRjZ3RtVFVvc2RqRmw?oc=5).
+*   **Policy Adjustments:** Additional changes to North Carolina Medicaid protocols take effect Jan 1. Recipients under plans like Healthy Blue should monitor their portals for updated benefit summaries [Source](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2tFOWJDU3Bud0tuazF3VDJ1QUxkdGY2TWRaaGFyYnJPejhvU1pzbUpEU2NKUmJ6OUZBb0o1RFdYN2pPRU40eWZPMUxBOGcwRXpnX2I5MGV2eVJvR3k4WHF6VFZYTkxZNExZWmxSWDVHb1luamxLSGRWVzVNY0lQN3MyWGRlSDg3cm9HcnRoclF6eVBkVHJrZ3FNVnhEV1V4SHloaEJUTC10amvSAbABQVVfeXFMUDFEQ01takxnaXVYRFQ3QmdSNEJjZktLaXdPbVg3TU1Dckxqc0M1TzhTQ1JMUFg1X2hVODVjX3VPUVBFOHk2UjRpWURyMUE0VWJKTGlCVmd2eTEwNlZIMmJsVXgzbGRLUXJBbjloWVozekdlbVhoTW5ONWlrSnhaQ0plZkxLWjNPNnRDcEF5eTI3dWpVV09ia0JjU3drSTdQRTNOemtEOHRtblZjNkY5X2U?oc=5).
+
+</section>
+
+<section class="card" markdown="1">
+
+### 5. College Financial Aid & Youth Programs
+While not directly in the headlines, the January 1 date triggers critical windows for Triangle students.
+
+*   **FAFSA Priority:** January 1 is the traditional start for many priority financial aid deadlines. If your household experienced an income loss in 2026 (due to the economy or job shifts), you should initiate a **Professional Judgment Appeal** with your university’s financial aid office once your FAFSA is submitted.
+*   **Wake County Youth:** Check with the City of Raleigh Parks and Recreation for "Spring Break" and "Summer Camp" registration dates, which often begin shortly after the new year for residents.
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past local briefings</summary>
 
+- [2026-12-31](archive-local/2026-12-31.html)
 - [2026-12-30](archive-local/2026-12-30.html)
 - [2026-12-29](archive-local/2026-12-29.html)
 - [2026-12-28](archive-local/2026-12-28.html)
