@@ -33,72 +33,72 @@ body{background:var(--bg)!important;color:var(--ink)!important;font-family:Inter
 
 <nav class="tabs"><a class="tab g on" href="./">🌐 Global Infrastructure &amp; Conflict</a><a class="tab l" href="local.html">🏠 Raleigh &amp; NC Household</a></nav>
 
-<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Friday, January 1, 2027 · Last 48 hours</p></header>
+<header class="hero"><div class="kicker">Daily Briefing</div><h1>Global Infrastructure, Conflict &amp; Resilience</h1><p class="date">Saturday, January 2, 2027 · Last 48 hours</p></header>
 
 <div class="lede" markdown="1">
 
-This briefing synthesizes critical developments from the last 24–48 hours (December 30, 2026 – January 1, 2027) regarding global infrastructure, trade warfare, and regional instability.
+This briefing synthesizes the critical geopolitical and infrastructure developments from January 1–2, 2027, a period marked by a massive escalation in the Middle East and a hardening of global protectionist policies.
 
 </div>
 
 <section class="card" markdown="1">
 
 ### 1. Subsea Cables, Space Timing & Digital Chokepoints
-*   **Starlink Vulnerability in Ukraine:** Ukrainian forces and allies are urgently seeking substitutes for SpaceX’s Starlink system, citing service slowdowns and increasingly effective Russian jamming techniques [2026-12-31] [Source](https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/).
-*   **Subsea Infrastructure Expansion:** InfraNexia and Seagate have entered a collaboration to explore "SMART" subsea cable technology and Data Center Interconnect (DCI) solutions to bolster regional digital resilience [2026-12-31] [Source](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPajdOcV9Ma19PLXJsczBCZHJ0V2J0UVJGdWQ4V2hRM1BQZE5KV3EwQmVOUm9URGNCb3FpaVd1cVBzcGRnTFRIaVdhOEljRUVUcTRnNDdKcGFYRk1iVUdnOHQ3SUc3S29nbmNlZnpNM0tWaEdBbUFKZ0FVb290TERmWUhIUi0tM1pYc2tscldEOFRCN1FnNjNVM2h6ZEI4WE1PWmo0QTVmd3NRMGdhWTZaV3UyUWZ2OTE5SkhpWFBSbTN3VFpMVWJLcF9yZHRMWTl4b1YtOWpLaFgyOU1ER2VWYlFyWkd1bWh6TW1vS2N4NA?oc=5).
-*   **Digital Siege in Switzerland:** A surge in cyberattacks across Switzerland has triggered a domestic panic, significantly driving up demand for survival gear and offline-capable resources [2026-12-31] [Source](https://news.google.com/rss/articles/CBMiYkFVX3lxTE5yYmNJRk40QWhIbTgxRDB5Uy1pTHdQOG9tUm95MDdjNVdBX0J6c0s5RUpoTVBfQXE4OWhEOTh1RXdYb2xHSWlfNjhBVGNVc21MRkRwS3lkQlh0dlFNUGlhR01B).
+*   **Geopolitics of Undersea Cables:** New analysis highlights undersea cables as a primary "hidden battlespace." As kinetic conflict intensifies in the Middle East, the vulnerability of these digital chokepoints is being re-evaluated as a tool for non-kinetic leverage. [Source](https://news.google.com/rss/articles/CBMiygFBVV95cUxPUVFGc0dwZExtN0NYVnpYeXRXdzBiVFNCV1pwc181d1prVnRYQ2lpZ3J3eEtucnoyLTRzQlp4UjVKTG9vY0dHRGphTi1lYmN1Qkd1R05scW5ncjliY3JqNDFjZVQ2dm5UV3Noa3BGQjM0OUx3WEhDMG9VazNLVG42QXdac1JJX1VGZFdoYnRpRExLQnNFaG5MR2VPaUlwUENEdHJaZHNwYThUYVk5T0tlRm5Uc0J3SkxIVjRKSy1OZE1DQUQ4SENtRktR?oc=5)
+*   **Aviation Navigation Disruption:** Massive military strikes across Iran and subsequent retaliatory missile waves have created significant risks for civilian GPS/GNSS timing and navigation in the Persian Gulf and Eastern Mediterranean. [Source](https://www.reuters.com/world/middle-east/airlines-cancel-flights-after-us-israeli-strikes-iran-2027-01-02/)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 2. Maritime War-Risk Insurance, Shipping & Red Sea / Hormuz
-*   **Escalation in the Strait of Hormuz:** The Iranian Revolutionary Guard reported fires on two oil tankers east of the Strait of Hormuz, as oil prices jump on reports that the U.S. is weighing fresh strikes on Iranian targets [2026-12-31] [Source](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQbjBfVGM3UC1kNENveUZOYV8xTEFHOTVwUVRhejd0OHVvaDBCSXZkcWFHaEpuVkpaUk9sWi1lMWc4S2JfSFA5ODNfZHJpeFZaOURkU0FIOWx6YWJfc2FZRVpsTTlYaFV2eFRtZEZWdWpVZWNYUld4ck9qeVJkeUlSRXAwb09xZW1jY2lNbU5PdzljYUstVzlmbDBQczFxNFBGbEFFSzNRd08xak9EZWxiR1dqNXFHRXltN0Q3alFDZFdsTGNJc0x6S0pVa2M2QXpwcVEycEp4ZnUxMW5ZcXQ4WlBTTmk1WGM?oc=5).
-*   **Red Sea Mining:** Saudi military officials confirm the deployment of naval mines by Houthi forces at critical oil chokepoints in the southern Red Sea [2026-12-31] [Source](https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html).
-*   **Insurance & Trade Routes:** Marine war-risk insurance premiums are surging following the Houthi blockade [2026-12-31] [Source](https://news.google.com/rss/articles/CBMingFBVV95cUxON0NERGpwbGs2bFVWUG04cXBHQkd5NEptTkFmLW5lSnBwdko0UEVNMnpFUkd2UFBVVGJzUmpCX1hmbWtyNnlYWmp4Wm1aVkRGZHhHT082a29fSlduT0VncmQ4RFhRR0kzMU9McmR4NzFfZk5BR3lScEpoTDZ6cko2QlZTeGNackZSeDdPRVd1TDZOQzl5LVFVSzRydWpuQQ?oc=5). Emerging fears are now shifting to the Florida Straits as a new potential energy shipping chokepoint [2026-12-30] [Source](https://news.google.com/rss/articles/CBMiogFBVV95cUxQbzNtdG53N1lmRlJXQjNNNFctYTZBRFFxeTNXdFFsTEJjYlJBRWdwQk9vUGFaRVlMdkUwblBxSVgxUGk4V0Q4UGl6YnJna2RnWlRUTjBZTW8wR1JBd3NyY3lNb3AwSC1tUEFacVR5MlhYX2JCWWhBTjVHOG1kZzhJLW9saWhXYUFyLUtLVm9nYURub0FxNnVIdjRzRVRaUFRiR3c?oc=5).
+*   **Hormuz Transit Collapse:** Shipping through the Strait of Hormuz has plummeted by 75% following renewed U.S.-Israeli strikes. In a major shift, the U.S. military has reportedly suspended transit support for commercial shipping companies. [Source 1](https://news.google.com/rss/articles/CBMipAFBVV95cUxPYmVfbzJVdzZoVllZdzdqcmpjZ2x3SEJWNVVzZlhFTEdITGZwbWtlYmFiRmRUODdENDhMLUVjM19IZnlneExfRlFfR1IzRWNBWEFwVkZDNWlOd0R5R1lnY3dWNkdPdW55VjRVSWExTVNRUlBZYUxmY3FvSjNqcldSVm1IMUIxNUlzeWZnQ2k2bVFRQ0Y0bHpKOE5HcjZpcmhmeUp0eNIBqgFBVV95cUxORDFkeFIxVzR3X0dyMEJqQkdIY1VxNHQ2bmJxY1lCaHM3Tk1YZmFITGxDcEVDV2NlS3o0bVVPU19CWU1yTXB5dDlsaUxFWDBSbDJvd3BHZXoyc0NZYWNnSk82NWJIMEZ2T2pTNlgycm1BSEs4TzloUkxFbUdwcTM1eENRQ3N6YVdmTHR3M2l2VGJ2RkozOUNaaS0wLUpRZ3h3REpCQmBaMkFaQQ?oc=5) | [Source 2](https://news.google.com/rss/articles/CBMiywFBVV95cUxPU0lKbHh3clJYMEVROUx6alc4TTc2cW5jYTh5MUJNNnRkN0lSeG05SjFrS0x1WWQ5bTNCNzVGMFVhalRwRkxXT3NsaDViSUZTbUdXRlB6U2pOVUIwRExEanFNUmFFdVptUGc5LUpHY0RYTVZqMTVldnp2VnhObTAwMmNaZWpteklSWlljd3pnSk16Zmd6aDFyZHBsVkEyVEl1eHZoa1pMYkMySm9Tdm9nV2dEWGd0Um1EQlRQWm16ZDA4TkJsV2UxNUhNYw?oc=5)
+*   **War-Risk Insurance Escalation:** Underwriters are bracing for extreme volatility. U.S. officials (Bessent) have announced an emergency Hormuz Ships Insurance Program to provide a backstop as private market costs become prohibitive. [Source 1](https://news.google.com/rss/articles/CBMikgFBVV95cUxNeHZ3Z2lZQ08xTnJvaEN0UGtwQ0hnVkY1LWJ3Qy1HaDFDbldjc0FJNEctNXNrYUgyN0hRX3FSMEJfYXpwYUpjek9tdVlWNEc3a29YRVBHNnJ1VlZVamk3TXdrd0lrOC0xVFJRTjVRcUswSmgtVDlmcmFBVUVXQVZpWmt3eW1zTnl1ZkhET0ctNTJtQQ?oc=5) | [Source 2](https://news.google.com/rss/articles/CBMiXkFVX3lxTE92MmJqUE9wZHg3NGtpWHRBWnBvcVl1bnlCRmZNUnVlQmdUSXNlYWE2UGh2M0VjM21QTDJRem95cTNnUFVfWkZoVXNtLUFwNnlWSkNUTF9maHlEMXJSQVE?oc=5)
+*   **Infrastructure Targets:** Iran has threatened Gulf oil terminals and confirmed a strike on Saudi Arabia’s largest refinery, signaling a shift from targeting ships to targeting land-based energy export infrastructure. [Source](https://www.reuters.com/world/middle-east/iran-threatens-gulf-oil-terminal-attacks-saudi-arabia-says-largest-refinery-hit-2027-01-02/)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 3. Semiconductors, Critical Minerals & U.S.–China Tech Conflict
-*   **15-Year Ban on Chinese Autos:** President Trump signed legislation banning the sale of Chinese cars in the U.S. until at least 2042, citing national security and trade imbalance [2026-12-31] [Source](https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill). 
-*   **Copper Tariffs:** A new 15% tariff on copper imports has been implemented, threatening to increase inflationary pressures on the housing and technology sectors [2026-12-31] [Source](https://news.google.com/rss/articles/CBMihwFBVV95cUxNc3VMS1RpaVBfQ1NWYmJKSmRTZHRlOXhQVVhKQzdHNzRwQURqb0hEazZleldxWmJTTjBQMTBJVUNDQTBoc2NPNUtWUjZwb3JPSklHRUxFdWs0WWktSk12UFlPeFlKYWZKWk5CME1NZUpPSDZUc2RlTmN4ZTZaTlJ4VXZaanFPQzA?oc=5).
-*   **Semiconductor Servicing Crisis:** New U.S. curbs on servicing chip-making tools in China have left SMIC facing replacement costs estimated to be 60% higher as they attempt to swap ASML equipment with domestic or alternative components [2027-01-01] [Source](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ3U4S3NQSklmWGg3SFhxdmxYMU9OLVF0dmh1WWxaUUlNa0NMWEpEMWJxNF9INHZ4dXQzS2lJS2dJVUdaOUdMMFBndjlTSVRiZUlqQmYyLTZoT1JPS291eWEzV2lObVdKdEdzeVdGMkJ6dWhVc0ZKWkVyRGwxLU9Eemg2T0w0bkdCb18xV0lYNXJHbzR1ZVdZMEZCSS03aGpVZUZVdEh1ZUVXc3VPN2ZZc0RmRy16TVZaVEFVenZCOWFSdjFRRHpnS0xQcEc1QzhnZ2l5Rms4Ry04MXI5d2M0MnZB?oc=5).
+*   **AI Chip Blockade:** The U.S. has implemented fresh restrictions on China’s access to AI chips following a major scandal involving Nvidia. This move aims to further isolate Beijing’s domestic AI development. [Source](https://www.reuters.com/technology/us-restricts-chinas-access-ai-chips-following-nvidia-scandal-2027-01-01/)
+*   **China’s Replacement Costs:** Industry reports suggest China’s Semiconductor Manufacturing International Corp (SMIC) faces replacement costs for ASML chip-making tools that are nearly 60% higher than market rates due to U.S.-led servicing curbs. [Source](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPZ3U4S3NQSklmWGg3SFhxdmxYMU9OLVF0dmh1WWxaUUlNa0NMWEpEMWJxNF9INHZ4dXQzS2lJS2dJVUdaOUdMMFBndjlTSVRiZUlqQmYyLTZoT1JPS291eWEzV2lObVdKdEdzeVdGMkJ6dWhVc0ZKWkVyRGwxLU9Eemg2T0w0bkdCb18xV0lYNXJHbzR1ZVdZMEZCSS03aGpVZUZVdEh1ZUVXc3VPN2ZZc0RmRy16TVZaVEFVenZCOWFSdjFRRHpnS0xQcEc1QzhnZ2l5Rms4Ry04MXI5d2M0MnZB?oc=5)
+*   **Automotive Decoupling:** President Trump has signed a bill banning Chinese-made automobiles from the U.S. market for a minimum of 15 years, a move aimed at protecting domestic manufacturers from electric vehicle (EV) encroachment. [Source](https://apnews.com/article/trump-china-auto-ban-15-years-2026-12-31)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 4. Electrical Grid Transformers, Fertilizer & Industrial Supply Chains
-*   **Canada Auto Trade War:** The U.S. has hiked tariffs on Canadian-made autos and parts to 35%, a major escalation expected to fracture the integrated North American supply chain [2026-12-31] [Source](https://www.bbc.co.uk/news/articles/cxr556j571y1o).
-*   **Ukraine Energy Instability:** Russian strikes on the final day of 2026 caused widespread power outages across Ukraine, highlighting continued grid vulnerability despite the temporary New Year ceasefire [2026-12-31] [Source](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends).
-*   **Russian Drone Supply:** Experts have identified Chinese engines as the primary power source for a new wave of Russian drones being deployed in Ukraine [2026-12-31] [Source](https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine).
+*   **Energy Prices & Yields:** The 10-year Treasury yield hit 5.2% as oil prices posted their largest annual gain in five years, driven by the credible threat of a sustained war in the Persian Gulf. [Source 1](https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html) | [Source 2](https://www.reuters.com/business/energy/oil-price-seen-surging-towards-100-after-us-attacks-iran-2027-01-02/)
+*   **North American Trade Friction:** Protectionist measures have expanded beyond China, with the U.S. hiking tariffs on Canadian-built automobiles to 35%, potentially disrupting integrated North American supply chains. [Source](https://apnews.com/article/trump-canada-auto-tariffs-35-percent-2027-01-01)
+*   **Grid Vulnerabilities:** In Ukraine, power outages continue to be a primary concern as the New Year ceasefire ended with fresh Russian attacks on critical infrastructure. [Source](https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends)
 
 </section>
 
 <section class="card" markdown="1">
 
 ### 5. Active Wars, Peace Negotiations & U.S. Policy Shifts
-*   **Fragile Ukraine Ceasefire:** A 48-hour New Year ceasefire between Russia and Ukraine is largely holding, though both sides have traded accusations of thousands of minor violations. Massive prisoner-of-war (POW) swaps (350+ each) occurred as a gesture of goodwill [2026-12-31] [Source](https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire).
-*   **Iran & Cuba Strike Contingencies:** The White House has formally notified Congress of "limited" strikes on Cuba while reportedly weighing large-scale attacks on Iran, which Tehran claims it is "locked and loaded" to return [2026-12-31] [Source](https://www.twz.com/news-features/trump-mulls-new-iran-strikes-while-pentagon-reworks-contingency-plans-for-a-retaliation-from-cuba).
-*   **Domestic Policy Shift:** President Trump is urging federal probes into supporters of the Cuban government using the 1950s-era Internal Security Act (McCarran Act) [2027-01-01] [Source](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law).
-*   **Gaza & Syria:** Israeli strikes killed at least 18 Palestinians in Gaza on New Year’s Day, while Israeli tanks have reportedly advanced into southern Syria [2027-01-01] [Source](https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss).
+*   **Operation Epic Fury:** The U.S. and Israel have launched a massive air campaign against Iran. High-profile strikes utilized the "Mother of All Bombs" (MOAB) and targeted the Isfahan and Fordow nuclear complexes. [Source 1](https://www.defensenews.com/video/2027/01/02/us-resumes-operation-epic-fury-with-strikes-on-iran/) | [Source 2](https://www.reuters.com/world/middle-east/iaea-says-irans-fordow-nuclear-facility-hit-2027-01-02/)
+*   **Iranian Leadership Crisis:** President Trump has claimed that Iran’s Supreme Leader, Ayatollah Mojtaba Khamenei, was killed in the strikes, though confirmation remains fluid. [Source](https://apnews.com/article/trump-iran-supreme-leader-mojtaba-khamenei-killed-2027-01-02)
+*   **Regional Blowback:** Iran has retaliated by striking targets in eight countries, including drone attacks on the U.S. Embassy in Baghdad and a school in Qatar. Saudi Arabia reportedly intercepted seven missiles. [Source 1](https://www.theguardian.com/world/2027/jan/02/eight-countries-hit-after-us-israel-strikes-on-iran) | [Source 2](https://www.reuters.com/world/middle-east/saudi-intercepts-missiles-iran-2027-01-02/)
+*   **Policy Shift on Cuba:** The White House has reclassified Cuba as a significant threat, with the administration exploring the use of 1950s-era anti-communist laws to target government supporters. [Source](https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law)
 
 </section>
 
 <section class="card" markdown="1">
 
-### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness
-*   **Indian Water/Crop Crisis:** Drought-like conditions and severe water shortages in regions like Thrissur and across India are threatening paddy cultivation and the current Rabi sowing season, signaling food security challenges for 2027 [2027-01-01] [Source](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblFrVFBnVVgwb05vcUVkRzhLYklxM1ZFclhUd2ptdUR5ZjVsSnoyLVc4aWdGOFZSaFJQaE9aRGsyZ0ljWHNmRHZRWk1ieTFCX3N4V292V1Y3eDBXcGE1VTRPeG9LN1JwVTVjRUYzS3dadlYyeno0TnhaNVZBblJVNXBqNFhGTG8yRGdoUU1mNzNMaGd2eDNZMU1HZnFjU1VLUm92U3VtZk5NcDV5bmsyNlZ5MXNNZDEwN3pvbzQzQzQtUnRNSVM1bF9fTGRjUHo0Vk1mUlctWDNSYnpjbGlCcjBmWUFaV2dCMko2R3R6ejXSAfcBQVVfeXFMTnlkRUlfLTVXYkdSdkg0b3kxVmVVOW05OG1zVVRWSjFQQXdyWW1lVTc4LXBheHgwU09YbmVMaEUtcE5pU3Jrc0owMzd0RWZfdlUwcXpRNzNXd3NobXozeEI1OHB5UlBLQl9hWTNhTGV2WVpNV3F0amd6YUZsVkpJQXQ2aHpVWkJkQVUzVDZRUnlMbnhwYWdnRnlWRHU4REF4Z0cxMDhhVW1ObW02Wkt1VU96UEZuY2pBbVNhcUkzLWlMVTdaZ2YwNnpKYlNPQ3NITUpMWWVxRXNrOTF2RVRRZFQ0SW5Ta0NsVk1rc01YSk40RV9KNU8xSQ?oc=5).
-*   **Economic Jolt:** The U.S. stock market ended 2026 with its worst final trading day since 2015, driven by surging commodity prices (oil and copper) which have reignited fears of a permanent inflationary "plateau" [2026-12-31] [Source](https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears).
-*   **Climate & El Niño:** Record-breaking El Niño conditions continue to wreak havoc on Pacific weather patterns, further complicating global agricultural yields [2026-12-30] [Source](https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific).
+### 6. Quiet Household Impacts: Food Shortages, Water Crises & Preparedness Trends
+*   **Global Aviation Collapse:** Airlines including Air France and others have halted flights across the Middle East, stranding thousands and disrupting global travel hubs like Abu Dhabi and Dubai. [Source](https://www.reuters.com/world/middle-east/air-france-halts-middle-east-flights-2027-01-02/)
+*   **Agricultural Distress:** Ukraine’s farmers are struggling to export harvests due to a combination of renewed war and severe drought. Meanwhile, in India, a water crisis in Thrissur is threatening paddy (rice) cultivation, signaling potential price spikes in global staples. [Source 1](https://www.dw.com/en/ukraines-farmers-struggle-to-sell-harvest-amid-war-drought/a-71102931) | [Source 2](https://www.thehindu.com/news/national/kerala/water-crisis-threatens-paddy-cultivation-across-thrissur-as-drought-like-conditions-intensify/article69052028.ece)
+*   **Chemical/Fentanyl Threats:** U.S. intelligence reports suggest Iran has accelerated the development of aerosolized fentanyl and chemical weapons, heightening domestic preparedness concerns in the West. [Source](https://apnews.com/article/trump-iran-chemical-weapons-fentanyl-threat-2027-01-02)
 
 </section>
 
 <details class="archive" markdown="1">
 <summary>Past global briefings</summary>
 
+- [2027-01-02](archive/2027-01-02.html)
 - [2027-01-01](archive/2027-01-01.html)
 - [2026-12-31](archive/2026-12-31.html)
 - [2026-12-30](archive/2026-12-30.html)
